@@ -1,0 +1,88 @@
+/usr/local/lib/python3.13/dist-packages/jax/_src/cloud_tpu_init.py:90: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+JAX 0.11.2 | backend=tpu | devices=[TpuDevice(id=0, process_index=0, coords=(0,0,0), core_on_chip=0)]
+Disk free: 150.8 GiB | data_dir=/content/data_32k_20b | out_dir=/content/drive/MyDrive/organos/wm_runs/wm50m_20b
+[organos_wm_50m] RESUMED from /content/drive/MyDrive/organos/wm_runs/wm50m_20b/latest_staged_organos_wm_50m.pkl at step 145000/152588
+[organos_wm_50m] Staged TPU pretrain: params=49.19M | devices=[TpuDevice(id=0, process_index=0, coords=(0,0,0), core_on_chip=0)] | shards=40 (20.00B tok) | total_steps=152588
+[organos_wm_50m] STAGE stage2_8k: T=8192 rope_base=2e+06 bs=16(micro=8, accum=2) steps=7629
+[organos_wm_50m|stage2_8k] step 145100/152588 loss=2.7302 lr=0.00262 evict=0.000 gnorm=0.21 sat=0.35% moe_min=0.45x tok/s=41.1k kap=12.00
+[organos_wm_50m|stage2_8k] step 145200/152588 loss=3.0403 lr=0.00258 evict=0.000 gnorm=0.80 sat=0.29% moe_min=0.27x tok/s=45.8k kap=12.00
+[organos_wm_50m|stage2_8k] step 145300/152588 loss=2.8179 lr=0.00255 evict=0.000 gnorm=0.14 sat=0.31% moe_min=0.51x tok/s=47.6k kap=12.00
+[organos_wm_50m|stage2_8k] step 145400/152588 loss=2.7056 lr=0.00251 evict=0.000 gnorm=0.31 sat=0.34% moe_min=0.45x tok/s=48.5k kap=12.00
+[organos_wm_50m|stage2_8k] step 145500/152588 loss=2.7793 lr=0.00248 evict=0.000 gnorm=0.17 sat=0.30% moe_min=0.45x tok/s=49.1k kap=12.00
+[organos_wm_50m|stage2_8k] step 145600/152588 loss=2.5574 lr=0.00244 evict=0.000 gnorm=0.13 sat=0.33% moe_min=0.58x tok/s=49.5k kap=12.00
+[organos_wm_50m|stage2_8k] step 145700/152588 loss=2.9062 lr=0.00241 evict=0.000 gnorm=0.35 sat=0.22% moe_min=0.41x tok/s=49.8k kap=12.00
+[organos_wm_50m|stage2_8k] step 145800/152588 loss=2.6252 lr=0.00237 evict=0.000 gnorm=0.19 sat=0.32% moe_min=0.65x tok/s=50.1k kap=12.00
+[organos_wm_50m|stage2_8k] step 145900/152588 loss=2.5798 lr=0.00234 evict=0.000 gnorm=0.29 sat=0.50% moe_min=0.33x tok/s=50.2k kap=12.00
+[organos_wm_50m|stage2_8k] step 146000/152588 loss=2.7634 lr=0.00230 evict=0.000 gnorm=0.22 sat=0.31% moe_min=0.51x tok/s=50.4k kap=12.00
+[organos_wm_50m|stage2_8k] step 146100/152588 loss=2.7045 lr=0.00227 evict=0.000 gnorm=0.18 sat=0.39% moe_min=0.55x tok/s=50.5k kap=12.00
+[organos_wm_50m|stage2_8k] step 146200/152588 loss=2.7437 lr=0.00223 evict=0.000 gnorm=0.19 sat=0.34% moe_min=0.40x tok/s=50.6k kap=12.00
+[organos_wm_50m|stage2_8k] step 146300/152588 loss=2.9278 lr=0.00220 evict=0.000 gnorm=0.34 sat=0.36% moe_min=0.25x tok/s=50.7k kap=12.00
+[organos_wm_50m|stage2_8k] step 146400/152588 loss=2.7809 lr=0.00216 evict=0.000 gnorm=0.15 sat=0.38% moe_min=0.48x tok/s=50.7k kap=12.00
+[organos_wm_50m|stage2_8k] step 146500/152588 loss=3.0294 lr=0.00213 evict=0.000 gnorm=0.22 sat=0.35% moe_min=0.34x tok/s=50.8k kap=12.00
+[organos_wm_50m|stage2_8k] step 146600/152588 loss=2.5671 lr=0.00209 evict=0.000 gnorm=0.21 sat=0.31% moe_min=0.33x tok/s=50.8k kap=12.00
+[organos_wm_50m|stage2_8k] step 146700/152588 loss=2.8509 lr=0.00206 evict=0.000 gnorm=0.22 sat=0.39% moe_min=0.49x tok/s=50.9k kap=12.00
+[organos_wm_50m|stage2_8k] step 146800/152588 loss=3.1627 lr=0.00202 evict=0.000 gnorm=0.42 sat=0.31% moe_min=0.49x tok/s=50.9k kap=12.00
+[organos_wm_50m|stage2_8k] step 146900/152588 loss=2.8958 lr=0.00199 evict=0.000 gnorm=0.15 sat=0.47% moe_min=0.38x tok/s=51.0k kap=12.00
+[organos_wm_50m|stage2_8k] step 147000/152588 loss=2.9371 lr=0.00195 evict=0.000 gnorm=0.15 sat=0.36% moe_min=0.68x tok/s=51.0k kap=12.00
+[organos_wm_50m|stage2_8k] step 147100/152588 loss=2.8256 lr=0.00192 evict=0.000 gnorm=0.19 sat=0.38% moe_min=0.40x tok/s=51.0k kap=12.00
+[organos_wm_50m|stage2_8k] step 147200/152588 loss=3.1974 lr=0.00188 evict=0.000 gnorm=0.16 sat=0.56% moe_min=0.66x tok/s=51.1k kap=12.00
+[organos_wm_50m|stage2_8k] step 147300/152588 loss=2.8801 lr=0.00185 evict=0.000 gnorm=0.49 sat=0.55% moe_min=0.36x tok/s=51.1k kap=12.00
+[organos_wm_50m|stage2_8k] step 147400/152588 loss=2.6984 lr=0.00181 evict=0.000 gnorm=0.16 sat=0.51% moe_min=0.61x tok/s=51.1k kap=12.00
+[organos_wm_50m|stage2_8k] step 147500/152588 loss=2.6557 lr=0.00178 evict=0.000 gnorm=0.15 sat=0.48% moe_min=0.46x tok/s=51.1k kap=12.00
+[organos_wm_50m] Saved rolling checkpoint -> /content/drive/MyDrive/organos/wm_runs/wm50m_20b/latest_staged_organos_wm_50m.pkl (step 147500, 0.5s)
+[organos_wm_50m|stage2_8k] step 147600/152588 loss=2.8362 lr=0.00174 evict=0.000 gnorm=0.19 sat=0.44% moe_min=0.58x tok/s=51.1k kap=12.00
+[organos_wm_50m|stage2_8k] step 147700/152588 loss=2.6311 lr=0.00171 evict=0.000 gnorm=0.29 sat=0.50% moe_min=0.48x tok/s=51.2k kap=12.00
+[organos_wm_50m|stage2_8k] step 147800/152588 loss=2.4488 lr=0.00167 evict=0.000 gnorm=0.15 sat=0.44% moe_min=0.37x tok/s=51.2k kap=12.00
+[organos_wm_50m|stage2_8k] step 147900/152588 loss=2.7148 lr=0.00164 evict=0.000 gnorm=0.18 sat=0.44% moe_min=0.24x tok/s=51.2k kap=12.00
+[organos_wm_50m|stage2_8k] step 148000/152588 loss=2.9615 lr=0.00160 evict=0.000 gnorm=0.43 sat=0.39% moe_min=0.27x tok/s=51.2k kap=12.00
+[organos_wm_50m|stage2_8k] step 148100/152588 loss=2.5592 lr=0.00157 evict=0.000 gnorm=0.16 sat=0.38% moe_min=0.33x tok/s=51.2k kap=12.00
+[organos_wm_50m|stage2_8k] step 148200/152588 loss=2.4816 lr=0.00153 evict=0.000 gnorm=0.16 sat=0.53% moe_min=0.54x tok/s=51.2k kap=12.00
+[organos_wm_50m|stage2_8k] step 148300/152588 loss=2.7198 lr=0.00150 evict=0.000 gnorm=0.17 sat=0.34% moe_min=0.65x tok/s=51.3k kap=12.00
+[organos_wm_50m|stage2_8k] step 148400/152588 loss=2.6898 lr=0.00146 evict=0.000 gnorm=0.15 sat=0.41% moe_min=0.59x tok/s=51.3k kap=12.00
+[organos_wm_50m|stage2_8k] step 148500/152588 loss=2.8084 lr=0.00143 evict=0.000 gnorm=0.15 sat=0.42% moe_min=0.20x tok/s=51.3k kap=12.00
+[organos_wm_50m|stage2_8k] step 148600/152588 loss=2.6837 lr=0.00139 evict=0.000 gnorm=0.19 sat=0.50% moe_min=0.48x tok/s=51.3k kap=12.00
+[organos_wm_50m|stage2_8k] step 148700/152588 loss=2.7711 lr=0.00136 evict=0.000 gnorm=0.28 sat=0.55% moe_min=0.65x tok/s=51.3k kap=12.00
+[organos_wm_50m] STAGE stage3_16k: T=16384 rope_base=2e+06 bs=8(micro=4, accum=2) steps=3815
+[organos_wm_50m|stage3_16k] step 148800/152588 loss=2.5026 lr=0.00132 evict=0.000 gnorm=0.18 sat=0.38% moe_min=0.17x tok/s=50.8k kap=12.00
+[organos_wm_50m|stage3_16k] step 148900/152588 loss=2.6366 lr=0.00129 evict=0.000 gnorm=0.24 sat=0.50% moe_min=0.50x tok/s=49.8k kap=12.00
+[organos_wm_50m|stage3_16k] step 149000/152588 loss=2.9353 lr=0.00125 evict=0.000 gnorm=0.37 sat=0.33% moe_min=0.41x tok/s=48.9k kap=12.00
+[organos_wm_50m|stage3_16k] step 149100/152588 loss=3.0581 lr=0.00122 evict=0.000 gnorm=0.18 sat=0.40% moe_min=0.14x tok/s=48.1k kap=12.00
+[organos_wm_50m|stage3_16k] step 149200/152588 loss=2.7874 lr=0.00118 evict=0.000 gnorm=0.15 sat=0.46% moe_min=0.56x tok/s=47.4k kap=12.00
+[organos_wm_50m|stage3_16k] step 149300/152588 loss=2.8396 lr=0.00115 evict=0.000 gnorm=0.19 sat=0.42% moe_min=0.14x tok/s=46.7k kap=12.00
+[organos_wm_50m|stage3_16k] step 149400/152588 loss=2.8308 lr=0.00111 evict=0.000 gnorm=0.16 sat=0.44% moe_min=0.50x tok/s=46.1k kap=12.00
+[organos_wm_50m|stage3_16k] step 149500/152588 loss=2.3086 lr=0.00108 evict=0.000 gnorm=0.23 sat=0.50% moe_min=0.52x tok/s=45.5k kap=12.00
+[organos_wm_50m|stage3_16k] step 149600/152588 loss=2.5196 lr=0.00104 evict=0.000 gnorm=0.18 sat=0.69% moe_min=0.42x tok/s=45.0k kap=12.00
+[organos_wm_50m|stage3_16k] step 149700/152588 loss=2.6333 lr=0.00101 evict=0.000 gnorm=0.17 sat=0.55% moe_min=0.28x tok/s=44.4k kap=12.00
+[organos_wm_50m|stage3_16k] step 149800/152588 loss=2.7776 lr=0.00097 evict=0.000 gnorm=0.17 sat=0.42% moe_min=0.56x tok/s=44.0k kap=12.00
+[organos_wm_50m|stage3_16k] step 149900/152588 loss=3.0022 lr=0.00094 evict=0.000 gnorm=0.77 sat=0.52% moe_min=0.35x tok/s=43.5k kap=12.00
+[organos_wm_50m|stage3_16k] step 150000/152588 loss=2.7922 lr=0.00090 evict=0.000 gnorm=0.35 sat=0.55% moe_min=0.36x tok/s=43.1k kap=12.00
+[organos_wm_50m] Saved rolling checkpoint -> /content/drive/MyDrive/organos/wm_runs/wm50m_20b/latest_staged_organos_wm_50m.pkl (step 150000, 0.5s)
+[organos_wm_50m|stage3_16k] step 150100/152588 loss=2.8159 lr=0.00087 evict=0.000 gnorm=0.15 sat=0.54% moe_min=0.63x tok/s=42.7k kap=12.00
+[organos_wm_50m|stage3_16k] step 150200/152588 loss=3.0561 lr=0.00084 evict=0.000 gnorm=0.18 sat=0.58% moe_min=0.18x tok/s=42.3k kap=12.00
+[organos_wm_50m|stage3_16k] step 150300/152588 loss=2.7688 lr=0.00080 evict=0.000 gnorm=0.18 sat=0.75% moe_min=0.37x tok/s=41.9k kap=12.00
+[organos_wm_50m|stage3_16k] step 150400/152588 loss=2.3810 lr=0.00077 evict=0.000 gnorm=0.15 sat=1.02% moe_min=0.25x tok/s=41.6k kap=12.00
+[organos_wm_50m|stage3_16k] step 150500/152588 loss=2.6218 lr=0.00073 evict=0.000 gnorm=0.20 sat=0.82% moe_min=0.11x tok/s=41.3k kap=12.00
+[organos_wm_50m|stage3_16k] step 150600/152588 loss=2.3567 lr=0.00070 evict=0.000 gnorm=0.21 sat=0.55% moe_min=0.35x tok/s=41.0k kap=12.00
+[organos_wm_50m|stage3_16k] step 150700/152588 loss=2.5852 lr=0.00066 evict=0.000 gnorm=0.19 sat=0.63% moe_min=0.25x tok/s=40.7k kap=12.00
+[organos_wm_50m|stage3_16k] step 150800/152588 loss=2.4538 lr=0.00063 evict=0.000 gnorm=0.16 sat=0.65% moe_min=0.54x tok/s=40.4k kap=12.00
+[organos_wm_50m|stage3_16k] step 150900/152588 loss=2.7322 lr=0.00059 evict=0.000 gnorm=0.25 sat=0.59% moe_min=0.01x tok/s=40.1k kap=12.00
+[organos_wm_50m|stage3_16k] step 151000/152588 loss=2.5302 lr=0.00056 evict=0.000 gnorm=0.16 sat=0.81% moe_min=0.46x tok/s=39.9k kap=12.00
+[organos_wm_50m|stage3_16k] step 151100/152588 loss=2.6082 lr=0.00052 evict=0.000 gnorm=0.15 sat=0.86% moe_min=0.64x tok/s=39.7k kap=12.00
+[organos_wm_50m|stage3_16k] step 151200/152588 loss=2.9012 lr=0.00049 evict=0.000 gnorm=0.16 sat=0.56% moe_min=0.52x tok/s=39.4k kap=12.00
+[organos_wm_50m|stage3_16k] step 151300/152588 loss=2.5081 lr=0.00045 evict=0.000 gnorm=0.15 sat=0.69% moe_min=0.42x tok/s=39.2k kap=12.00
+[organos_wm_50m|stage3_16k] step 151400/152588 loss=2.7668 lr=0.00042 evict=0.000 gnorm=0.31 sat=0.91% moe_min=0.40x tok/s=39.0k kap=12.00
+[organos_wm_50m|stage3_16k] step 151500/152588 loss=2.1568 lr=0.00038 evict=0.000 gnorm=0.24 sat=0.89% moe_min=0.63x tok/s=38.8k kap=12.00
+[organos_wm_50m|stage3_16k] step 151600/152588 loss=2.9667 lr=0.00035 evict=0.000 gnorm=0.14 sat=0.81% moe_min=0.41x tok/s=38.6k kap=12.00
+[organos_wm_50m|stage3_16k] step 151700/152588 loss=2.4207 lr=0.00031 evict=0.000 gnorm=0.13 sat=0.89% moe_min=0.33x tok/s=38.4k kap=12.00
+[organos_wm_50m|stage3_16k] step 151800/152588 loss=2.6159 lr=0.00028 evict=0.000 gnorm=0.23 sat=0.76% moe_min=0.50x tok/s=38.2k kap=12.00
+[organos_wm_50m|stage3_16k] step 151900/152588 loss=2.6353 lr=0.00024 evict=0.000 gnorm=0.64 sat=0.93% moe_min=0.40x tok/s=38.1k kap=12.00
+[organos_wm_50m|stage3_16k] step 152000/152588 loss=3.0681 lr=0.00021 evict=0.000 gnorm=0.17 sat=0.73% moe_min=0.27x tok/s=37.9k kap=12.00
+[organos_wm_50m|stage3_16k] step 152100/152588 loss=2.8865 lr=0.00017 evict=0.000 gnorm=0.19 sat=0.41% moe_min=0.16x tok/s=37.7k kap=12.00
+[organos_wm_50m|stage3_16k] step 152200/152588 loss=2.8131 lr=0.00014 evict=0.000 gnorm=0.20 sat=0.59% moe_min=0.45x tok/s=37.6k kap=12.00
+[organos_wm_50m|stage3_16k] step 152300/152588 loss=2.5281 lr=0.00010 evict=0.000 gnorm=0.34 sat=0.82% moe_min=0.51x tok/s=37.4k kap=12.00
+[organos_wm_50m|stage3_16k] step 152400/152588 loss=2.2767 lr=0.00007 evict=0.000 gnorm=0.22 sat=0.96% moe_min=0.62x tok/s=37.3k kap=12.00
+[organos_wm_50m|stage3_16k] step 152500/152588 loss=2.8581 lr=0.00003 evict=0.000 gnorm=0.14 sat=0.84% moe_min=0.16x tok/s=37.1k kap=12.00
+[organos_wm_50m] Saved rolling checkpoint -> /content/drive/MyDrive/organos/wm_runs/wm50m_20b/latest_staged_organos_wm_50m.pkl (step 152500, 0.5s)
+[organos_wm_50m|stage3_16k] step 152588/152588 loss=2.8867 lr=0.00000 evict=0.000 gnorm=0.14 sat=0.77% moe_min=0.49x tok/s=37.0k kap=12.00
+[organos_wm_50m] Saved final BF16 checkpoint -> /content/drive/MyDrive/organos/wm_runs/wm50m_20b/final_staged_organos_wm_50m_bf16.pkl

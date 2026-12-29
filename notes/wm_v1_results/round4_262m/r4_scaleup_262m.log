@@ -1,0 +1,177 @@
+
+========================================================================
+[ARM: r3_control] kv_mode=standard k=5 use_limbic=False tap=prelude wide=moe(16x512) moe_blr=0.005 aux_loop=0.0
+[ARM: r3_control] params={'embed': 16777216, 'head': 16777216, 'final_norm': 512, 'loop_gain': 3, 'loop_gate': 524288, 'loop_gate_bias': 512, 'pass_emb': 1536, 'bigram_table': 2097152, 'bigram_proj': 65536, 'bigram_gate': 1, 'prelude': 6291472, 'mid': 6291472, 'loop': 6291472, 'wide': 29900816, 'total': 85019204, 'non_embed': 51464772}
+[ARM: r3_control] devices=[CudaDevice(id=0)] budget=15.0m eq_tok=131.1M
+[ARM: r3_control] Cold compile done in 37.0s (step0 loss=10.9118)
+[ARM: r3_control] Calibrated: 383.8 ms/step (85.4k tok/s) -> total_steps=8000 (262.1M tok, FIXED 8000 steps), eq_tok_step=4000
+[r3_control] step   200/8000 (   6.6M tok) loss=5.7361 lr=0.00400 gnorm=0.53 sat=0.00% moe_min=0.03x tok/s=85.0k t=77s
+[r3_control] step   400/8000 (  13.1M tok) loss=5.0839 lr=0.00390 gnorm=0.30 sat=0.00% moe_min=0.86x tok/s=85.1k t=154s
+[r3_control] step   600/8000 (  19.7M tok) loss=4.5823 lr=0.00380 gnorm=0.27 sat=0.00% moe_min=0.64x tok/s=85.1k t=231s
+[r3_control] step   800/8000 (  26.2M tok) loss=4.2344 lr=0.00369 gnorm=0.29 sat=0.00% moe_min=0.68x tok/s=85.2k t=308s
+[r3_control] step  1000/8000 (  32.8M tok) loss=3.9402 lr=0.00359 gnorm=0.24 sat=0.00% moe_min=0.63x tok/s=85.2k t=385s
+[r3_control] step  1200/8000 (  39.3M tok) loss=3.9889 lr=0.00349 gnorm=0.25 sat=0.00% moe_min=0.70x tok/s=85.2k t=462s
+[r3_control] step  1400/8000 (  45.9M tok) loss=3.9907 lr=0.00339 gnorm=0.23 sat=0.00% moe_min=0.83x tok/s=85.2k t=539s
+[r3_control] step  1600/8000 (  52.4M tok) loss=4.0215 lr=0.00328 gnorm=0.23 sat=0.00% moe_min=0.84x tok/s=85.2k t=615s
+[r3_control] step  1800/8000 (  59.0M tok) loss=3.9612 lr=0.00318 gnorm=0.24 sat=0.00% moe_min=0.77x tok/s=85.2k t=692s
+[r3_control] step  2000/8000 (  65.5M tok) loss=3.7195 lr=0.00308 gnorm=0.24 sat=0.00% moe_min=0.81x tok/s=85.2k t=769s
+[r3_control] step  2200/8000 (  72.1M tok) loss=3.7629 lr=0.00297 gnorm=0.23 sat=0.00% moe_min=0.79x tok/s=85.2k t=846s
+[r3_control] step  2400/8000 (  78.6M tok) loss=3.6570 lr=0.00287 gnorm=0.24 sat=0.00% moe_min=0.78x tok/s=85.2k t=923s
+[r3_control] step  2600/8000 (  85.2M tok) loss=3.8569 lr=0.00277 gnorm=0.24 sat=0.00% moe_min=0.75x tok/s=85.2k t=1000s
+[r3_control] step  2800/8000 (  91.8M tok) loss=3.5396 lr=0.00267 gnorm=0.25 sat=0.00% moe_min=0.72x tok/s=85.2k t=1077s
+[r3_control] step  3000/8000 (  98.3M tok) loss=3.6102 lr=0.00256 gnorm=0.25 sat=0.00% moe_min=0.81x tok/s=85.2k t=1154s
+[r3_control] step  3200/8000 ( 104.9M tok) loss=3.7103 lr=0.00246 gnorm=0.25 sat=0.00% moe_min=0.86x tok/s=85.2k t=1231s
+[r3_control] step  3400/8000 ( 111.4M tok) loss=3.5148 lr=0.00236 gnorm=0.25 sat=0.00% moe_min=0.77x tok/s=85.2k t=1308s
+[r3_control] step  3600/8000 ( 118.0M tok) loss=3.5747 lr=0.00226 gnorm=0.25 sat=0.00% moe_min=0.78x tok/s=85.2k t=1385s
+[r3_control] step  3800/8000 ( 124.5M tok) loss=3.6522 lr=0.00215 gnorm=0.24 sat=0.00% moe_min=0.68x tok/s=85.2k t=1462s
+[r3_control] step  4000/8000 ( 131.1M tok) loss=3.4027 lr=0.00205 gnorm=0.26 sat=0.00% moe_min=0.86x tok/s=85.2k t=1539s
+[r3_control] EQUAL-TOKEN EVAL (131.1M tok): {'fineweb': 3.921033687889576, 'philosophy': 4.383871346712112, 'code': 3.2067381739616394, 'math': 2.9690179489552975, 'books': 3.4164136350154877, 'mean_5dom': 3.5794149585068227}
+[r3_control] step  4200/8000 ( 137.6M tok) loss=3.6524 lr=0.00195 gnorm=0.26 sat=0.00% moe_min=0.67x tok/s=85.2k t=1616s
+[r3_control] step  4400/8000 ( 144.2M tok) loss=3.4743 lr=0.00185 gnorm=0.24 sat=0.00% moe_min=0.86x tok/s=85.2k t=1693s
+[r3_control] step  4600/8000 ( 150.7M tok) loss=3.5071 lr=0.00174 gnorm=0.25 sat=0.00% moe_min=0.83x tok/s=85.2k t=1770s
+[r3_control] step  4800/8000 ( 157.3M tok) loss=3.4634 lr=0.00164 gnorm=0.24 sat=0.00% moe_min=0.75x tok/s=85.2k t=1847s
+[r3_control] step  5000/8000 ( 163.8M tok) loss=3.4296 lr=0.00154 gnorm=0.26 sat=0.00% moe_min=0.87x tok/s=85.2k t=1924s
+[r3_control] step  5200/8000 ( 170.4M tok) loss=3.5086 lr=0.00144 gnorm=0.29 sat=0.00% moe_min=0.86x tok/s=85.2k t=2001s
+[r3_control] step  5400/8000 ( 176.9M tok) loss=3.2971 lr=0.00133 gnorm=0.26 sat=0.00% moe_min=0.72x tok/s=85.2k t=2078s
+[r3_control] step  5600/8000 ( 183.5M tok) loss=3.4585 lr=0.00123 gnorm=0.29 sat=0.00% moe_min=0.80x tok/s=85.2k t=2155s
+[r3_control] step  5800/8000 ( 190.1M tok) loss=3.2816 lr=0.00113 gnorm=0.27 sat=0.00% moe_min=0.84x tok/s=85.2k t=2231s
+[r3_control] step  6000/8000 ( 196.6M tok) loss=3.3840 lr=0.00103 gnorm=0.25 sat=0.00% moe_min=0.89x tok/s=85.2k t=2308s
+[r3_control] step  6200/8000 ( 203.2M tok) loss=3.5036 lr=0.00092 gnorm=0.27 sat=0.00% moe_min=0.84x tok/s=85.2k t=2385s
+[r3_control] step  6400/8000 ( 209.7M tok) loss=3.4075 lr=0.00082 gnorm=0.26 sat=0.00% moe_min=0.83x tok/s=85.2k t=2462s
+[r3_control] step  6600/8000 ( 216.3M tok) loss=3.2245 lr=0.00072 gnorm=0.26 sat=0.00% moe_min=0.89x tok/s=85.2k t=2539s
+[r3_control] step  6800/8000 ( 222.8M tok) loss=3.3162 lr=0.00062 gnorm=0.28 sat=0.00% moe_min=0.90x tok/s=85.2k t=2616s
+[r3_control] step  7000/8000 ( 229.4M tok) loss=3.3534 lr=0.00051 gnorm=0.27 sat=0.00% moe_min=0.90x tok/s=85.2k t=2693s
+[r3_control] step  7200/8000 ( 235.9M tok) loss=3.3784 lr=0.00041 gnorm=0.27 sat=0.00% moe_min=0.85x tok/s=85.2k t=2770s
+[r3_control] step  7400/8000 ( 242.5M tok) loss=3.4315 lr=0.00031 gnorm=0.26 sat=0.00% moe_min=0.79x tok/s=85.2k t=2847s
+[r3_control] step  7600/8000 ( 249.0M tok) loss=3.2577 lr=0.00021 gnorm=0.27 sat=0.00% moe_min=0.88x tok/s=85.2k t=2924s
+[r3_control] step  7800/8000 ( 255.6M tok) loss=3.3722 lr=0.00010 gnorm=0.26 sat=0.00% moe_min=0.93x tok/s=85.2k t=3001s
+[r3_control] step  8000/8000 ( 262.1M tok) loss=3.3745 lr=0.00000 gnorm=0.26 sat=0.00% moe_min=0.82x tok/s=85.2k t=3078s
+[r3_control] Running final 5-domain eval...
+[r3_control] FINAL 5-DOMAIN VAL: {'fineweb': 3.6529307439923286, 'philosophy': 4.104728735983372, 'code': 2.9458485394716263, 'math': 2.7394920866936445, 'books': 3.178353823721409, 'mean_5dom': 3.324270785972476}
+[r3_control] KV-EVICTION CARRY EVAL: {'skipped': True, 'reason': 'use_limbic=False'}
+[r3_control] CYCLIC vs AR PARITY: {'skipped': 1.0}
+[r3_control] WIDE CORTEX PROBE: tvd_l0=0.2711 tvd_l1=0.3416 no_lim_moe_delta=+0.00000
+[r3_control] CRITICALITY PROBE: {'loop_delta_rms': [20.2611, 11.1388, 14.4401, 2.6304, 1.0616], 'loop_contraction_ratios': [0.5498, 1.2964, 0.1822, 0.4036]}
+[r3_control] Saved checkpoint -> /workspace/wm_runs/r4_scaleup_262m/ckpt_r3_control.pkl
+[r3_control] Saved -> /workspace/wm_runs/r4_scaleup_262m/results_r3_control.json
+
+========================================================================
+[ARM: r3_ff_critical_lif] kv_mode=ff_wm k=5 use_limbic=True tap=post_loop wide=moe(16x512) moe_blr=0.005 aux_loop=0.0
+[ARM: r3_ff_critical_lif] params={'embed': 16777216, 'head': 16777216, 'final_norm': 512, 'loop_gain': 3, 'loop_gate': 524288, 'loop_gate_bias': 512, 'pass_emb': 1536, 'bigram_table': 2097152, 'bigram_proj': 65536, 'bigram_gate': 1, 'limbic': 787971, 'wm_pool': 1377700, 'prelude': 5767184, 'mid': 5767184, 'loop': 5767184, 'wide': 29646866, 'total': 85358061, 'non_embed': 51803629}
+[ARM: r3_ff_critical_lif] devices=[CudaDevice(id=0)] budget=15.0m eq_tok=131.1M
+[ARM: r3_ff_critical_lif] Cold compile done in 53.1s (step0 loss=10.8847)
+[ARM: r3_ff_critical_lif] Calibrated: 421.5 ms/step (77.7k tok/s) -> total_steps=8000 (262.1M tok, FIXED 8000 steps), eq_tok_step=4000
+[r3_ff_critical_lif] step   200/8000 (   6.6M tok) loss=5.9301 lr=0.00400 gnorm=0.88 sat=0.00% moe_min=0.05x tok/s=77.5k t=85s lim_f=0.453 lim_s=11.353
+[r3_ff_critical_lif] step   400/8000 (  13.1M tok) loss=5.1521 lr=0.00390 gnorm=0.48 sat=0.00% moe_min=0.67x tok/s=77.6k t=169s lim_f=0.873 lim_s=9.151
+[r3_ff_critical_lif] step   600/8000 (  19.7M tok) loss=4.4574 lr=0.00380 gnorm=0.27 sat=0.00% moe_min=0.28x tok/s=77.6k t=253s lim_f=1.191 lim_s=8.463
+[r3_ff_critical_lif] step   800/8000 (  26.2M tok) loss=4.1185 lr=0.00369 gnorm=0.27 sat=0.00% moe_min=0.63x tok/s=77.6k t=338s lim_f=1.504 lim_s=8.141
+[r3_ff_critical_lif] step  1000/8000 (  32.8M tok) loss=3.8635 lr=0.00359 gnorm=0.30 sat=0.00% moe_min=0.69x tok/s=77.6k t=422s lim_f=1.906 lim_s=8.132
+[r3_ff_critical_lif] step  1200/8000 (  39.3M tok) loss=3.9037 lr=0.00349 gnorm=0.25 sat=0.00% moe_min=0.70x tok/s=77.6k t=507s lim_f=2.327 lim_s=8.302
+[r3_ff_critical_lif] step  1400/8000 (  45.9M tok) loss=3.9548 lr=0.00339 gnorm=0.26 sat=0.00% moe_min=0.66x tok/s=77.6k t=591s lim_f=2.664 lim_s=8.599
+[r3_ff_critical_lif] step  1600/8000 (  52.4M tok) loss=3.9565 lr=0.00328 gnorm=0.25 sat=0.00% moe_min=0.68x tok/s=77.6k t=675s lim_f=3.033 lim_s=8.418
+[r3_ff_critical_lif] step  1800/8000 (  59.0M tok) loss=3.9005 lr=0.00318 gnorm=0.27 sat=0.00% moe_min=0.72x tok/s=77.6k t=760s lim_f=3.449 lim_s=8.485
+[r3_ff_critical_lif] step  2000/8000 (  65.5M tok) loss=3.6924 lr=0.00308 gnorm=0.26 sat=0.00% moe_min=0.65x tok/s=77.6k t=844s lim_f=3.633 lim_s=8.678
+[r3_ff_critical_lif] step  2200/8000 (  72.1M tok) loss=3.7225 lr=0.00297 gnorm=1.38 sat=0.00% moe_min=0.60x tok/s=77.6k t=929s lim_f=3.905 lim_s=8.194
+[r3_ff_critical_lif] step  2400/8000 (  78.6M tok) loss=3.6092 lr=0.00287 gnorm=0.24 sat=0.00% moe_min=0.84x tok/s=77.6k t=1013s lim_f=4.103 lim_s=8.537
+[r3_ff_critical_lif] step  2600/8000 (  85.2M tok) loss=3.8234 lr=0.00277 gnorm=0.30 sat=0.00% moe_min=0.62x tok/s=77.6k t=1097s lim_f=4.193 lim_s=9.060
+[r3_ff_critical_lif] step  2800/8000 (  91.8M tok) loss=3.5074 lr=0.00267 gnorm=0.25 sat=0.00% moe_min=0.38x tok/s=77.6k t=1182s lim_f=4.362 lim_s=8.748
+[r3_ff_critical_lif] step  3000/8000 (  98.3M tok) loss=3.5706 lr=0.00256 gnorm=0.27 sat=0.00% moe_min=0.76x tok/s=77.6k t=1266s lim_f=4.544 lim_s=8.778
+[r3_ff_critical_lif] step  3200/8000 ( 104.9M tok) loss=3.6718 lr=0.00246 gnorm=0.30 sat=0.00% moe_min=0.84x tok/s=77.6k t=1351s lim_f=4.579 lim_s=8.934
+[r3_ff_critical_lif] step  3400/8000 ( 111.4M tok) loss=3.4955 lr=0.00236 gnorm=0.25 sat=0.00% moe_min=0.79x tok/s=77.6k t=1435s lim_f=4.687 lim_s=9.030
+[r3_ff_critical_lif] step  3600/8000 ( 118.0M tok) loss=3.5344 lr=0.00226 gnorm=0.25 sat=0.00% moe_min=0.62x tok/s=77.6k t=1519s lim_f=4.628 lim_s=8.911
+[r3_ff_critical_lif] step  3800/8000 ( 124.5M tok) loss=3.6172 lr=0.00215 gnorm=0.25 sat=0.00% moe_min=0.77x tok/s=77.6k t=1604s lim_f=4.582 lim_s=8.824
+[r3_ff_critical_lif] step  4000/8000 ( 131.1M tok) loss=3.3784 lr=0.00205 gnorm=0.38 sat=0.00% moe_min=0.80x tok/s=77.6k t=1688s lim_f=4.623 lim_s=9.054
+[r3_ff_critical_lif] EQUAL-TOKEN EVAL (131.1M tok): {'fineweb': 3.897560089826584, 'philosophy': 4.306041412055492, 'code': 3.1956407204270363, 'math': 2.9602924436330795, 'books': 3.4242313131690025, 'mean_5dom': 3.556753195822239}
+[r3_ff_critical_lif] step  4200/8000 ( 137.6M tok) loss=3.6277 lr=0.00195 gnorm=0.28 sat=0.00% moe_min=0.65x tok/s=77.6k t=1773s lim_f=4.564 lim_s=8.690
+[r3_ff_critical_lif] step  4400/8000 ( 144.2M tok) loss=3.4552 lr=0.00185 gnorm=0.28 sat=0.00% moe_min=0.70x tok/s=77.6k t=1857s lim_f=4.625 lim_s=8.572
+[r3_ff_critical_lif] step  4600/8000 ( 150.7M tok) loss=3.4696 lr=0.00174 gnorm=0.26 sat=0.00% moe_min=0.79x tok/s=77.6k t=1941s lim_f=4.747 lim_s=8.182
+[r3_ff_critical_lif] step  4800/8000 ( 157.3M tok) loss=3.4676 lr=0.00164 gnorm=0.25 sat=0.00% moe_min=0.64x tok/s=77.6k t=2026s lim_f=4.618 lim_s=8.572
+[r3_ff_critical_lif] step  5000/8000 ( 163.8M tok) loss=3.4023 lr=0.00154 gnorm=0.28 sat=0.00% moe_min=0.75x tok/s=77.6k t=2110s lim_f=4.649 lim_s=8.065
+[r3_ff_critical_lif] step  5200/8000 ( 170.4M tok) loss=3.4923 lr=0.00144 gnorm=0.30 sat=0.00% moe_min=0.85x tok/s=77.6k t=2195s lim_f=4.542 lim_s=8.301
+[r3_ff_critical_lif] step  5400/8000 ( 176.9M tok) loss=3.2762 lr=0.00133 gnorm=0.30 sat=0.00% moe_min=0.85x tok/s=77.6k t=2279s lim_f=4.534 lim_s=8.232
+[r3_ff_critical_lif] step  5600/8000 ( 183.5M tok) loss=3.4546 lr=0.00123 gnorm=0.29 sat=0.00% moe_min=0.71x tok/s=77.6k t=2363s lim_f=4.475 lim_s=8.179
+[r3_ff_critical_lif] step  5800/8000 ( 190.1M tok) loss=3.2667 lr=0.00113 gnorm=0.27 sat=0.00% moe_min=0.73x tok/s=77.6k t=2448s lim_f=4.463 lim_s=7.744
+[r3_ff_critical_lif] step  6000/8000 ( 196.6M tok) loss=3.3552 lr=0.00103 gnorm=0.31 sat=0.00% moe_min=0.85x tok/s=77.6k t=2532s lim_f=4.449 lim_s=7.996
+[r3_ff_critical_lif] step  6200/8000 ( 203.2M tok) loss=3.4910 lr=0.00092 gnorm=0.29 sat=0.00% moe_min=0.88x tok/s=77.6k t=2616s lim_f=4.245 lim_s=7.734
+[r3_ff_critical_lif] step  6400/8000 ( 209.7M tok) loss=3.3945 lr=0.00082 gnorm=0.28 sat=0.00% moe_min=0.66x tok/s=77.6k t=2701s lim_f=4.387 lim_s=7.767
+[r3_ff_critical_lif] step  6600/8000 ( 216.3M tok) loss=3.2199 lr=0.00072 gnorm=0.27 sat=0.00% moe_min=0.88x tok/s=77.6k t=2785s lim_f=4.266 lim_s=7.461
+[r3_ff_critical_lif] step  6800/8000 ( 222.8M tok) loss=3.3163 lr=0.00062 gnorm=0.31 sat=0.00% moe_min=0.67x tok/s=77.6k t=2870s lim_f=4.230 lim_s=7.805
+[r3_ff_critical_lif] step  7000/8000 ( 229.4M tok) loss=3.3444 lr=0.00051 gnorm=0.29 sat=0.00% moe_min=0.82x tok/s=77.7k t=2954s lim_f=4.137 lim_s=7.184
+[r3_ff_critical_lif] step  7200/8000 ( 235.9M tok) loss=3.3693 lr=0.00041 gnorm=0.29 sat=0.00% moe_min=0.79x tok/s=77.7k t=3038s lim_f=4.103 lim_s=7.502
+[r3_ff_critical_lif] step  7400/8000 ( 242.5M tok) loss=3.4291 lr=0.00031 gnorm=0.30 sat=0.00% moe_min=0.64x tok/s=77.7k t=3123s lim_f=3.992 lim_s=7.326
+[r3_ff_critical_lif] step  7600/8000 ( 249.0M tok) loss=3.2632 lr=0.00021 gnorm=0.28 sat=0.00% moe_min=0.82x tok/s=77.7k t=3207s lim_f=4.034 lim_s=7.207
+[r3_ff_critical_lif] step  7800/8000 ( 255.6M tok) loss=3.3702 lr=0.00010 gnorm=0.30 sat=0.00% moe_min=0.88x tok/s=77.7k t=3291s lim_f=4.061 lim_s=7.074
+[r3_ff_critical_lif] step  8000/8000 ( 262.1M tok) loss=3.3733 lr=0.00000 gnorm=0.29 sat=0.00% moe_min=0.80x tok/s=77.7k t=3376s lim_f=4.028 lim_s=7.132
+[r3_ff_critical_lif] Running final 5-domain eval...
+[r3_ff_critical_lif] FINAL 5-DOMAIN VAL: {'fineweb': 3.6534122675657272, 'philosophy': 4.082800500094891, 'code': 2.9635415971279144, 'math': 2.7584529370069504, 'books': 3.2121745720505714, 'mean_5dom': 3.334076374769211}
+[r3_ff_critical_lif] ABLATION (disable_limbic_slow): mean_5dom=3.5918 (delta=+0.2577)
+[r3_ff_critical_lif] KV-EVICTION CARRY EVAL: {'philosophy': {'n_docs': 32, 'carried_s24': 3.9566051165262857, 'reset_s24': 3.980027437210083, 'swapped_s24': 4.000792344411214, 'eval_carry': 0.02342232068379735, 'swap_penalty': 0.04418722788492824}, 'books': {'n_docs': 32, 'carried_s24': 3.4858946005503335, 'reset_s24': 3.5132877826690674, 'swapped_s24': 3.512497901916504, 'eval_carry': 0.027393182118733872, 'swap_penalty': 0.026603301366170395}}
+[r3_ff_critical_lif] CYCLIC vs AR PARITY: {'skipped': 1.0}
+[r3_ff_critical_lif] WIDE CORTEX PROBE: tvd_l0=0.4489 tvd_l1=0.3497 no_lim_moe_delta=+0.01203
+[r3_ff_critical_lif] CRITICALITY PROBE: {'loop_delta_rms': [26.527, 23.2196, 6.3819, 1.6881, 0.743], 'loop_contraction_ratios': [0.8753, 0.2748, 0.2645, 0.4401], 'beta_spectrum': {'min': 0.78124, 'p10': 0.80291, 'median': 0.98545, 'p90': 0.9984, 'max': 0.99933, 'frac_gt_099': 0.4355, 'mean_decay_log_shift': 0.2862, 'slow_scale': 1.4343}, 'lif_params': {'theta_mean': 0.3941, 'theta_std': 0.1183, 'kappa': 6.6013, 'lat_scale': 0.0241, 'beta2_median': 0.8941}, 'psd_alpha_u': 1.4865, 'psd_alpha_z': 0.8965, 'z_firing_criticality': {'branching_sigma_cond': 1.5389, 'branching_sigma_mr': 0.3448, 'n_avalanches': 2556, 'mean_size': 37.01, 'p95_size': 121.0, 'max_size': 399.0, 'powerlaw_tau': 1.681}, 'lif_fire_rate_mean': 0.8043, 'lif_fire_rate_std': 0.305, 'lif_spike_criticality': {'branching_sigma_cond': 1.0013, 'branching_sigma_mr': 0.9405, 'n_avalanches': 1074, 'mean_size': 42.36, 'p95_size': 101.35, 'max_size': 20137.0, 'powerlaw_tau': 1.618}}
+[r3_ff_critical_lif] Saved checkpoint -> /workspace/wm_runs/r4_scaleup_262m/ckpt_r3_ff_critical_lif.pkl
+[r3_ff_critical_lif] Saved -> /workspace/wm_runs/r4_scaleup_262m/results_r3_ff_critical_lif.json
+
+========================================================================
+[ARM: r3b_apex_cyclic_lif] kv_mode=cyclic_wm k=5 use_limbic=True tap=post_loop wide=moe(16x512) moe_blr=0.005 aux_loop=0.0
+[ARM: r3b_apex_cyclic_lif] params={'embed': 16777216, 'head': 16777216, 'final_norm': 512, 'loop_gain': 3, 'loop_gate': 524288, 'loop_gate_bias': 512, 'pass_emb': 1536, 'bigram_table': 2097152, 'bigram_proj': 65536, 'bigram_gate': 1, 'limbic': 787971, 'wm_pool': 1582500, 'dummy_emb': 512, 'prelude': 5767184, 'mid': 5767184, 'loop': 5767184, 'wide': 29646866, 'total': 85563373, 'non_embed': 52008941}
+[ARM: r3b_apex_cyclic_lif] devices=[CudaDevice(id=0)] budget=15.0m eq_tok=131.1M
+[ARM: r3b_apex_cyclic_lif] Cold compile done in 50.1s (step0 loss=10.8746)
+[ARM: r3b_apex_cyclic_lif] Calibrated: 505.4 ms/step (64.8k tok/s) -> total_steps=8000 (262.1M tok, FIXED 8000 steps), eq_tok_step=4000
+[r3b_apex_cyclic_lif] step   200/8000 (   6.6M tok) loss=5.6912 lr=0.00400 gnorm=0.94 sat=0.00% moe_min=0.04x tok/s=64.6k t=101s lim_f=0.402 lim_s=9.686
+[r3b_apex_cyclic_lif] step   400/8000 (  13.1M tok) loss=4.9451 lr=0.00390 gnorm=1.10 sat=0.00% moe_min=0.08x tok/s=64.7k t=203s lim_f=0.452 lim_s=7.384
+[r3b_apex_cyclic_lif] step   600/8000 (  19.7M tok) loss=4.4479 lr=0.00380 gnorm=0.91 sat=0.00% moe_min=0.28x tok/s=64.7k t=304s lim_f=0.581 lim_s=6.848
+[r3b_apex_cyclic_lif] step   800/8000 (  26.2M tok) loss=4.1428 lr=0.00369 gnorm=0.72 sat=0.00% moe_min=0.63x tok/s=64.8k t=405s lim_f=0.904 lim_s=6.822
+[r3b_apex_cyclic_lif] step  1000/8000 (  32.8M tok) loss=3.8819 lr=0.00359 gnorm=0.86 sat=0.00% moe_min=0.58x tok/s=64.8k t=506s lim_f=1.221 lim_s=7.186
+[r3b_apex_cyclic_lif] step  1200/8000 (  39.3M tok) loss=3.9306 lr=0.00349 gnorm=0.56 sat=0.00% moe_min=0.81x tok/s=64.8k t=607s lim_f=1.688 lim_s=7.322
+[r3b_apex_cyclic_lif] step  1400/8000 (  45.9M tok) loss=3.9727 lr=0.00339 gnorm=0.66 sat=0.00% moe_min=0.77x tok/s=64.8k t=708s lim_f=2.102 lim_s=7.647
+[r3b_apex_cyclic_lif] step  1600/8000 (  52.4M tok) loss=3.9785 lr=0.00328 gnorm=0.63 sat=0.00% moe_min=0.63x tok/s=64.8k t=809s lim_f=2.561 lim_s=7.761
+[r3b_apex_cyclic_lif] step  1800/8000 (  59.0M tok) loss=3.9067 lr=0.00318 gnorm=0.71 sat=0.00% moe_min=0.75x tok/s=64.8k t=911s lim_f=2.837 lim_s=7.618
+[r3b_apex_cyclic_lif] step  2000/8000 (  65.5M tok) loss=3.6840 lr=0.00308 gnorm=0.59 sat=0.00% moe_min=0.80x tok/s=64.8k t=1012s lim_f=3.125 lim_s=7.591
+[r3b_apex_cyclic_lif] step  2200/8000 (  72.1M tok) loss=3.7067 lr=0.00297 gnorm=0.57 sat=0.00% moe_min=0.59x tok/s=64.8k t=1113s lim_f=3.239 lim_s=8.017
+[r3b_apex_cyclic_lif] step  2400/8000 (  78.6M tok) loss=3.6190 lr=0.00287 gnorm=0.60 sat=0.00% moe_min=0.72x tok/s=64.8k t=1214s lim_f=3.631 lim_s=8.182
+[r3b_apex_cyclic_lif] step  2600/8000 (  85.2M tok) loss=3.8159 lr=0.00277 gnorm=0.61 sat=0.00% moe_min=0.74x tok/s=64.8k t=1315s lim_f=3.786 lim_s=8.296
+[r3b_apex_cyclic_lif] step  2800/8000 (  91.8M tok) loss=3.4802 lr=0.00267 gnorm=0.60 sat=0.00% moe_min=0.70x tok/s=64.8k t=1416s lim_f=4.018 lim_s=7.687
+[r3b_apex_cyclic_lif] step  3000/8000 (  98.3M tok) loss=3.5577 lr=0.00256 gnorm=0.53 sat=0.00% moe_min=0.82x tok/s=64.8k t=1517s lim_f=4.234 lim_s=8.072
+[r3b_apex_cyclic_lif] step  3200/8000 ( 104.9M tok) loss=3.6586 lr=0.00246 gnorm=0.53 sat=0.00% moe_min=0.83x tok/s=64.8k t=1619s lim_f=4.375 lim_s=7.812
+[r3b_apex_cyclic_lif] step  3400/8000 ( 111.4M tok) loss=3.4718 lr=0.00236 gnorm=0.56 sat=0.00% moe_min=0.74x tok/s=64.8k t=1720s lim_f=4.429 lim_s=7.911
+[r3b_apex_cyclic_lif] step  3600/8000 ( 118.0M tok) loss=3.5133 lr=0.00226 gnorm=0.47 sat=0.00% moe_min=0.71x tok/s=64.8k t=1821s lim_f=4.482 lim_s=8.158
+[r3b_apex_cyclic_lif] step  3800/8000 ( 124.5M tok) loss=3.5999 lr=0.00215 gnorm=0.56 sat=0.00% moe_min=0.82x tok/s=64.8k t=1922s lim_f=4.508 lim_s=8.103
+[r3b_apex_cyclic_lif] step  4000/8000 ( 131.1M tok) loss=3.3630 lr=0.00205 gnorm=0.67 sat=0.00% moe_min=0.66x tok/s=64.8k t=2023s lim_f=4.518 lim_s=7.943
+[r3b_apex_cyclic_lif] EQUAL-TOKEN EVAL (131.1M tok): {'fineweb': 3.8748220056295395, 'philosophy': 4.276742085814476, 'code': 3.184533227235079, 'math': 2.9473414942622185, 'books': 3.4163980185985565, 'mean_5dom': 3.539967366307974}
+[r3b_apex_cyclic_lif] step  4200/8000 ( 137.6M tok) loss=3.6069 lr=0.00195 gnorm=0.55 sat=0.00% moe_min=0.72x tok/s=64.8k t=2125s lim_f=4.383 lim_s=8.249
+[r3b_apex_cyclic_lif] step  4400/8000 ( 144.2M tok) loss=3.4275 lr=0.00185 gnorm=0.51 sat=0.00% moe_min=0.63x tok/s=64.8k t=2226s lim_f=4.537 lim_s=7.700
+[r3b_apex_cyclic_lif] step  4600/8000 ( 150.7M tok) loss=3.4463 lr=0.00174 gnorm=0.56 sat=0.00% moe_min=0.82x tok/s=64.8k t=2327s lim_f=4.504 lim_s=7.662
+[r3b_apex_cyclic_lif] step  4800/8000 ( 157.3M tok) loss=3.4518 lr=0.00164 gnorm=0.59 sat=0.00% moe_min=0.67x tok/s=64.8k t=2428s lim_f=4.402 lim_s=8.076
+[r3b_apex_cyclic_lif] step  5000/8000 ( 163.8M tok) loss=3.3887 lr=0.00154 gnorm=0.50 sat=0.00% moe_min=0.74x tok/s=64.8k t=2529s lim_f=4.485 lim_s=7.720
+[r3b_apex_cyclic_lif] step  5200/8000 ( 170.4M tok) loss=3.4727 lr=0.00144 gnorm=0.66 sat=0.00% moe_min=0.86x tok/s=64.8k t=2630s lim_f=4.476 lim_s=7.820
+[r3b_apex_cyclic_lif] step  5400/8000 ( 176.9M tok) loss=3.2580 lr=0.00133 gnorm=0.53 sat=0.00% moe_min=0.85x tok/s=64.8k t=2732s lim_f=4.391 lim_s=7.802
+[r3b_apex_cyclic_lif] step  5600/8000 ( 183.5M tok) loss=3.4394 lr=0.00123 gnorm=0.60 sat=0.00% moe_min=0.79x tok/s=64.8k t=2833s lim_f=4.334 lim_s=7.575
+[r3b_apex_cyclic_lif] step  5800/8000 ( 190.1M tok) loss=3.2446 lr=0.00113 gnorm=0.52 sat=0.00% moe_min=0.68x tok/s=64.8k t=2934s lim_f=4.289 lim_s=7.334
+[r3b_apex_cyclic_lif] step  6000/8000 ( 196.6M tok) loss=3.3452 lr=0.00103 gnorm=0.51 sat=0.00% moe_min=0.77x tok/s=64.8k t=3035s lim_f=4.359 lim_s=7.433
+[r3b_apex_cyclic_lif] step  6200/8000 ( 203.2M tok) loss=3.4627 lr=0.00092 gnorm=0.49 sat=0.00% moe_min=0.79x tok/s=64.8k t=3136s lim_f=4.180 lim_s=7.526
+[r3b_apex_cyclic_lif] step  6400/8000 ( 209.7M tok) loss=3.3757 lr=0.00082 gnorm=0.56 sat=0.00% moe_min=0.75x tok/s=64.8k t=3237s lim_f=4.228 lim_s=7.224
+[r3b_apex_cyclic_lif] step  6600/8000 ( 216.3M tok) loss=3.1991 lr=0.00072 gnorm=0.50 sat=0.00% moe_min=0.80x tok/s=64.8k t=3338s lim_f=4.120 lim_s=7.258
+[r3b_apex_cyclic_lif] step  6800/8000 ( 222.8M tok) loss=3.2979 lr=0.00062 gnorm=0.59 sat=0.00% moe_min=0.80x tok/s=64.8k t=3440s lim_f=4.082 lim_s=7.165
+[r3b_apex_cyclic_lif] step  7000/8000 ( 229.4M tok) loss=3.3319 lr=0.00051 gnorm=0.46 sat=0.00% moe_min=0.77x tok/s=64.8k t=3541s lim_f=3.960 lim_s=7.134
+[r3b_apex_cyclic_lif] step  7200/8000 ( 235.9M tok) loss=3.3482 lr=0.00041 gnorm=0.56 sat=0.00% moe_min=0.76x tok/s=64.8k t=3642s lim_f=3.976 lim_s=7.332
+[r3b_apex_cyclic_lif] step  7400/8000 ( 242.5M tok) loss=3.4038 lr=0.00031 gnorm=0.49 sat=0.00% moe_min=0.75x tok/s=64.8k t=3743s lim_f=3.847 lim_s=7.184
+[r3b_apex_cyclic_lif] step  7600/8000 ( 249.0M tok) loss=3.2433 lr=0.00021 gnorm=0.47 sat=0.00% moe_min=0.79x tok/s=64.8k t=3844s lim_f=3.857 lim_s=7.019
+[r3b_apex_cyclic_lif] step  7800/8000 ( 255.6M tok) loss=3.3467 lr=0.00010 gnorm=0.47 sat=0.00% moe_min=0.89x tok/s=64.8k t=3945s lim_f=3.861 lim_s=6.948
+[r3b_apex_cyclic_lif] step  8000/8000 ( 262.1M tok) loss=3.3473 lr=0.00000 gnorm=0.49 sat=0.00% moe_min=0.77x tok/s=64.8k t=4047s lim_f=3.838 lim_s=6.993
+[r3b_apex_cyclic_lif] Running final 5-domain eval...
+[r3b_apex_cyclic_lif] FINAL 5-DOMAIN VAL: {'fineweb': 3.627500392496586, 'philosophy': 4.0640594735741615, 'code': 2.969212032854557, 'math': 2.7488473877310753, 'books': 3.204429879784584, 'mean_5dom': 3.3228098332881926}
+[r3b_apex_cyclic_lif] ABLATION (disable_limbic_slow): mean_5dom=3.4858 (delta=+0.1630)
+[r3b_apex_cyclic_lif] KV-EVICTION CARRY EVAL: {'philosophy': {'n_docs': 32, 'carried_s24': 3.9789121945699057, 'reset_s24': 3.999296188354492, 'swapped_s24': 4.036891142527263, 'eval_carry': 0.02038399378458644, 'swap_penalty': 0.05797894795735692}, 'books': {'n_docs': 32, 'carried_s24': 3.4698990186055503, 'reset_s24': 3.4940101305643716, 'swapped_s24': 3.4985684553782144, 'eval_carry': 0.02411111195882132, 'swap_penalty': 0.028669436772664092}}
+[r3b_apex_cyclic_lif] CYCLIC vs AR PARITY: {'train_passes': 2, 'loss_cyc_train': 4.667128562927246, 'loss_cyc6': 4.671309471130371, 'loss_ar': 4.670314788818359, 'ppl_cyc_train': 106.39180602802556, 'ppl_ar': 106.73133497571386, 'rel_ppl_gap_pct': 0.31811552602201204, 'rel_ppl_gap6_pct': 0.09951771725252458}
+[r3b_apex_cyclic_lif] WIDE CORTEX PROBE: tvd_l0=0.3510 tvd_l1=0.4588 no_lim_moe_delta=-0.00412
+[r3b_apex_cyclic_lif] CRITICALITY PROBE: {'beta_spectrum': {'min': 0.78295, 'p10': 0.83055, 'median': 0.98507, 'p90': 0.99836, 'max': 0.99934, 'frac_gt_099': 0.4414, 'mean_decay_log_shift': 0.2432, 'slow_scale': 1.5086}, 'lif_params': {'theta_mean': 0.3948, 'theta_std': 0.1054, 'kappa': 7.2987, 'lat_scale': 0.0206, 'beta2_median': 0.89}, 'psd_alpha_u': 1.5945, 'psd_alpha_z': 0.8924, 'z_firing_criticality': {'branching_sigma_cond': 1.6147, 'branching_sigma_mr': 0.4003, 'n_avalanches': 2481, 'mean_size': 38.35, 'p95_size': 130.0, 'max_size': 462.0, 'powerlaw_tau': 1.713}, 'lif_fire_rate_mean': 0.8156, 'lif_fire_rate_std': 0.3065, 'lif_spike_criticality': {'branching_sigma_cond': 1.0016, 'branching_sigma_mr': 0.9408, 'n_avalanches': 1125, 'mean_size': 30.96, 'p95_size': 107.0, 'max_size': 4001.0, 'powerlaw_tau': 1.601}}
+[r3b_apex_cyclic_lif] Saved checkpoint -> /workspace/wm_runs/r4_scaleup_262m/ckpt_r3b_apex_cyclic_lif.pkl
+[r3b_apex_cyclic_lif] Saved -> /workspace/wm_runs/r4_scaleup_262m/results_r3b_apex_cyclic_lif.json
+
+ALL ARMS COMPLETE -> /workspace/wm_runs/r4_scaleup_262m/shootout_summary.json
+
+=== SHOOTOUT SUMMARY (Equal Wall-Clock Final 5-Domain Mean Loss) ===
+  r3_control: final_5dom=3.3243 (262.1M tok @  85.2k tok/s) | eq_tok_5dom=3.5794 | skips=0
+  r3_ff_critical_lif: final_5dom=3.3341 (262.1M tok @  77.7k tok/s) | eq_tok_5dom=3.5568 | skips=0
+  r3b_apex_cyclic_lif: final_5dom=3.3228 (262.1M tok @  64.8k tok/s) | eq_tok_5dom=3.5400 | skips=0

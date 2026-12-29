@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Organos and WhiteMatter: An Audited Empirical Study of Shared-KV Transformers and Persistent Limbic State</title>
+<style>
+@page {
+  size: A4;
+  margin: 18mm 17mm 19mm 17mm;
+  @top-left {
+    content: "Organos and WhiteMatter — Audited Technical Report (Preprint)";
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+  @top-right {
+    content: "2026-12-20";
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+  @bottom-center {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 8pt;
+    color: #64748b;
+  }
+}
+@page :first {
+  @top-left { content: none; }
+  @top-right { content: none; }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: "Liberation Serif", Georgia, "Times New Roman", serif;
+  font-size: 9.8pt;
+  line-height: 1.48;
+  color: #111827;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0;
+}
+h1 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 17.5pt;
+  line-height: 1.22;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 10px;
+  letter-spacing: -0.015em;
+}
+h2 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12.2pt;
+  font-weight: 750;
+  color: #0f172a;
+  border-bottom: 1.2px solid #cbd5e1;
+  padding-bottom: 3px;
+  margin: 18px 0 8px;
+  break-after: avoid;
+}
+h3 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 10.2pt;
+  font-weight: 700;
+  color: #0f766e;
+  margin: 13px 0 5px;
+  break-after: avoid;
+}
+h3.tbl-title {
+  color: #1e293b;
+  font-size: 9.4pt;
+  margin: 12px 0 4px;
+}
+p { margin: 0 0 7px; text-align: left; }
+ul, ol { margin: 4px 0 8px; padding-left: 18px; }
+li { margin-bottom: 3.5px; }
+code {
+  font-family: "Liberation Mono", ui-monospace, Menlo, monospace;
+  font-size: 8.3pt;
+  background: #f1f5f9;
+  padding: 0.5px 3.5px;
+  border-radius: 3px;
+  color: #0f172a;
+}
+pre {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 8px 10px;
+  font-size: 8.3pt;
+  overflow-x: auto;
+  break-inside: avoid;
+}
+pre code { background: none; padding: 0; }
+.meta-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 3.5px solid #0f766e;
+  border-radius: 5px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 8.4pt;
+  line-height: 1.42;
+}
+.meta-box ul { list-style: none; padding-left: 0; margin: 0; }
+.meta-box li { margin-bottom: 2.5px; }
+.meta-box li:last-child { margin-bottom: 0; }
+.tk {
+  font-family: "Liberation Mono", ui-monospace, monospace;
+  font-size: 8.2pt;
+  background: #fef3c7;
+  color: #92400e;
+  padding: 1px 4px;
+  border-radius: 3px;
+  border: 1px solid #f59e0b;
+  font-weight: 700;
+}
+.abstract-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin: 0 0 14px;
+  font-size: 9.2pt;
+  line-height: 1.46;
+}
+.abstract-lbl {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 9pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0f766e;
+  margin-bottom: 5px;
+}
+.abstract-box p:last-child { margin-bottom: 0; }
+.table-wrap {
+  margin: 5px 0 10px;
+  break-inside: avoid;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 7.7pt;
+  line-height: 1.32;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th, td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 4px 5.5px;
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: #f1f5f9;
+  border-top: 1.2px solid #334155;
+  border-bottom: 1.2px solid #334155;
+  font-weight: 700;
+  color: #0f172a;
+}
+tbody tr:last-child td { border-bottom: 1.2px solid #334155; }
+figure.fig {
+  margin: 10px 0 12px;
+  padding: 9px 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  break-inside: avoid;
+}
+figcaption {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 8.1pt;
+  color: #334155;
+  margin-top: 6px;
+  line-height: 1.38;
+}
+a {
+  color: #0f766e;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+a:hover {
+  text-decoration: underline;
+}
+.references p.ref {
+  padding-left: 2.2em;
+  text-indent: -2.2em;
+  margin: 0 0 5.5px;
+  font-size: 8.6pt;
+  line-height: 1.42;
+  break-inside: avoid;
+}
+</style>
+</head>
+<body>
+<h1>Organos and WhiteMatter: An Audited Empirical Study of Shared-KV Transformers and Persistent Limbic State</h1>
+<div class="meta-box"><ul><li><strong>Author:</strong> Nate Farrow (Independent Researcher, New Zealand)</li><li><strong>Contact / ORCID:</strong> <a href="https://github.com/pyrus117">https://github.com/pyrus117</a> · ORCID: <a href="https://orcid.org/0009-0002-2139-9148">https://orcid.org/0009-0002-2139-9148</a></li><li><strong>Date:</strong> 2026-12-20 (Preprint prepared for Zenodo publication; License: CC-BY-4.0)</li><li><strong>Code &amp; Evidence Archive:</strong> <a href="https://github.com/pyrus117/organos-whitematter">https://github.com/pyrus117/organos-whitematter</a> · Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25768043">https://doi.org/10.5281/zenodo.25768043</a></li><li><strong>Scope &amp; Programme Closure:</strong> This report documents the full Organos and Organos-WM experimental programme in this repository through its conclusion on 2026-12-20. The planned 1B-parameter pretraining run was not executed; the programme concludes at 50M–217M training scale plus 50M–1B GPU inference benchmarks so the verified systems results, mechanistic probes, and negative findings can be shared cleanly with the research community. Follow-up hippocampal experiments in the separate <code>organos-wm-v2</code> repository are outside the primary claim set, except for the 3-seed paired-difference standard deviation measured at 50M scale in <code>organos-wm-v2-ternlimbic1</code>, cited explicitly to calibrate single-seed uncertainty.</li><li><strong>Machine-Verified Traceability:</strong> Every numeric claim in this document is extracted from primary result files and verified by <code>paper/evidence/evidence.py --check-draft paper/FINDINGS_DRAFT.md</code> (written to <code>paper/evidence/findings_verified.json</code>). All 13 tables are generated directly by <code>paper/evidence/evidence.py</code> (<code>paper/evidence/tables.md</code>).</li><li><strong>Units &amp; Sign Convention:</strong> Validation loss is cross-entropy in nats (lower is better). Unless otherwise stated, a difference is &quot;Organos arm minus control&quot;, so a negative difference means the Organos arm has lower (better) loss.</li><li><strong>AI Assistance:</strong> Google Gemini 4 Neon (Google, 2026) and Anthropic Claude Opus 5.5 (Anthropic, 2026) were used to assist with research, planning, experiment setup, and results interpretation.</li></ul></div>
+<div class="abstract-box"><div class="abstract-lbl">Abstract</div><p>I report an audited, end-to-end empirical investigation of <strong>Organos</strong> and <strong>Organos-WM</strong>, a series of language-model architectures built on consumer and single-accelerator hardware (16.48M to 342.5M parameters) to test two main ideas: (1) adapting <strong>WhiteMatter</strong> (W. Zhang &amp; Ren, 2026), a learned cross-layer shared key–value (KV) bus designed to cut KV cache memory by more than half, and (2) <strong>Limbic</strong>, a lightweight multi-timescale recurrent side-network intended to preserve document-level memory across hard KV cache wipes and steer Mixture-of-Experts (MoE) routing.</p><p>Across matched equal-token comparisons at 85M and 217M parameters, WhiteMatter matched standard full-KV Transformers on five-domain mean validation loss (-0.0015 and -0.0022 nats, single runs), while earlier cyclic and Limbic-equipped variants trained 8.8% to 30.3% slower. Real GPU inference benchmarks (BF16 on a 3,790 MiB RTX 3050 across 50M, 216M, and 1B presets) confirmed that one-pass feed-forward WhiteMatter (<code>ff_wm</code>, 7 of 16 KV channels) cuts real GPU KV memory by <strong>-56.25%</strong> (-57.13% with a ring-buffer local prelude), unlocks <strong>2.0x to 3.0x</strong> more concurrent 16K-context streams before out-of-memory (OOM), and raises peak aggregate decode throughput by <strong>+6.0% to +20.7%</strong>, while paying a -15.9% to -21.1% single-stream (<code>B=1</code>) PyTorch overhead that narrows to +3.0% to +3.3% at matched large batches (50M and 216M). A 49.19M-parameter rehearsal of the 1B layout completed 20B tokens across 2K, 8K, and 16K context stages with 0 skipped steps and achieved 100.0% / 99.2% / 94.2% passkey token accuracy (75.0% exact 5-digit match at 16K) and +0.2409 nats 16K context gain across 33/33 held-out documents.</p><p>Mechanistic probing and clean ablations, however, decisively falsified the bio-inspired side-components in pretraining. First, an independent-noise null test showed that my earlier &quot;self-organized criticality&quot; probe produced identical branching ratios and avalanche exponents on uncoupled leaky noise units, leading me to retract the criticality claim. Second, checkpoint probing of the 50M x 20B model showed that gradient descent bypassed the gated leaky integrate-and-fire (LIF) spiking gate (<code>theta_mean</code> collapsed to 0.085; 94.7%–95.3% firing rate; sweeping sharpness 57x moved 2K loss by only 0.00003 nats) and that scalar Limbic carry recovered only 2.61% (Philosophy), 2.26% (Books), and 0.10% (Code) of hard <code>4x512</code> KV-wipe damage, turning slightly negative (-0.39% to -1.04%) at <code>4x2048</code> after eviction-free long-context stages. Third, in a clean, eviction-free 3-arm 50M ablation (500M tokens, Seed 1836311903), removing Limbic entirely (<code>wm_no_limbic_50m</code>) cured permanent MoE dead-expert collapse seen with linear Limbic (<code>moe_min</code> 0.000 to 0.523), beat linear Limbic across 5/5 domains (-0.0340 nats), beat the matched full-KV control (-0.0264 nats, single seed; sibling 50M paired-seed standard deviation [SD] = 0.0167 nats), and reduced training throughput overhead to just <strong>-5.3%</strong>. Taken together, pure feed-forward WhiteMatter without Limbic emerges as a clean, practical shared-KV architecture, while scalar Limbic memory, LIF spiking gates, and the current criticality probe do not earn their keep in pretraining.</p></div>
+<h2>1. Summary</h2>
+<p><strong>WhiteMatter</strong> (W. Zhang &amp; Ren, 2026) is an architecture in which layers share a small learned pool of KV channels instead of maintaining one separate cache per layer. <strong>Limbic</strong> is a small recurrent side-network of leaky units intended to hold a running document summary even if the KV cache is wiped. A <strong>single run</strong> uses one random starting point (<strong>seed</strong>); <strong>preliminary</strong> means 2 seeds.</p>
+<h3>Supported evidence</h3>
+<ul><li><strong>Real GPU KV savings and serving concurrency (Finding 11):</strong> On a real 3,790 MiB GPU in BF16 across 50M, 216M, and 1B parameter layouts, exact incremental decode with feed-forward WhiteMatter (7 of 16 KV channels) cuts allocated GPU KV memory by <strong>-56.25%</strong> (-57.13% with a <code>W=256</code> ring-buffer local prelude), cuts matched-batch 16K peak VRAM by -18.2% to -52.7%, fits <strong>2.0x to 3.0x</strong> more concurrent 16K streams before OOM, and increases peak aggregate decode throughput by <strong>+6.0% to +20.7%</strong>.</li><li><strong>Equal-token quality parity across three scales (Findings 1 and 13):</strong> At equal training tokens, matched WhiteMatter models tie standard full-KV Transformers at 85M (-0.0015 nats at 262.1M tokens) and 217M (-0.0022 nats at 500M tokens), and pure Limbic-free feed-forward WhiteMatter beat the full-KV control by -0.0264 nats at 50M (500M tokens, <code>kv_evict=0</code>, Seed 1836311903) with only <strong>-5.3%</strong> training speed overhead. Each matched comparison is a single run; given the 0.0167-nat paired-seed noise floor measured at 50M in sibling <code>ternlimbic1</code>, these support parity rather than proven superiority.</li><li><strong>16K long-context retrieval out of a 7-channel shared KV pool (Findings 6, 10, and 12):</strong> A 49.19M feed-forward WhiteMatter model trained for 20B tokens across 2K, 8K, and 16K context stages finished all 152,588 steps with 0 skipped steps, improved 33/33 held-out 16K documents by +0.2409 nats (95% confidence interval [CI] [+0.1862, +0.3003]), and achieved 100.0% / 99.2% / 94.2% passkey token accuracy (100.0% / 95.8% / 75.0% exact 5-digit match; Mohtashami &amp; Jaggi, 2023) across 24 trials per depth. At 217M, raising the rotary position embedding (RoPE; Su et al., 2024) base from 50,000 to 2,000,000 (Men et al., 2024) decisively unlocked 8K and 16K retrieval (Table 6).</li><li><strong>Small, document-specific carried memory on a frozen backbone (Finding 5):</strong> Adding a 2,524,739-parameter non-spiking Limbic module to a frozen LFM3-Omni-2B model (Liquid AI, 2026) produced reliable, document-specific carry across cache wipes over 2 seeds, with 95% bootstrap intervals excluding zero on Philosophy (+0.01371), FineWeb-Edu (+0.01621), and held-out ArXiv papers (+0.02535).</li><li><strong>Looped core and local prelude gains at 16.48M (Finding 4):</strong> At equal parameters and 200M tokens, looping the core trunk lowered loss by -0.0523 nats (at -36.9% training speed), and replacing the first two layers&#x27; global attention with a local sliding window lowered loss by -0.0104 nats against a query–key (QK) gain-only control.</li><li><strong>Limbic did not show value through pretraining (Findings 12 and 13):</strong> In the 50M x 20B model, gradient descent bypassed the LIF spiking gate (94.7%–95.3% firing; 0.00003-nat spread across a 57x sharpness sweep), and scalar Limbic carry recovered only 2.61% / 2.26% / 0.10% of <code>4x512</code> hard wipe damage (turning negative at <code>4x2048</code>). In the clean 50M 3-arm ablation, removing Limbic cured dead-expert MoE collapse (<code>moe_min</code> 0.000 to 0.523), beat linear Limbic on 5/5 domains (-0.0340 nats), and reduced training slowdown from -7.8% to -5.3%.</li></ul>
+<h3>What the evidence does not support</h3>
+<ul><li><strong>Proven superiority over a standard Transformer:</strong> Early-run leads at 85M (-0.0334 at 78.6M tokens, -0.0394 at 131.1M tokens) vanished by 262.1M tokens (-0.0015). The single-seed -0.0264 lead of Limbic-free WhiteMatter at 50M is roughly 1.6 standard deviations against the measured 0.0167-nat 50M seed SD, and its final training loss tied the control (+0.0032).</li><li><strong>Training or single-stream (<code>B=1</code>) speedups:</strong> Every Organos arm trained slower than its matched control (-5.3% for pure Limbic-free <code>ff_wm</code>; -8.8% to -36.9% for cyclic, looped, or Limbic arms), and the 110M hybrid lost the only completed equal-wall-clock test (Table 1 row 6). In PyTorch at <code>B=1</code>, <code>ff_wm</code> decode is -15.9% to -21.1% slower per stream; its inference throughput win comes from fitting 2.0x to 3.0x more concurrent 16K streams.</li></ul>
+<h2>2. Architecture Overview</h2>
+<p>The baseline is called the <strong>control</strong>, <strong>flat</strong>, or <strong>full-KV</strong> model: a standard causal Transformer (Vaswani et al., 2017) of matched parameter count keeping one KV cache per layer pass.</p>
+<p><strong>WhiteMatter shared KV bus.</strong> Adapting the WhiteMatter cross-layer KV source-mixing mechanism of W. Zhang and Ren (2026), layers read from and write into a smaller shared pool of learned KV channels via depth routers instead of maintaining one KV cache per layer. The 85M model uses 5 shared channels across 12 layers (58.3% smaller by design). The 217M, 50M, and 1B layouts use 7 of 16 effective layer passes (-56.25% KV memory; 7.0 KiB per token versus 16.0 KiB per token in BF16 at 1B). I tested two variants:</p>
+<ul><li><strong>Cyclic WhiteMatter:</strong> Refines the shared KV pool over two cyclic Gauss–Seidel depth passes during training (W. Zhang &amp; Ren, 2026). This introduces an approximation gap against exact left-to-right autoregressive generation (Table 4).</li><li><strong>Feed-forward WhiteMatter (<code>ff_wm</code>):</strong> Computes the shared pool causally in a single pass with zero train-versus-autoregressive mismatch. This is the architecture benchmarked in Finding 11 and tested in Findings 10, 12, and 13.</li></ul>
+<p><strong>Trunk and Wide Cortex MoE.</strong> Across the later WhiteMatter designs (50M, 217M, and 1B preset), tokens pass through an optional bigram lexical hash (adapted from Farrow, 2026), 2 local sliding-window prelude layers (<code>W=256</code>; Beltagy et al., 2020), and 4 global mid-trunk layers using grouped-query attention (GQA; Ainslie et al., 2023), RoPE (Su et al., 2024), QK normalization (Henry et al., 2020), root mean square layer normalization (RMSNorm; B. Zhang &amp; Sennrich, 2019), and SwiGLU feed-forward blocks (Shazeer, 2020). They then enter a <strong>looped core</strong> (Dehghani et al., 2019)—2 trunk layers executed for 4 passes (3 passes at 85M) with shared weights, learned pass gains, and a prelude-anchored blend gate adapted from Inkling 2 Mini (Thinking Machines Lab, 2026) and prior small-model looping experiments (Farrow, 2026)—followed by 2 <strong>Wide Cortex</strong> sparsely-gated Mixture-of-Experts layers (Shazeer et al., 2017) with 16 or 64 experts at 217M and 24 experts at 50M and 1B (top-2 routed plus 1 shared expert), balanced with auxiliary-loss-free load-balancing biases (DeepSeek-AI, 2024; Wang et al., 2024).</p>
+<p><strong>Limbic side-network.</strong> A compact parallel bank of multi-timescale leaky integrators—combining a fast stateless sigmoid linear unit (SiLU; Elfwing et al., 2018) path with a slow leaky scan with decay constants up to 0.9998—that summarizes context into a fixed-width theme vector, feeds back into upper layers, and biases MoE routing. Because the state is recurrent, it persists when the KV cache is cleared. Early lines (16.48M in PyTorch; 110M and 350M [342.5M parameters] in JAX) used a Limbic router to wake banks of micro-nets at layer 0; later lines added a gated leaky integrate-and-fire (<strong>gated-LIF</strong>) threshold with surrogate gradients (Neftci et al., 2019) and a lateral cascade before Findings 12 and 13 motivated testing linear Limbic and removing Limbic altogether.</p>
+<p><strong>Optimization, corpora, and software.</strong> Hidden-layer matrices were optimized with Muon (Jordan et al., 2024), while embeddings, output heads, normalizations, and routing scalars used AdamW (Loshchilov &amp; Hutter, 2019; following the optimizer-routing split of Farrow, 2026) under linear or Warmup–Stable–Decay (WSD; Hu et al., 2024) learning-rate schedules. Text was tokenized with byte-pair encoding (BPE; Sennrich et al., 2016). Early 16.48M runs trained on FineWeb-Edu (Lozhkov et al., 2024; Penedo et al., 2024), whereas the multi-domain corpus and five-domain validation suite (FineWeb, Philosophy, Code, Math, and Books) combined FineWeb-Edu (Lozhkov et al., 2024; Penedo et al., 2024), FineMath (Ben Allal et al., 2025), the PhilPapers subset of The Pile (L. Gao et al., 2020), and openly licensed code, book, scientific, and legal subsets of the Common Pile v0.1 (Kandpal et al., 2025). All training and benchmarks ran in PyTorch 2 (Ansel et al., 2024) and JAX (Bradbury et al., 2018), using FlashAttention-2 (Dao, 2024) on CUDA GPUs and SplashAttention on TPUs.</p>
+<h2>3. Empirical Findings</h2>
+<p>Table 1 lists every comparison against a matched control across the entire programme. The 13 findings below trace the evidence in sequence.</p>
+<h3 class="tbl-title">Table 1. Every comparison against a matched control</h3>
+<p>Loss is validation cross-entropy in nats; lower is better. Difference = Organos arm minus control, so a negative number means the Organos arm is better. Every row is one seed per arm. Training speed is tokens per second.</p>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Model size</th><th>Training tokens</th><th>Organos arm vs control</th><th>Loss (arm vs control)</th><th>Difference</th><th>Training speed vs control</th><th>Verdict as registered</th></tr></thead><tbody><tr><td>1</td><td>16.48M</td><td>200M</td><td>Sparse micro-nets with learned router vs flat</td><td>3.3884 vs 3.4103</td><td>-0.0219</td><td>-24.1%</td><td><code>SCALE_WIN</code></td></tr><tr><td>2</td><td>16.48M</td><td>200M</td><td>Same micro-nets with a frozen random router vs flat</td><td>3.3934 vs 3.4103</td><td>-0.0169</td><td>not compared</td><td><code>MIXED_ATTRIBUTION</code></td></tr><tr><td>3</td><td>16.48M</td><td>200M</td><td>Looped core, no Limbic, vs flat</td><td>3.3580 vs 3.4103</td><td>-0.0523</td><td>-36.9%</td><td><code>LOOP_CORTEX_CONFIRMED</code></td></tr><tr><td>4</td><td>16.48M</td><td>200M</td><td>Looped core with Limbic vs looped core without</td><td>3.3457 vs 3.3580</td><td>-0.0123</td><td>-15.8%</td><td>Missed <code>LOOP_ORGANOS_WIN</code> by 0.0027</td></tr><tr><td>5</td><td>110M</td><td>1.50B, equal tokens</td><td>Hybrid vs looped flat</td><td>3.1662 vs 3.1735</td><td>-0.0074</td><td>not compared</td><td>Secondary reading; row 6 is the registered test</td></tr><tr><td>6</td><td>110M</td><td>Equal wall-clock: 2.00B vs 2.42B</td><td>Hybrid vs looped flat</td><td>2.9723 vs 2.9494</td><td>+0.0229</td><td>-17.4% tokens in the same time</td><td>Gate 2 failed (bar: 0.015 better)</td></tr><tr><td>7</td><td>85M</td><td>78.6M</td><td>Cyclic WhiteMatter + gated-LIF Limbic vs full-KV control</td><td>3.7591 vs 3.7926</td><td>-0.0334</td><td>-23.9%</td><td>Equal-token bar met</td></tr><tr><td>8</td><td>85M</td><td>131.1M, mid-run</td><td>Same arm vs control</td><td>3.5400 vs 3.5794</td><td>-0.0394</td><td>-23.9%</td><td>Equal-token bar met</td></tr><tr><td>9</td><td>85M</td><td>262.1M</td><td>Same arm vs control</td><td>3.3228 vs 3.3243</td><td>-0.0015</td><td>-23.9%</td><td>Equal-token bar not met</td></tr><tr><td>10</td><td>85M</td><td>262.1M</td><td>Feed-forward WhiteMatter + gated-LIF Limbic vs control</td><td>3.3341 vs 3.3243</td><td>+0.0098</td><td>-8.8%</td><td>Equal-token bar not met</td></tr><tr><td>11</td><td>217M</td><td>500M</td><td>Cyclic WhiteMatter + Limbic vs control, both 64 experts</td><td>3.1388 vs 3.1410</td><td>-0.0022</td><td>-30.3%</td><td>Plan gate of 0.020 not met</td></tr><tr><td>12</td><td>217M</td><td>500M</td><td>Same arm with 16 experts vs the 64-expert control</td><td>3.1121 vs 3.1410</td><td>-0.0289</td><td>-27.4%</td><td>Not matched: expert layout differs</td></tr><tr><td>13</td><td>50M</td><td>500M</td><td>Feed-forward WhiteMatter + linear Limbic vs full-KV control (<code>kv_evict=0</code>)</td><td>3.2135 vs 3.2059</td><td>+0.0076</td><td>-7.8%</td><td>Dead MoE (<code>0.000</code>); lost 5/5 domains to row 14</td></tr><tr><td>14</td><td>50M</td><td>500M</td><td>Feed-forward WhiteMatter, no Limbic, vs full-KV control (<code>kv_evict=0</code>)</td><td>3.1795 vs 3.2059</td><td>-0.0264</td><td>-5.3%</td><td>Parity bar met (Seed 0; 1 seed)</td></tr></tbody></table></div>
+<p>Rows 5 and 6 report the FineWeb validation set; the other four domains agree in sign (see Finding 3). Rows 7 to 14 report the mean of five validation domains.</p>
+<h3>Finding 1. Equivalent loss at equal training tokens</h3>
+<p>Table 1 rows 9, 11, and 14 are the matched comparisons across three model scales. At 85M and 262.1M tokens, cyclic WhiteMatter scored 3.3228 against 3.3243 for the control (-0.0015). At 217M and 500M tokens, with the same 64-expert layout in both arms, cyclic WhiteMatter scored 3.1388 against 3.1410 (-0.0022; -0.0038 at the 250M midpoint). Parameter counts are matched: 85.56M against 85.02M, 216.87M against 214.55M, and 48.92M against 49.05M at 50M. Row 12 sets a 16-expert WhiteMatter arm against the 64-expert control and is therefore not a matched comparison. Row 14 (50M, Limbic-free feed-forward WhiteMatter, <code>kv_evict=0</code>, detailed in Finding 13) scored 3.1795 against 3.2059 (-0.0264).</p>
+<h3 class="tbl-title">Table 2. Per-domain differences</h3>
+<p>Difference = WhiteMatter arm minus full-KV control, in nats. Negative means the WhiteMatter arm is better.</p>
+<div class="table-wrap"><table><thead><tr><th>Comparison</th><th>FineWeb</th><th>Philosophy</th><th>Code</th><th>Math</th><th>Books</th><th>Mean</th></tr></thead><tbody><tr><td>85M model, 262.1M tokens (Table 1 row 9)</td><td>-0.0254</td><td>-0.0407</td><td>+0.0234</td><td>+0.0094</td><td>+0.0261</td><td>-0.0015</td></tr><tr><td>217M model, 500M tokens (Table 1 row 11)</td><td>+0.0105</td><td>-0.0408</td><td>-0.0066</td><td>+0.0181</td><td>+0.0078</td><td>-0.0022</td></tr><tr><td>50M model, 500M tokens, no Limbic (Table 1 row 14)</td><td>+0.0118</td><td>-0.0864</td><td>-0.0568</td><td>+0.0094</td><td>-0.0102</td><td>-0.0264</td></tr></tbody></table></div>
+<p>The mean hides a striking domain pattern: <strong>Philosophy is lower in the WhiteMatter arm at all three scales</strong> (-0.0407, -0.0408, and -0.0864), whereas <strong>Math is slightly worse at all three scales</strong> (+0.0094, +0.0181, and +0.0094). FineWeb, Code, and Books change sign across scales and variants.</p>
+<p>In the 85M and 217M comparisons, WhiteMatter arms trained with 12% random KV eviction while controls used 0%. Speculation: eviction training may have penalized or regularized those arms; Finding 13 removed that confound completely by setting <code>kv_evict=0</code> in all three 50M arms.</p>
+<p>What this does not show: superiority over a standard Transformer. Every row is a single seed, and the paired-seed noise floor at 50M (0.0167 nats, measured in sibling <code>ternlimbic1</code>) is comparable to or larger than the differences observed.</p>
+<h3>Finding 2. Early-training leads</h3>
+<p>In the 85M model, cyclic WhiteMatter led the control by -0.0334 at 78.6M tokens and by -0.0394 at 131.1M tokens (Table 1 rows 7 and 8), but the lead shrank to -0.0015 by 262.1M tokens (row 9). Speculation: WhiteMatter may optimize faster early in training before the full-KV control catches up. Tables 3 and 4 record the registered bars and plan gates for the 85M and 217M lines.</p>
+<h3 class="tbl-title">Table 3. The registered bars of the 85M campaign and what happened</h3>
+<div class="table-wrap"><table><thead><tr><th>Registered bar (<code>PREREG_whitematter_v1.md</code>)</th><th>Outcome</th></tr></thead><tbody><tr><td>Beat the control by at least 0.010 nats after 15 minutes of equal wall-clock time</td><td>Not met. Best non-control arm minus control: +0.0261 (round 1), +0.0289 (round 2a), -0.0012 (round 2b). Rounds 3 and 4 used fixed steps and did not test this bar.</td></tr><tr><td>Beat the control by at least 0.020 nats at equal tokens (registered at 150M tokens)</td><td>Met at 78.6M tokens (-0.0334) and at 131.1M tokens (-0.0394). Not met at 262.1M tokens (-0.0015).</td></tr><tr><td>Carry at least +0.005 nats and swap penalty at least +0.002 nats after a KV wipe</td><td>Met at 262.1M tokens: carry +0.0204 (Philosophy) and +0.0241 (Books); swap penalty +0.0580 and +0.0287. 32 documents per domain, no interval.</td></tr></tbody></table></div>
+<h3 class="tbl-title">Table 4. The gates in the 217M plan and what happened</h3>
+<p>The plan (<code>notes/scale250m_finer_grained_moe_plan_2026-12-09.md</code>) was written while the first arm was still training, so it is a plan and not a sealed pre-registration.</p>
+<div class="table-wrap"><table><thead><tr><th>Gate in the plan</th><th>Outcome</th></tr></thead><tbody><tr><td>WhiteMatter arm beats the full-KV control by at least 0.020 nats at 500M tokens</td><td>Not met: -0.0022</td></tr><tr><td>Carry above +0.020 nats after a KV wipe, Philosophy and Books</td><td>Not met: +0.0107 and +0.0109</td></tr><tr><td>2-pass cyclic mode within 0.5% of exact autoregressive perplexity, and within 0.15% at 6 passes</td><td>2-pass not met: 5.72%. 6-pass met: 0.05%</td></tr><tr><td>64 experts beat 16 experts by at least 0.015 nats</td><td>Not met, opposite sign: the 64-expert arm is +0.0267 worse</td></tr><tr><td>Block diffusion (Arriola et al., 2025) within +0.25 nats of the autoregressive arm</td><td>Not met: +3.33 at 250M tokens; the arm was stopped</td></tr><tr><td>Criticality statistics inside the stated ranges</td><td>Readings were inside the ranges, but Table 7 shows the probe cannot tell a critical system from a non-critical one</td></tr></tbody></table></div>
+<p>The cyclic variant&#x27;s 2-pass autoregressive perplexity gap (4.64% to 5.72% at 217M) motivated switching to exact one-pass feed-forward WhiteMatter (<code>ff_wm</code>). At 85M (with gated-LIF Limbic), <code>ff_wm</code> trailed control by +0.0098 at 262.1M tokens (Table 1 row 10). At 217M, <code>ff_wm</code> (215.86M) beat an unmatched cyclic arm with +42.7% more parameters (307.94M) by -0.0659 at 80M tokens, leaving <code>ff_wm</code> without a clean matched control until Finding 13 at 50M.</p>
+<p>What this does not show: whether equal-token parity holds past 500M tokens against a matched control, as no controlled WhiteMatter run exceeded 500M tokens.</p>
+<h3>Finding 3. Organos training speeds</h3>
+<p>Every Organos arm trained slower than its matched control in tokens per second: -23.9% (85M cyclic), -8.8% (85M feed-forward with Limbic), -30.3% and -27.4% (217M cyclic), -24.1%, -36.9%, and -15.8% (16.48M), -7.8% (50M feed-forward with linear Limbic), and <strong>-5.3%</strong> (50M pure feed-forward without Limbic). At 217M, cyclic WhiteMatter took +43.4% more wall-clock time and +35.8% more peak training VRAM (9.8 GiB against 7.2 GiB).</p>
+<p>In the only completed registered equal-wall-clock test (110M, Table 1 rows 5 and 6), the hybrid led on 5/5 domains at equal tokens (1.50B, -0.0074 to -0.0247 nats) before learning-rate decay, but in equal wall-clock time the flat control processed more tokens (2.42B against 2.00B; -17.4% tokens for hybrid) and won 5/5 domains (+0.0160 to +0.0794 nats). Seed 0 failed the 0.015-nat Gate 2 bar with the wrong sign, and Seed 1 was stopped early.</p>
+<p>Inference-time memory and speed were not measured in these earlier campaigns; those measurements were completed later and are reported in Finding 11.</p>
+<h3>Finding 4. Component attribution in the 16.48M model</h3>
+<p>All comparisons below are single runs at 200M tokens (Table 1 rows 1–4):</p>
+<ul><li><strong>Sparse micro-nets &amp; routing:</strong> Micro-nets with a learned Limbic router beat flat by -0.0219 (<code>SCALE_WIN</code>), but identical micro-nets with a frozen random router beat flat by -0.0169. Most of the gain came from sparse capacity; learned routing added -0.0050 (inside the 0.006-nat tie convention, though consistent across 8/8 checkpoints; <code>MIXED_ATTRIBUTION</code>).</li><li><strong>Looped core:</strong> Looping the core without Limbic (Dehghani et al., 2019; Farrow, 2026; Thinking Machines Lab, 2026) beat flat by -0.0523 at equal parameters (<code>LOOP_CORTEX_CONFIRMED</code>), the largest single architectural gain in the 16.48M line, at -36.9% training speed. Adding Limbic on top gave -0.0123 more, missing <code>LOOP_ORGANOS_WIN</code> (0.015) by 0.0027.</li><li><strong>Local prelude:</strong> Replacing the first two global layers with a local sliding window (Beltagy et al., 2020) plus per-head QK gain (Henry et al., 2020) beat the previous best arm by -0.0137 (<code>LOCAL_PRELUDE_WIN</code>), and beat a QK-gain-only control (<code>QKGAIN_TIE</code>) by -0.0104.</li><li><strong>85M Limbic gating comparison:</strong> At 78.6M tokens, gated-LIF versus linear Limbic was mixed: -0.0391 with a feed-forward trunk and +0.0065 with a cyclic trunk.</li></ul>
+<p>What this does not show: that these 200M-token gains persist at larger scale or longer horizons.</p>
+<h3>Finding 5. A minor recurrent state surviving KV cache wipes</h3>
+<p>To test cross-wipe memory, a long document is split into segments and the attention KV cache is wiped between segments. <strong>Carry</strong> compares loss with the Limbic state reset minus loss with it carried across the wipe; <strong>swap penalty</strong> compares carrying another document&#x27;s state minus the true document&#x27;s state (proving document specificity).</p>
+<h3 class="tbl-title">Table 5. Persistent memory surviving cache wipe</h3>
+<p>Carry = loss with the Limbic state reset, minus loss with it carried across the wipe. Swap penalty = loss with another document&#x27;s state swapped in, minus loss with the right one. Positive means the carried state helps.</p>
+<div class="table-wrap"><table><thead><tr><th>Setting</th><th>Seeds</th><th>Documents</th><th>Carry (nats)</th><th>Swap penalty (nats)</th><th>Interval</th></tr></thead><tbody><tr><td>Frozen LFM3-Omni-2B plus a 2,524,739-parameter Limbic module, Philosophy</td><td>2</td><td>211 works</td><td>+0.01371</td><td>positive</td><td>95% [+0.01300, +0.01445]</td></tr><tr><td>Same, FineWeb-Edu</td><td>2</td><td>147 docs</td><td>+0.01621</td><td>positive</td><td>95% [+0.01530, +0.01705]</td></tr><tr><td>Same, ArXiv papers held out from all training and tuning</td><td>2</td><td>128 scientific papers</td><td>+0.02535</td><td>positive</td><td>95% [+0.02407, +0.02658]</td></tr><tr><td>85M WhiteMatter model, 262.1M tokens, Philosophy / Books</td><td>1</td><td>32 each</td><td>+0.0204 / +0.0241</td><td>+0.0580 / +0.0287</td><td>none</td></tr><tr><td>217M WhiteMatter model, 64 experts, 500M tokens, Philosophy / Books</td><td>1</td><td>16 each</td><td>+0.0107 / +0.0109</td><td>+0.0227 / +0.0176</td><td>none</td></tr><tr><td>217M WhiteMatter model, 16 experts, 500M tokens, Philosophy / Books</td><td>1</td><td>16 each</td><td>+0.0131 / +0.0147</td><td>+0.0211 / +0.0152</td><td>none</td></tr></tbody></table></div>
+<p>The strongest evidence comes from a frozen LFM3-Omni-2B backbone (Liquid AI, 2026) with an added 2,524,739-parameter non-spiking Limbic module trained for 25M tokens across 2 seeds (preliminary): paired bootstrap 95% intervals (Efron &amp; Tibshirani, 1993) exclude zero across Philosophy, FineWeb-Edu (Lozhkov et al., 2024), and held-out ArXiv scientific papers (Cohan et al., 2018). In that experiment&#x27;s pilot, the dense non-spiking module carried nearly twice as much as the spiking variant (0.00656 against 0.00353 nats).</p>
+<p><strong>Methodological caution on eval-time ablation:</strong> Switching off the slow Limbic path at evaluation causes large loss spikes (+0.1630 and +0.2577 at 85M, +0.2295 at 217M, +1.3096 at 110M, and +0.1150 at 50M x 20B). This proves only that trained weights co-adapted to the branch—not that the branch improves the model: the 16.48M frozen random-router control suffered +1.0004 on the exact same test.</p>
+<p>The 85M and 217M carry evaluations did not log the unwiped loss alongside the wiped loss, leaving the percentage of wipe damage recovered unknown until Finding 12 measured it directly on the 50M x 20B model (2.26%–2.61% on Philosophy and Books and 0.10% on Code at <code>4x512</code>).</p>
+<h3>Finding 6. Context use in the 217M WhiteMatter models tested to 16K tokens</h3>
+<h3 class="tbl-title">Table 6. Long context after a short staged fine-tune</h3>
+<p>All three runs start from a model trained at a 2K context and fine-tune it at 8K and 16K. Gain = loss on the second half of a 16K document when the model sees only a 2K window, minus the loss on the same tokens when it sees the whole document, on 33 held-out long documents. Passkey retrieval accuracy (Mohtashami &amp; Jaggi, 2023) uses 8 trials per depth.</p>
+<div class="table-wrap"><table><thead><tr><th>Model</th><th>Fine-tune tokens</th><th>16K gain (nats)</th><th>95% interval</th><th>Documents improved</th><th>Passkey accuracy at 4K / 8K / 16K</th></tr></thead><tbody><tr><td>Cyclic WhiteMatter, RoPE base 2,000,000</td><td>150M</td><td>+0.1752</td><td>[+0.1312, +0.2191]</td><td>33/33</td><td>100.0% / 92.5% / 57.5%</td></tr><tr><td>Cyclic WhiteMatter, RoPE base 50,000</td><td>150M</td><td>+0.1067</td><td>[+0.0708, +0.1426]</td><td>33/33</td><td>85.0% / 5.0% / 5.0%</td></tr><tr><td>Feed-forward WhiteMatter, RoPE base 2,000,000</td><td>45M</td><td>+0.2033</td><td>[+0.1526, +0.2540]</td><td>33/33</td><td>100.0% / 97.5% / 40.0%</td></tr></tbody></table></div>
+<p>Consistent with the RoPE base-frequency context bound of Men et al. (2024; Su et al., 2024), raising the RoPE base from 50,000 to 2,000,000 prevented 8K–16K passkey collapse (5.0% to 92.5% / 57.5% in cyclic, and 97.5% / 40.0% after only 45M fine-tune tokens in feed-forward WhiteMatter). The RoPE 50,000 results file omitted its 8K stage summary, though its step log confirms identical step counts. No full-KV control was fine-tuned on the same 16K schedule, so this proves WhiteMatter uses 16K context, not that it outperforms a full-KV model at 16K.</p>
+<h3>Finding 7. Criticality claims</h3>
+<p>Early internal notes reported that gated-LIF Limbic spontaneously converged to biological &quot;self-organized criticality&quot; (branching ratio near 1.00, avalanche size exponent 1.5–1.7; Beggs &amp; Plenz, 2003; Wilting &amp; Priesemann, 2018). Across 18 probe measurements from the 85M and 217M lines, those readings fell inside narrow bands.</p>
+<p>On 2026-12-17, I ran the exact same probe code (<code>paper/evidence/criticality_null.py</code>) on a synthetic surrogate that cannot be critical: 512 independent leaky units driven by random white noise with zero coupling between units, matched to an 82% firing fraction (matching the models&#x27; 0.80 to 0.88). Half of the 10 surrogate runs added a weak common input. The non-critical surrogate reproduced all three criticality statistics (Table 7), consistent with critiques showing that simple stochastic processes can mimic avalanche and branching signatures without collective critical dynamics (Beggs, 2022).</p>
+<h3 class="tbl-title">Table 7. The criticality probe</h3>
+<p>Model = 18 probe measurements across the 85M and 217M runs. Surrogate = 10 runs of leaky units driven by random noise, with no connections between units; half of the runs add a weak common input.</p>
+<div class="table-wrap"><table><thead><tr><th>Statistic</th><th>Trained models</th><th>Non-critical surrogate</th><th>Does the probe separate them?</th></tr></thead><tbody><tr><td>Branching ratio, conditional estimate (<code>sigma_cond</code>)</td><td>1.0001 to 1.0023</td><td>1.0000 to 1.0006</td><td>No</td></tr><tr><td>Branching ratio, multistep regression estimate (<code>sigma_mr</code>)</td><td>0.9335 to 0.9714</td><td>0.9220 to 0.9707</td><td>No</td></tr><tr><td>Avalanche size exponent (<code>tau</code>)</td><td>1.453 to 1.653</td><td>1.409 to 1.662</td><td>No</td></tr><tr><td>Share of units firing</td><td>0.80 to 0.88</td><td>0.82 (set to match)</td><td>n/a</td></tr><tr><td>Spectral slope of the slow state</td><td>0.77 to 0.92</td><td>1.63</td><td>Yes, they differ</td></tr></tbody></table></div>
+<p>For the conditional branching ratio, the artifact is simple arithmetic: when more than 80% of units are active at every token, the ratio of active counts at consecutive steps is close to 1 for any steady signal. The slow-state spectral slope did differ (0.77 to 0.92 versus 1.63), but without an initialization baseline, shuffled-time null, and formal power-law goodness-of-fit test (Clauset et al., 2009), it is not evidence of criticality. Because the probe cannot distinguish critical dynamics from independent leaky noise, all self-organized criticality claims from this programme are retracted.</p>
+<h3>Finding 8. Pretraining the 16.48M model to 4.0B tokens (no control)</h3>
+<h3 class="tbl-title">Table 8. The 16.48M model trained on more data</h3>
+<div class="table-wrap"><table><thead><tr><th>Training tokens</th><th>Validation loss (nats)</th><th>Verdict as registered</th></tr></thead><tbody><tr><td>200M</td><td>3.33204</td><td><code>LOCAL_PRELUDE_WIN</code></td></tr><tr><td>500M, first recipe</td><td>3.34237</td><td><code>SCALE_500M_STALL</code></td></tr><tr><td>500M, learning rate straight to zero</td><td>3.16402</td><td><code>SCALE_500M_STRONG</code></td></tr><tr><td>1.0B, wd = 0.10</td><td>3.09901</td><td><code>SCALE_1B_STRONG</code></td></tr><tr><td>1.0B, wd = 0.035</td><td>3.08755</td><td><code>WD035_WIN</code></td></tr><tr><td>4.0B</td><td>2.99218</td><td><code>SCALE_4B_STRONG</code></td></tr></tbody></table></div>
+<p>Replacing the stalled flat-LR 500M recipe with a linear cooldown straight to zero gained -0.1784 nats at equal tokens; lowering weight decay to <code>wd = 0.035</code> improved 1.0B loss further; and 4.0B tokens (243 tokens per parameter, 10.16 hours on a Colab A100) reached 2.99218. No flat baseline was trained past 200M tokens.</p>
+<h3>Finding 9. Post-training findings</h3>
+<p>On the 16.48M 4.0B checkpoint (single run, N = 500 held-out tasks per bucket), supervised fine-tuning (incorporating SmolTalk dialogue data; Ben Allal et al., 2025) followed by verifiable reinforcement learning via Group Relative Policy Optimization (GRPO; Shao et al., 2024; using the unbiased Dr. GRPO formulation of Liu et al., 2025) lifted greedy accuracy on syllogisms from 76.8% to 98.0% (level 1) and 89.8% to 98.2% (level 2), and arithmetic from 11.8% to 15.2%. For open-ended responses, however, the automated judge agreed with blind human ratings on only 22/37 non-tied holdout pairs (59.46%, Wilson 95% CI 43.49% to 73.65%; Wilson, 1927), failing <code>STAGE3A_GATE_FAIL</code>. Preference training was halted, leaving open-ended quality unmeasured.</p>
+<h3>Finding 10. The 50M rehearsal of the 1B layout completed 20B tokens of pretraining</h3>
+<p>To test end-to-end training stability of the feed-forward WhiteMatter layout (<code>organos_wm_50m</code>, 49.19M parameters, 7 of 16 KV channels, 24 experts per MoE layer, gated-LIF Limbic), I ran a full 20B-token (152,588 steps, 407 tokens/parameter) 3-stage context rehearsal on one Colab TPU v6e-1 in Pure-JAX (<code>JAX 0.11.2</code>; Bradbury et al., 2018), adopting the 60% long-document share of ProLong (T. Gao et al., 2025), the 2,000,000 RoPE base bound (Men et al., 2024), and a WSD learning-rate schedule (Hu et al., 2024). This run is exploratory, single-seed, and has no 20B full-KV control.</p>
+<h3 class="tbl-title">Table 9. The 50M run: 20B tokens in three context stages (single run, no control)</h3>
+<p>Feed-forward WhiteMatter with a gated-LIF Limbic, 49.19M parameters, 152,588 steps. Training speed is tokens per second on one Colab TPU v6e-1, measured inside each session so that start-up time is left out.</p>
+<div class="table-wrap"><table><thead><tr><th>Stage</th><th>Context (tokens)</th><th>Training tokens</th><th>RoPE base</th><th>Long-document share of the mix</th><th>Training speed</th></tr></thead><tbody><tr><td>1</td><td>2,048</td><td>18.5B</td><td>50,000</td><td>0%</td><td>116.9k</td></tr><tr><td>2</td><td>8,192</td><td>1.0B</td><td>2,000,000</td><td>60%</td><td>51.6k</td></tr><tr><td>3</td><td>16,384</td><td>0.5B</td><td>2,000,000</td><td>60%</td><td>29.1k</td></tr></tbody></table></div>
+<h3 class="tbl-title">Table 10. Validation loss of the 50M run at the end of training (single run, no control)</h3>
+<p>Loss in nats, computed after the run from the final checkpoint, with bf16-rounded weights in float32. The 16K column covers the first 128 windows of 16,384 tokens in each validation file. The 8K column covers the first 32 windows of 8,192 tokens, which is one eighth of that text. The two columns cover different text, so their difference is not a context-length effect. The interval is a normal 95% interval from the standard error over windows. It shows the sampling error of the estimate, not run-to-run noise. For Books the log holds 126 of the 128 window losses, and the standard error uses those.</p>
+<div class="table-wrap"><table><thead><tr><th>Domain</th><th>Loss at 16K context</th><th>95% interval</th><th>Loss at 8K context</th></tr></thead><tbody><tr><td>FineWeb</td><td>3.1782</td><td>[3.144, 3.213]</td><td>3.1625</td></tr><tr><td>Philosophy</td><td>2.9960</td><td>[2.943, 3.049]</td><td>3.1014</td></tr><tr><td>Code</td><td>2.4945</td><td>[2.420, 2.569]</td><td>2.2708</td></tr><tr><td>Math</td><td>2.2664</td><td>[2.188, 2.345]</td><td>2.4596</td></tr><tr><td>Books</td><td>2.3041</td><td>[2.200, 2.409]</td><td>2.4689</td></tr><tr><td>Mean of five</td><td>2.6478</td><td>[2.615, 2.680]</td><td>2.6927</td></tr></tbody></table></div>
+<p>The run logged 54.2 TPU hours across 3 resumed sessions (Colab&#x27;s 24-hour VM limit ended sessions at steps 75,000 and 145,000; 2 additional VMs died within half an hour before first save, from session records). Peak learning rate was 0.004 through stage 1, decaying linearly to zero across stages 2 and 3; 12% KV eviction held until step 105,800, annealed to 0% by stage 1 end, and stayed 0% in stages 2 and 3. Across 1,526 logged steps, gradient norm exceeded 1 on 11 steps (max 17.62 at step 114,900) with 0 skipped steps; after step 800, median least-used expert load held at 0.71 of uniform (dropping below 0.05 on only 1 step). Because validation files were absent on the final VM, Table 10 was evaluated post-run from the saved bf16 checkpoint. The LIF gate sharpness started at 3.5, hit its 12.0 upper bound by step 6,300, and remained at 12.00 through the end—a mystery resolved directly in Finding 12.</p>
+<h3>Finding 11. GPU inference benchmarks indicating -56.25% KV memory and 2.0x–3.0x 16K serving concurrency</h3>
+<p>To replace theoretical KV byte counts with real hardware measurements, I implemented exact incremental KV-cached decoding (<code>scripts/bench_kv_inference.py</code>, fp32 prefill-versus-decode logit parity within <code>2.98e-06</code> across all four modes including end-of-text state resets) and benchmarked BF16 memory and decode throughput on a 3,790 MiB (3.70 GiB) RTX 3050 Laptop GPU across the 50M, 216M (the 215.86M 16-expert <code>ff_250m_16exp</code> layout), and 1B parameter layouts (32 timed decode steps per operating point).</p>
+<h3 class="tbl-title">Table 11. GPU KV cache and 16K decode benchmark (BF16 on RTX 3050, 3,790 MiB VRAM)</h3>
+<p>Exact incremental KV-cached decode (<code>scripts/bench_kv_inference.py</code>, 32 timed steps per point, fp32 prefill-vs-decode logit parity within <code>2.98e-06</code>). Full-allocation mode compares feed-forward WhiteMatter (7/16 KV) against standard full-KV controls (16/16 KV). Ring-buffer Local Prelude (<code>W=256</code>) pushes KV savings to <code>-57.13%</code>.</p>
+<div class="table-wrap"><table><thead><tr><th>Model scale (16K context)</th><th>KV bytes/tok (WM vs ctrl)</th><th>Matched-batch peak VRAM</th><th>Max 16K batch before OOM</th><th>B=1 decode tok/s</th><th>Peak aggregate decode tok/s</th></tr></thead><tbody><tr><td>50M (<code>organos_wm_50m</code>)</td><td>3,584 vs 8,192 (-56.25%)</td><td>B=16: 1,036 vs 2,190 MiB (-52.7%)</td><td>48 vs 16 (3.0x)</td><td>69.1 vs 82.8 (-16.5%)</td><td>771.2 vs 700.9 (+10.0%)</td></tr><tr><td>216M (<code>ff_250m_16exp</code>)</td><td>7,168 vs 16,384 (-56.25%)</td><td>B=8: 1,417 vs 2,570 MiB (-44.9%)</td><td>24 vs 8 (3.0x)</td><td>61.3 vs 77.7 (-21.1%)</td><td>364.9 vs 302.3 (+20.7%)</td></tr><tr><td>1B (<code>organos_wm_1b</code>)</td><td>7,168 vs 16,384 (-56.25%)</td><td>B=4: 2,559 vs 3,129 MiB (-18.2%)</td><td>8 vs 4 (2.0x)</td><td>59.2 vs 70.4 (-15.9%)</td><td>190.2 vs 179.5 (+6.0%)</td></tr></tbody></table></div>
+
+<figure class="fig">
+  <svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+    <!-- Left panel: Max concurrent 16K streams -->
+    <text x="16" y="18" font-size="11.5" font-weight="700" fill="#0f172a">A. Max 16K Concurrent Streams (3,790 MiB VRAM)</text>
+    <rect x="16" y="27" width="9" height="9" rx="2" fill="#0f766e"/>
+    <text x="29" y="35" font-size="9.5" fill="#334155">ff_wm (7/16 KV, -56.25%)</text>
+    <rect x="175" y="27" width="9" height="9" rx="2" fill="#94a3b8"/>
+    <text x="188" y="35" font-size="9.5" fill="#334155">Full-KV Control (16/16)</text>
+
+    <line x1="42" y1="184" x2="334" y2="184" stroke="#cbd5e1"/>
+    <line x1="42" y1="145" x2="334" y2="145" stroke="#f1f5f9"/>
+    <line x1="42" y1="106" x2="334" y2="106" stroke="#f1f5f9"/>
+    <line x1="42" y1="67"  x2="334" y2="67"  stroke="#f1f5f9"/>
+    <g font-size="9" fill="#64748b" font-family="monospace" text-anchor="end">
+      <text x="36" y="187">0</text><text x="36" y="148">16</text>
+      <text x="36" y="109">32</text><text x="36" y="70">48</text>
+    </g>
+
+    <!-- 50M: 48 vs 16 (scale: 117px / 48 = 2.4375 px/stream) -->
+    <rect x="64"  y="67"  width="28" height="117" rx="3" fill="#0f766e"/>
+    <text x="78"  y="61"  text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0f766e">48 (3.0x)</text>
+    <rect x="96"  y="145" width="28" height="39"  rx="3" fill="#94a3b8"/>
+    <text x="110" y="139" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#475569">16</text>
+    <text x="94"  y="200" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">50M</text>
+
+    <!-- 216M: 24 vs 8 -->
+    <rect x="160" y="125.5" width="28" height="58.5" rx="3" fill="#0f766e"/>
+    <text x="174" y="119.5" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0f766e">24 (3.0x)</text>
+    <rect x="192" y="164.5" width="28" height="19.5" rx="3" fill="#94a3b8"/>
+    <text x="206" y="158.5" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#475569">8</text>
+    <text x="190" y="200"   text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">216M</text>
+
+    <!-- 1B: 8 vs 4 -->
+    <rect x="256" y="164.5" width="28" height="19.5" rx="3" fill="#0f766e"/>
+    <text x="270" y="158.5" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0f766e">8 (2.0x)</text>
+    <rect x="288" y="174.2" width="28" height="9.8"  rx="3" fill="#94a3b8"/>
+    <text x="302" y="168.5" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#475569">4</text>
+    <text x="286" y="200"   text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">1B</text>
+
+    <line x1="358" y1="12" x2="358" y2="206" stroke="#e2e8f0" stroke-width="1.2"/>
+
+    <!-- Right panel: Peak aggregate decode throughput & VRAM reduction -->
+    <text x="376" y="18" font-size="11.5" font-weight="700" fill="#0f172a">B. Peak Aggregate Decode (tok/s) &amp; VRAM Cut</text>
+    <text x="376" y="34" font-size="9.5" fill="#64748b">16K context BF16 · full-alloc peak throughput before OOM</text>
+
+    <!-- Scale: 0..850 tok/s -> width 0..204px (0.240 px/tok/s), x0=422 -->
+    <text x="416" y="68" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f172a">50M</text>
+    <rect x="422" y="54" width="185.1" height="11" rx="2.5" fill="#0f766e"/>
+    <text x="612" y="63" font-family="monospace" font-size="9.2" font-weight="700" fill="#0f766e">771.2 (+10.0%)</text>
+    <rect x="422" y="67" width="168.2" height="10" rx="2.5" fill="#94a3b8"/>
+    <text x="595" y="75.5" font-family="monospace" font-size="9" fill="#475569">700.9</text>
+    <text x="422" y="88" font-size="8.8" fill="#64748b">Matched B=16 VRAM: 1,036 vs 2,190 MiB (-52.7%)</text>
+
+    <text x="416" y="120" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f172a">216M</text>
+    <rect x="422" y="106" width="87.6" height="11" rx="2.5" fill="#0f766e"/>
+    <text x="515" y="115" font-family="monospace" font-size="9.2" font-weight="700" fill="#0f766e">364.9 (+20.7%)</text>
+    <rect x="422" y="119" width="72.6" height="10" rx="2.5" fill="#94a3b8"/>
+    <text x="500" y="127.5" font-family="monospace" font-size="9" fill="#475569">302.3</text>
+    <text x="422" y="140" font-size="8.8" fill="#64748b">Matched B=8 VRAM: 1,417 vs 2,570 MiB (-44.9%)</text>
+
+    <text x="416" y="172" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f172a">1B</text>
+    <rect x="422" y="158" width="45.6" height="11" rx="2.5" fill="#0f766e"/>
+    <text x="473" y="167" font-family="monospace" font-size="9.2" font-weight="700" fill="#0f766e">190.2 (+6.0%)</text>
+    <rect x="422" y="171" width="43.1" height="10" rx="2.5" fill="#94a3b8"/>
+    <text x="470" y="179.5" font-family="monospace" font-size="9" fill="#475569">179.5</text>
+    <text x="422" y="192" font-size="8.8" fill="#64748b">Matched B=4 VRAM: 2,559 vs 3,129 MiB (-18.2%)</text>
+  </svg>
+  <figcaption><strong>Figure 1.</strong> Real GPU 16K-context inference scaling (BF16 on RTX 3050, 3,790 MiB VRAM, exact incremental KV decode). Feed-forward WhiteMatter (7/16 KV) unlocks 2.0x to 3.0x concurrent streams and +6.0% to +20.7% peak aggregate decode throughput before OOM.</figcaption>
+</figure>
+
+<p>The memory win transfers cleanly to real GPU allocations: persistent Limbic state takes only 2 to 96 KiB, and enabling a rolling ring-buffer cache on the 2 local prelude layers (<code>W=256</code>; Jiang et al., 2023) raises KV savings to -57.13%, yielding +9.8% (50M), +20.0% (216M), and +8.6% (1B) peak aggregate decode throughput.</p>
+<p><strong>Nuance:</strong> At <code>B=1</code> in PyTorch, <code>ff_wm</code> pays +2.39 ms/step (50M), +3.45 ms/step (216M), and +2.69 ms/step (1B) of extra kernel-launch, router, and Limbic overhead (-15.9% to -21.1% per stream). At matched large batches, the per-step latency gap shrinks to +3.3% (50M, B=16) and +3.0% (216M, B=8), and +10.2% at 1B (B=4), because all 16 layers still execute 16 separate scaled dot-product attention (SDPA) reads over the 7 shared KV buffers. WhiteMatter&#x27;s verified inference win is <strong>memory-bound batched concurrency</strong> (multi-user serving and long-context rollouts), not unbatched <code>B=1</code> latency.</p>
+<h3>Finding 12. Mechanistic probes of the 50M x 20B checkpoint</h3>
+<p>I ran a five-probe CUDA diagnostic suite (<code>scripts/probe_wm50m.py</code>) on the finished 50M x 20B checkpoint after verifying exact Gate 0 JAX-to-PyTorch numerical parity (<code>8.94e-08</code> absolute loss difference on 32 windows of FineWeb 8K).</p>
+<h3 class="tbl-title">Table 12. Mechanistic and long-context probes on the finished 50M x 20B checkpoint</h3>
+<p>Evaluated in float32 from the final bf16-rounded checkpoint (<code>scripts/probe_wm50m.py</code>, Gate 0 JAX parity <code>8.94e-08</code> on FineWeb 8K). Wipe damage = reset loss minus unwiped loss; recovery share = carry divided by wipe damage.</p>
+<div class="table-wrap"><table><thead><tr><th>Probe</th><th>Measured outcome</th></tr></thead><tbody><tr><td>16K context gain (2K window vs full 16K, second half)</td><td>+0.2409 nats, 95% CI [+0.1862, +0.3003], 33/33 docs improved (2.7682 vs 3.0092)</td></tr><tr><td>Passkey retrieval (24 trials/depth, 4K / 8K / 16K)</td><td>Token acc: 100.0% / 99.2% / 94.2%; 5-digit exact: 100.0% / 95.8% / 75.0%</td></tr><tr><td>KV-wipe recovery at 4x512 (Phil / Books / Code, 32 docs each)</td><td>Carry +0.0063 / +0.0073 / +0.0004 of 0.2432 / 0.3225 / 0.3694 wipe damage (2.61% / 2.26% / 0.10%); swap +0.0125 / +0.0084 / +0.0079</td></tr><tr><td>KV-wipe recovery at 4x2048 (Phil / Books / Code)</td><td>Carry -0.0023 / -0.0010 / -0.0020 (-1.04% / -0.39% / -0.77%); swap +0.0027 / +0.0024 / +0.0018</td></tr><tr><td>Eval-time slow Limbic ablation / MoE bias ablation</td><td>Slow path: +0.1150 (2K), +0.1103 (16K); MoE bias: +0.0128 (2K), +0.0127 (16K)</td></tr><tr><td>LIF gate diagnostics &amp; 57x sharpness sweep (<code>kappa</code> 3.5 to 200.0)</td><td><code>theta_mean</code> = 0.085, <code>u1_rms</code> = 2.14–2.90, fire rate 94.7%–95.3%; 2K val spread 0.00003 nats (2.73963–2.73966)</td></tr></tbody></table></div>
+<p>Three decisive findings emerged:</p>
+<ol><li><strong>The 7-channel shared KV pool handles long-context retrieval:</strong> Every single one of the 33 held-out 16K documents improved (+0.2409 nats), and 24-trial passkey accuracy (Mohtashami &amp; Jaggi, 2023) reached 100.0% at 4K, 99.2% at 8K, and 94.2% at 16K (75.0% exact 5-digit match).</li><li><strong>Gradient descent bypassed the LIF spiking gate:</strong> Inspecting learned internals solved the <code>lif_kappa = 12.0</code> ceiling mystery from Finding 10. The model drove the firing threshold <code>theta_mean</code> down to 0.085 against membrane RMS of 2.14 (2K) to 2.90 (16K), holding 94.7% to 95.3% of units permanently open. Sweeping <code>kappa</code> 57x from 3.5 to 200.0 moved five-domain 2K validation loss by only 0.00003 nats (2.73963 to 2.73966). The surrogate-gradient spiking nonlinearity (Neftci et al., 2019) was effectively decorative.</li><li><strong>Scalar Limbic recovers a tiny fraction of hard KV-wipe damage:</strong> Although zeroing the slow Limbic path inside intact sequences hurt loss by +0.1150 nats at 2K (+0.1103 at 16K; MoE router bias alone +0.0128 / +0.0127, domain routing total variation distance [TVD] 0.321 / 0.421), measuring the unwiped baseline revealed that carrying the 256-dimensional state across a <code>4x512</code> hard wipe healed only <strong>2.61%</strong> (Philosophy), <strong>2.26%</strong> (Books), and <strong>0.10%</strong> (Code) of the 0.2432 to 0.3694 nats of wipe amnesia. At <code>4x2048</code>—after 1.5B tokens of <code>kv_evict = 0</code> long-context training—carry flipped slightly negative (-1.04%, -0.39%, -0.77%) even while swap penalties remained slightly positive (+0.0027, +0.0024, +0.0018). A single 256-unit vector behaves as a coarse thematic prior, not a working-memory replacement.</li></ol>
+<h3>Finding 13. Clean 3-arm 50M ablation: stripping Limbic cures MoE collapse, beats linear Limbic across 5/5 domains, and drops training overhead to -5.3%</h3>
+<p>To resolve both the feed-forward WhiteMatter control gap and whether a simplified non-spiking Limbic earns its keep, I pre-registered a clean 3-arm 50M comparison (<code>notes/gap11_wm50m_limbic_ablation_plan_2026-12-20.md</code>): 500M tokens at 2K context (400M stable + 100M linear cooldown, 3,815 steps), <code>kv_evict_train_frac = 0.0</code> in every arm (eliminating the eviction confound), matched parameters within 0.28%, and Seed 1836311903 on a single Colab TPU v6e-1.</p>
+<h3 class="tbl-title">Table 13. Clean 3-arm 50M ablation (Seed 1836311903, 500M tokens at 2K)</h3>
+<p>All three arms trained on one Colab TPU v6e-1 with <code>kv_evict_train_frac = 0.0</code>, 400M stable + 100M linear cooldown (3,815 steps), and 0 skipped steps total. Single seed; measured 50M paired-seed SD in sibling <code>ternlimbic1</code> is 0.0167 nats.</p>
+<div class="table-wrap"><table><thead><tr><th>Arm</th><th>Parameters</th><th>5-domain val (diff vs ctrl)</th><th>Final train loss</th><th>TPU speed (vs ctrl)</th><th>End <code>moe_min</code> (steps &gt; 0.01)</th><th>Max grad norm</th></tr></thead><tbody><tr><td><code>ctrl_std_50m</code> (16/16 KV)</td><td>49.05M</td><td>3.2059 (baseline)</td><td>3.2665</td><td>131.6k (63.3m)</td><td>0.572 (35/39)</td><td>1.10</td></tr><tr><td><code>wm_linear_limbic_50m</code> (7/16 KV)</td><td>49.15M</td><td>3.2135 (+0.0076)</td><td>3.3050</td><td>121.3k (-7.8%)</td><td>0.000 (0/39)</td><td>0.89</td></tr><tr><td><code>wm_no_limbic_50m</code> (7/16 KV)</td><td>48.92M</td><td>3.1795 (-0.0264)</td><td>3.2698</td><td>124.6k (-5.3%)</td><td>0.523 (27/39)</td><td>0.60</td></tr></tbody></table></div>
+
+<figure class="fig">
+  <svg viewBox="0 0 720 226" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+    <!-- Diverging bar chart: scale x(v) = 280 + v * 1750 -->
+    <!-- ±1 SD (0.0167) band: [250.8, 309.2] -->
+    <rect x="250.8" y="24" width="58.4" height="170" fill="#fef3c7" opacity="0.85"/>
+    <line x1="140" y1="24" x2="140" y2="194" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+    <line x1="210" y1="24" x2="210" y2="194" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+    <line x1="280" y1="20" x2="280" y2="196" stroke="#334155" stroke-width="1.3"/>
+    <line x1="350" y1="24" x2="350" y2="194" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+
+    <text x="12" y="14" font-size="10.5" font-weight="700" fill="#0f172a">Validation Loss Difference vs. Full-KV Control (nats; negative = better)</text>
+    <g font-size="9" fill="#64748b" font-family="monospace" text-anchor="middle">
+      <text x="140" y="209">-0.08</text><text x="210" y="209">-0.04</text>
+      <text x="280" y="209" font-weight="700" fill="#0f172a">0 (ctrl)</text><text x="350" y="209">+0.04</text>
+    </g>
+
+    <!-- Mean 5-dom: -0.0264 (w=46.2, x=233.8); +0.0076 (w=13.3, x=280) -->
+    <text x="80" y="40" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f172a">Mean (5-dom)</text>
+    <rect x="233.8" y="27" width="46.2" height="10" rx="2" fill="#0f766e"/>
+    <text x="229" y="35.5" text-anchor="end" font-family="monospace" font-size="9.5" font-weight="700" fill="#0f766e">-0.0264</text>
+    <rect x="280" y="39" width="13.3" height="10" rx="2" fill="#dc2626" opacity="0.85"/>
+    <text x="297.5" y="47.5" text-anchor="start" font-family="monospace" font-size="9.5" fill="#b91c1c">+0.0076</text>
+
+    <line x1="12" y1="54" x2="424" y2="54" stroke="#e2e8f0"/>
+
+    <!-- Philosophy: -0.0864 (w=151.2, x=128.8); -0.0587 (w=102.7, x=177.3) -->
+    <text x="80" y="72" text-anchor="end" font-size="10" fill="#334155">Philosophy</text>
+    <rect x="128.8" y="59" width="151.2" height="9.5" rx="2" fill="#0f766e"/>
+    <text x="124" y="67" text-anchor="end" font-family="monospace" font-size="9" font-weight="700" fill="#0f766e">-0.0864</text>
+    <rect x="177.3" y="70.5" width="102.7" height="9.5" rx="2" fill="#dc2626" opacity="0.82"/>
+    <text x="172.5" y="78.5" text-anchor="end" font-family="monospace" font-size="9" fill="#b91c1c">-0.0587</text>
+
+    <!-- Code: -0.0568 (w=99.4, x=180.6); -0.0135 (w=23.6, x=256.4) -->
+    <text x="80" y="100" text-anchor="end" font-size="10" fill="#334155">Code</text>
+    <rect x="180.6" y="87" width="99.4" height="9.5" rx="2" fill="#0f766e"/>
+    <text x="176" y="95" text-anchor="end" font-family="monospace" font-size="9" font-weight="700" fill="#0f766e">-0.0568</text>
+    <rect x="256.4" y="98.5" width="23.6" height="9.5" rx="2" fill="#dc2626" opacity="0.82"/>
+    <text x="252" y="106.5" text-anchor="end" font-family="monospace" font-size="9" fill="#b91c1c">-0.0135</text>
+
+    <!-- Books: -0.0102 (w=17.9, x=262.1); +0.0254 (w=44.5, x=280) -->
+    <text x="80" y="128" text-anchor="end" font-size="10" fill="#334155">Books</text>
+    <rect x="262.1" y="115" width="17.9" height="9.5" rx="2" fill="#0f766e"/>
+    <text x="257.5" y="123" text-anchor="end" font-family="monospace" font-size="9" font-weight="700" fill="#0f766e">-0.0102</text>
+    <rect x="280" y="126.5" width="44.5" height="9.5" rx="2" fill="#dc2626" opacity="0.82"/>
+    <text x="329" y="134.5" text-anchor="start" font-family="monospace" font-size="9" fill="#b91c1c">+0.0254</text>
+
+    <!-- Math: +0.0094 (w=16.5, x=280); +0.0358 (w=62.7, x=280) -->
+    <text x="80" y="156" text-anchor="end" font-size="10" fill="#334155">Math</text>
+    <rect x="280" y="143" width="16.5" height="9.5" rx="2" fill="#0f766e" opacity="0.65"/>
+    <text x="301" y="151" text-anchor="start" font-family="monospace" font-size="9" fill="#475569">+0.0094</text>
+    <rect x="280" y="154.5" width="62.7" height="9.5" rx="2" fill="#dc2626" opacity="0.82"/>
+    <text x="347" y="162.5" text-anchor="start" font-family="monospace" font-size="9" fill="#b91c1c">+0.0358</text>
+
+    <!-- FineWeb: +0.0118 (w=20.7, x=280); +0.0490 (w=85.8, x=280) -->
+    <text x="80" y="184" text-anchor="end" font-size="10" fill="#334155">FineWeb</text>
+    <rect x="280" y="171" width="20.7" height="9.5" rx="2" fill="#0f766e" opacity="0.65"/>
+    <text x="305" y="179" text-anchor="start" font-family="monospace" font-size="9" fill="#475569">+0.0118</text>
+    <rect x="280" y="182.5" width="85.8" height="9.5" rx="2" fill="#dc2626" opacity="0.82"/>
+    <text x="370" y="190.5" text-anchor="start" font-family="monospace" font-size="9" fill="#b91c1c">+0.0490</text>
+
+    <line x1="436" y1="16" x2="436" y2="212" stroke="#e2e8f0" stroke-width="1.2"/>
+
+    <!-- Right summary cards -->
+    <rect x="452" y="28" width="256" height="52" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="462" y="44" font-size="9.8" font-weight="700" fill="#0f766e">■ wm_no_limbic_50m (48.92M)</text>
+    <text x="462" y="58" font-size="9.2" fill="#134e4a">Val 3.1795 (-0.0264 vs ctrl; -0.0340 vs lin)</text>
+    <text x="462" y="71" font-size="9.2" fill="#134e4a">Speed -5.3% · moe_min 0.523 · gnorm 0.60</text>
+
+    <rect x="452" y="88" width="256" height="52" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+    <text x="462" y="104" font-size="9.8" font-weight="700" fill="#b91c1c">■ wm_linear_limbic_50m (49.15M)</text>
+    <text x="462" y="118" font-size="9.2" fill="#7f1d1d">Val 3.2135 (+0.0076 vs ctrl) · speed -7.8%</text>
+    <text x="462" y="131" font-size="9.2" fill="#7f1d1d">Dead MoE: moe_min = 0.000 (0/39 &gt; 0.01)</text>
+
+    <rect x="452" y="148" width="256" height="52" rx="6" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="462" y="164" font-size="9.8" font-weight="700" fill="#92400e">■ Calibration (Shaded = ±1 SD = 0.0167)</text>
+    <text x="462" y="178" font-size="9.2" fill="#78350f">Final train loss tied (3.2698 vs 3.2665).</text>
+    <text x="462" y="191" font-size="9.2" fill="#78350f">Single seed (1.6 SD): confirms parity cleanly.</text>
+  </svg>
+  <figcaption><strong>Figure 2.</strong> Clean 3-arm 50M ablation (Seed 1836311903, 500M tokens at 2K, <code>kv_evict=0.0</code>). Removing Limbic cured permanent MoE dead-expert starvation, outperformed linear Limbic across all 5/5 domains, and cut training slowdown to -5.3%.</figcaption>
+</figure>
+
+<p>Standout findings:</p>
+<ol><li><strong>Pure Limbic-free WhiteMatter won cleanly on Seed 0:</strong> <code>wm_no_limbic_50m</code> beat <code>ctrl_std_50m</code> by <strong>-0.0264 nats</strong> (clearing the pre-registered +0.010 parity bar comfortably), beat <code>wm_linear_limbic_50m</code> by <strong>-0.0340 nats across 5/5 domains</strong> (decisively failing the -0.010 keep-Limbic bar in the opposite direction), logged the lowest peak gradient norm (0.60), and narrowed TPU training slowdown against full-KV control to just <strong>-5.3%</strong> (66.9 versus 63.3 minutes).</li><li><strong>Linear Limbic caused silent MoE starvation:</strong> Despite 0 skipped steps and smooth gradients, <code>wm_linear_limbic_50m</code> hit <code>moe_min = 0.000</code> at step 400 and never recovered on a single logged step (0/39 above 0.01) before auxiliary-loss-free MoE biases (DeepSeek-AI, 2024; Wang et al., 2024) froze at step 2,442. During Stage 2 cooldown, its training loss gap behind <code>wm_no_limbic_50m</code> widened from +0.0085 at step 3,000 to +0.0352 at step 3,815. Removing Limbic restored healthy routing (<code>moe_min = 0.523</code>, 27/39 logged steps above 0.01).</li><li><strong>Train-loss tie and domain split caveat:</strong> On final training loss, <code>wm_no_limbic_50m</code> and <code>ctrl_std_50m</code> were essentially tied (3.2698 versus 3.2665, +0.0032), mirroring FineWeb (+0.0118) and Math (+0.0094) validation. The -0.0264 five-domain mean advantage was driven by Philosophy (-0.0864), Code (-0.0568), and Books (-0.0102), matching the cross-scale Philosophy trend in Table 2.</li><li><strong>Seed-variance calibration:</strong> Because the programme closed after Seed 0, this remains a single-seed comparison. In a separate sealed 3-seed paired experiment at the same 50M scale (<code>organos-wm-v2-ternlimbic1</code>, <code>TERNLIMBIC1_INCONCLUSIVE</code>, mean difference -0.0059, 90% interval [-0.0340, +0.0222]), real paired-seed standard deviation was <strong>0.0167 nats</strong>. Against that noise floor, -0.0264 is ~1.6 SD: strong confirmation of equal-token parity at -56.25% KV and -5.3% training overhead, not yet multi-seed proof of superiority.</li></ol>
+<h2>4. Lessons Learned</h2>
+<p>Negative Results:</p>
+<ul><li><strong>Limbic side-network retired from V1 pretraining:</strong> LIF spiking was bypassed by gradient descent (Finding 12), scalar carry recovered only 2.26%–2.61% of hard <code>4x512</code> wipe damage and turned negative at <code>4x2048</code> (Finding 12), and linear Limbic starved MoE expert(s) to 0.000 while losing 5/5 domains to Limbic-free WhiteMatter (Finding 13). Only the frozen-backbone LFM3-Omni-2B sidecar finding (Finding 5) stands as a verified carry result.</li><li><strong>Self-organized criticality retracted:</strong> Independent leaky noise reproduces <code>sigma_cond</code>, <code>sigma_mr</code>, and <code>tau</code> identically (Finding 7, Table 7).</li><li><strong>110M Gate 2 equal-wall-clock loss:</strong> Flat control processed more tokens in equal time and won 5/5 domains (+0.0229 on FineWeb); Seed 1 was stopped early (Finding 3).</li><li><strong>350M scale-up stopped at 2.0B of 20B tokens:</strong> Missed its registered 0.05-nat kill check against the 110M proxy (+0.0260: 2.998304 versus 2.972314). That check was confounded because the 110M proxy had decayed its learning rate while 350M remained constant (350M had led by -0.0573 to -0.1309 from 0.250B to 1.501B tokens), but I chose to stop rather than fund a corrected rerun.</li><li><strong>85M and 217M missed bars:</strong> 85M missed its equal-wall-clock bar and its final equal-token bar (Table 3); 217M missed its loss, carry, 2-pass cyclic parity, 64 versus 16 expert, and block-diffusion gates (Table 4).</li><li><strong>Block diffusion (BD3-LM; Arriola et al., 2025) dropped:</strong> Trailed autoregressive by +3.33 nats at 250M tokens (6.7021, gate +0.25); stopped at step 11500/15258.</li><li><strong>Byte-level H-Net (Hwang et al., 2025) parked:</strong> Scored 1.3041 bits per byte versus 1.2487 for BPE (Sennrich et al., 2016; +0.0554, <code>HNET_PROGRESS</code>); follow-ups failed (<code>EMA_HURT</code>, <code>HOMEO_FAIL</code>, <code>BYPASS_CONFOUND</code>).</li><li><strong>Early Limbic and optimizer failures:</strong> <code>MODEB_FAIL</code> (Step 2), <code>MULTITOKEN_NULL</code> (Step 5b), and the unpatched Step 5 micro-net run (3.4241 versus flat 3.4103) before optimizer routing was fixed.</li><li><strong>Open-ended judge failed calibration (<code>STAGE3A_GATE_FAIL</code>, Finding 9)</strong> and a multimodal frozen-backbone pilot was shelved due to a shard formatting confound.</li></ul>
+<h2>5. Reproducibility Audit</h2>
+<ol><li><strong>Run accounting:</strong> The repository has no unified ledger covering early exploratory eras. From the notes and result folders: 25 runs in the 85M campaign (all finished), plus documented stopped/failed runs (BD3, 350M at 2.0B, Gate 2 Seed 1, unpatched Step 5). The 50M x 20B run finished across 3 resumed sessions; <code>GAP-11</code> completed Seed 1836311903 across all 3 arms and stopped before Seeds 1–2 upon programme closure.</li><li><strong>Pre-registration deviations:</strong> The 85M pre-registration targeted TPU equal-wall-clock runs, ran instead on a rented RTX 4090, switched to fixed steps in rounds 3 and 4, read the 150M bar at 131.1M, and expanded from 4 registered arms to 25 exploratory runs. The 217M plan was written while Arm 1 was training. The 50M x 20B run had no pre-registration. <code>GAP-11</code> was pre-registered for 3 paired seeds; only Seed 0 was executed before closing the programme.</li><li><strong>Infrastructure errors &amp; workarounds:</strong> Two Colab 24-hour VM timeouts and 2 early VM losses on the 50M x 20B run (session records); missing <code>val_*.bin</code> on the final 50M VM required post-run evaluation from the saved bf16 checkpoint; two ROCm faults on the RX 9060 XT required workarounds; the RoPE 50,000 results file lacks its 8K stage summary.</li><li><strong>Subsampling:</strong> Carry tests used 16–32 documents; 217M passkey used 8 trials/depth (50M x 20B expanded this to 24 trials/depth); 85M, 217M, and 50M GAP-11 validation losses use fixed domain batch samples rather than full validation files; the 50M 8K eval covers one eighth of the 16K eval text.</li><li><strong>Hyperparameter tuning:</strong> Arms in 85M, 217M, and 50M comparisons share one peak learning rate rather than per-arm sweeps; at 110M, LR was swept on hybrid and reused on flat.</li><li><strong>Test split reuse:</strong> There is no held-out final test split across the main language-modeling evaluations; the same five validation domains guided architectural choices across rounds. Only the LFM3-Omni-2B ArXiv split (Finding 5) was strictly held out.</li><li><strong>Seeds &amp; noise floor:</strong> Every main-repository comparison is single-seed except frozen LFM3-Omni-2B (2 seeds). Sibling 3-seed runs at 50M measured paired-seed SD = 0.0167 nats, showing that single-seed differences below 0.033 nats (two standard deviations) cannot establish superiority.</li><li><strong>Uncontrolled confounds in earlier rounds:</strong> 12% KV eviction in WhiteMatter arms only (85M and 217M; resolved in Finding 13 with <code>kv_evict=0</code>), 16 versus 64 experts in Table 1 row 12, parameter mismatch in 217M feed-forward vs cyclic (+42.7%), and LR-schedule mismatch in the 350M kill check.</li><li><strong>Verification boundary:</strong> 16.48M numbers (Steps 1–9) are verified by literal string match against result notes rather than re-reading raw training logs; 50M session-loss causes come from session records; 50M post-run eval and probes use bf16-rounded weights in float32 (verified to <code>8.94e-08</code> against JAX). All JSON-backed numbers in Findings 1–3, 6–7, and 10–13 are recomputed directly from raw files by <code>paper/evidence/evidence.py</code>.</li><li><strong>Hardware &amp; precision:</strong> AMD RX 9060 XT 16 GB (PyTorch/ROCm; Ansel et al., 2024) for 16.48M and 217M; NVIDIA RTX 3050 Laptop 3,790 MiB (PyTorch/CUDA) for <code>GAP-09</code> KV benchmarks and <code>GAP-10</code> probes; Colab A100 for 16.48M 4.0B; rented RTX 4090 (JAX; Bradbury et al., 2018; FlashAttention-2; Dao, 2024) for 85M; Colab TPU v6e-1 (JAX 0.11.2) for 110M, 350M, 50M x 20B (54.2 logged hours), and 50M <code>GAP-11</code> (3.3 hours across 3 arms). Mixed precision (bf16) throughout.</li><li><strong>Speculation:</strong> All interpretations not isolated by a control are marked &quot;Speculation:&quot;.</li></ol>
+<h2>6. Open Invitation</h2>
+<p>Because this programme concludes here, four high-leverage questions remain open for follow-up researchers:</p>
+<ol><li><strong>Multi-seed verification of Limbic-free <code>ff_wm</code>:</strong> Repeating <code>wm_no_limbic_50m</code> versus <code>ctrl_std_50m</code> (Table 13) across 3–5 paired seeds—and running a matched 217M or 1B <code>ff_wm</code> (no Limbic) versus full-KV control—would establish whether the -0.0264 Seed 0 lead is real or parity, and whether the cross-scale Philosophy gain (Table 2) persists.</li><li><strong>Fused decode kernels for <code>B=1</code> latency:</strong> Benchmarking <code>use_limbic=False</code> with CUDA Graphs or fused multi-layer SDPA reads over the 7 shared KV buffers could close much of the PyTorch -15.9% to -21.1% single-stream overhead seen in Table 11 while preserving the verified 2.0x–3.0x 16K concurrency win.</li><li><strong>Beyond scalar <em>O</em>(<em>d</em>) cross-wipe memory:</strong> Finding 12 demonstrates why a single 256-dimensional vector recovers only 2.26% to 2.61% of hard prose wipe damage. Future persistent-memory work should target matrix-valued fast weights (capacity scaling as <em>O</em>(<em>d</em><sup>2</sup>); Ba et al., 2016; Schlag et al., 2021) or hard/discrete retrieval rather than soft-blended vectors.</li><li><strong>Null-calibrated mechanistic probes:</strong> Any revisit of criticality or neural-dynamics claims in recurrent LMs should build initialization baselines, shuffled-time nulls, and formal power-law goodness-of-fit tests (Beggs, 2022; Clauset et al., 2009; Wilting &amp; Priesemann, 2018) before interpreting raw probe statistics.</li></ol>
+<h2>7. Reproducibility &amp; Verification Manifest</h2>
+<p>To regenerate every table and verify every numeric claim in this manuscript from primary result files:</p>
+<pre><code>python3 paper/evidence/evidence.py --check-draft paper/FINDINGS_DRAFT.md</code></pre>
+<p>Key evidence artifacts included in the archive:</p>
+<ul><li><code>paper/evidence/evidence.py</code> — claim extraction, derived statistics, table generator, and draft number checker</li><li><code>paper/evidence/findings_verified.json</code> — machine-verified claim ledger (all values, kinds, and source paths)</li><li><code>paper/evidence/tables.md</code> — auto-generated Markdown tables (Tables 1–13)</li><li><code>paper/evidence/criticality_null.py</code> &amp; <code>criticality_null_output.json</code> — synthetic independent-noise null test for Finding 7</li><li><code>paper/evidence/sources/kv_inference_bench.json</code> — <code>GAP-09</code> RTX 3050 BF16 KV cache and decode benchmark</li><li><code>paper/evidence/sources/wm50m_20b/probes_wm50m.json</code> — <code>GAP-10</code> 50M x 20B 16K retrieval, wipe-recovery, and LIF bypass probes</li><li><code>paper/evidence/sources/gap11_50m_ablation/</code> — <code>GAP-11</code> Seed 1836311903 3-arm 50M ablation logs and evaluations</li></ul>
+<h2>References</h2>
+<div class="references"><p class="ref">Ainslie, J., Lee-Thorp, J., de Jong, M., Zemlyanskiy, Y., Lebrón, F., &amp; Sanghai, S. (2023). GQA: Training generalized multi-query transformer models from multi-head checkpoints. In <em>Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing</em> (pp. 4895–4901). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/2023.emnlp-main.298">https://doi.org/10.18653/v1/2023.emnlp-main.298</a></p><p class="ref">Ansel, J., Yang, E. Z., He, H., Gimelshein, N., Jain, A., Voznesensky, M., Bao, B., Bell, P., Berard, D., Burovski, E., Chauhan, G., Chourdia, A., Constable, W., Desmaison, A., DeVito, Z., Ellison, E., Feng, W., Gong, J., Gschwind, M., ... Chintala, S. (2024). PyTorch 2: Faster machine learning through dynamic Python bytecode transformation and graph compilation. In <em>Proceedings of the 29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems</em> (Vol. 2, pp. 929–947). Association for Computing Machinery. <a href="https://doi.org/10.1145/3620665.3640366">https://doi.org/10.1145/3620665.3640366</a></p><p class="ref">Anthropic. (2026). <em>Claude Opus 5.5</em> [Large language model]. <a href="https://www.anthropic.com">https://www.anthropic.com</a></p><p class="ref">Arriola, M., Gokaslan, A. K., Chiu, J. T., Yang, Z., Qi, Z., Han, J., Sahoo, S. S., &amp; Kuleshov, V. (2025). Block diffusion: Interpolating between autoregressive and diffusion language models. In <em>International Conference on Learning Representations</em>. <a href="https://doi.org/10.48550/arXiv.2503.09573">https://doi.org/10.48550/arXiv.2503.09573</a></p><p class="ref">Ba, J., Hinton, G. E., Mnih, V., Leibo, J. Z., &amp; Ionescu, C. (2016). Using fast weights to attend to the recent past. In <em>Advances in Neural Information Processing Systems</em> (Vol. 29). <a href="https://doi.org/10.48550/arXiv.1610.06258">https://doi.org/10.48550/arXiv.1610.06258</a></p><p class="ref">Beggs, J. M. (2022). Addressing skepticism of the critical brain hypothesis. <em>Frontiers in Computational Neuroscience</em>, <em>16</em>, Article 703865. <a href="https://doi.org/10.3389/fncom.2022.703865">https://doi.org/10.3389/fncom.2022.703865</a></p><p class="ref">Beggs, J. M., &amp; Plenz, D. (2003). Neuronal avalanches in neocortical circuits. <em>Journal of Neuroscience</em>, <em>23</em>(35), 11167–11177. <a href="https://doi.org/10.1523/JNEUROSCI.23-35-11167.2003">https://doi.org/10.1523/JNEUROSCI.23-35-11167.2003</a></p><p class="ref">Beltagy, I., Peters, M. E., &amp; Cohan, A. (2020). <em>Longformer: The long-document Transformer</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2004.05150">https://doi.org/10.48550/arXiv.2004.05150</a></p><p class="ref">Ben Allal, L., Lozhkov, A., Bakouch, E., Martín Blázquez, G., Penedo, G., Tunstall, L., Marafioti, A., Kydlíček, H., Piqueres Lajarín, A., Srivastav, V., Lochner, J., Fahlgren, C., Nguyen, X.-S., Fourrier, C., Burtenshaw, B., Larcher, H., Zhao, H., Zakka, C., Morlon, M., ... Wolf, T. (2025). <em>SmolLM2: When Smol goes big—Data-centric training of a small language model</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2502.02737">https://doi.org/10.48550/arXiv.2502.02737</a></p><p class="ref">Bradbury, J., Frostig, R., Hawkins, P., Johnson, M. J., Leary, C., Maclaurin, D., Necula, G., Paszke, A., VanderPlas, J., Wanderman-Milne, S., &amp; Zhang, Q. (2018). <em>JAX: Composable transformations of Python+NumPy programs</em> [Computer software]. GitHub. <a href="https://github.com/google/jax">https://github.com/google/jax</a></p><p class="ref">Clauset, A., Shalizi, C. R., &amp; Newman, M. E. J. (2009). Power-law distributions in empirical data. <em>SIAM Review</em>, <em>51</em>(4), 661–703. <a href="https://doi.org/10.1137/070710111">https://doi.org/10.1137/070710111</a></p><p class="ref">Cohan, A., Dernoncourt, F., Kim, D. S., Bui, T., Kim, S., Chang, W., &amp; Goharian, N. (2018). A discourse-aware attention model for abstractive summarization of long documents. In <em>Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies</em> (Vol. 2, pp. 615–621). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/N18-2097">https://doi.org/10.18653/v1/N18-2097</a></p><p class="ref">Dao, T. (2024). FlashAttention-2: Faster attention with better parallelism and work partitioning. In <em>International Conference on Learning Representations</em>. <a href="https://doi.org/10.48550/arXiv.2307.08691">https://doi.org/10.48550/arXiv.2307.08691</a></p><p class="ref">DeepSeek-AI. (2024). <em>DeepSeek-V3 technical report</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2412.19437">https://doi.org/10.48550/arXiv.2412.19437</a></p><p class="ref">Dehghani, M., Gouws, S., Vinyals, O., Uszkoreit, J., &amp; Kaiser, Ł. (2019). Universal Transformers. In <em>International Conference on Learning Representations</em>. <a href="https://doi.org/10.48550/arXiv.1807.03819">https://doi.org/10.48550/arXiv.1807.03819</a></p><p class="ref">Efron, B., &amp; Tibshirani, R. J. (1993). <em>An introduction to the bootstrap</em>. Chapman &amp; Hall/CRC. <a href="https://doi.org/10.1007/978-1-4899-4541-9">https://doi.org/10.1007/978-1-4899-4541-9</a></p><p class="ref">Elfwing, S., Uchibe, E., &amp; Doya, K. (2018). Sigmoid-weighted linear units for neural network function approximation in reinforcement learning. <em>Neural Networks</em>, <em>107</em>, 3–11. <a href="https://doi.org/10.1016/j.neunet.2017.12.012">https://doi.org/10.1016/j.neunet.2017.12.012</a></p><p class="ref">Farrow, N. (2026). <em>From connectome wiring to counted memory and recurrent depth: Pre-registered tests of Drosophila mushroom-body principles in small language models</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.24296168">https://doi.org/10.5281/zenodo.24296168</a></p><p class="ref">Gao, L., Biderman, S., Black, S., Golding, L., Hoppe, T., Foster, C., Phang, J., He, H., Thite, A., Nabeshima, N., Presser, S., &amp; Leahy, C. (2020). <em>The Pile: An 800GB dataset of diverse text for language modeling</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2101.00027">https://doi.org/10.48550/arXiv.2101.00027</a></p><p class="ref">Gao, T., Wettig, A., Yen, H., &amp; Chen, D. (2025). How to train long-context language models (effectively). In <em>Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics</em> (Vol. 1, pp. 7376–7399). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/2025.acl-long.366">https://doi.org/10.18653/v1/2025.acl-long.366</a></p><p class="ref">Google. (2026). <em>Gemini 4 Neon</em> [Large language model]. <a href="https://gemini.google.com">https://gemini.google.com</a></p><p class="ref">Henry, A., Dachapally, P. R., Pawar, S. S., &amp; Chen, Y. (2020). Query-key normalization for Transformers. In <em>Findings of the Association for Computational Linguistics: EMNLP 2020</em> (pp. 4246–4253). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/2020.findings-emnlp.379">https://doi.org/10.18653/v1/2020.findings-emnlp.379</a></p><p class="ref">Hu, S., Tu, Y., Han, X., He, C., Cui, G., Long, X., Zheng, Z., Fang, Y., Huang, Y., Zhao, W., Zhang, X., Thai, Z. L., Zhang, K., Wang, C., Yao, Y., Zhao, C., Zhou, J., Cai, J., Zhai, Z., ... Sun, M. (2024). <em>MiniCPM: Unveiling the potential of small language models with scalable training strategies</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2404.06395">https://doi.org/10.48550/arXiv.2404.06395</a></p><p class="ref">Hwang, S., Wang, B., &amp; Gu, A. (2025). <em>Dynamic chunking for end-to-end hierarchical sequence modeling</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2507.07955">https://doi.org/10.48550/arXiv.2507.07955</a></p><p class="ref">Jiang, A. Q., Sablayrolles, A., Mensch, A., Bamford, C., Chaplot, D. S., de las Casas, D., Bressand, F., Lengyel, G., Lample, G., Saulnier, L., Lavaud, L. R., Lachaux, M.-A., Stock, P., Le Scao, T., Lavril, T., Wang, T., Lacroix, T., &amp; El Sayed, W. (2023). <em>Mistral 7B</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2310.06825">https://doi.org/10.48550/arXiv.2310.06825</a></p><p class="ref">Jordan, K., Jin, Y., Boza, V., You, J., Cesista, F., Newhouse, L., &amp; Bernstein, J. (2024, December 8). <em>Muon: An optimizer for hidden layers in neural networks</em>. <a href="https://kellerjordan.github.io/posts/muon/">https://kellerjordan.github.io/posts/muon/</a></p><p class="ref">Kandpal, N., Lester, B., Raffel, C., Majstorovic, S., Biderman, S., Abbasi, B., Soldaini, L., Shippole, E., Cooper, A. F., Skowron, A., Kirchenbauer, J., Longpre, S., Sutawika, L., Albalak, A., Xu, Z., Penedo, G., Ben Allal, L., Bakouch, E., Pressman, J. D., ... Murray, T. (2025). <em>The Common Pile v0.1: An 8TB dataset of public domain and openly licensed text</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2506.05209">https://doi.org/10.48550/arXiv.2506.05209</a></p><p class="ref">Liquid AI. (2026). <em>LFM3 technical report</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2612.00514">https://doi.org/10.48550/arXiv.2612.00514</a></p><p class="ref">Liu, Z., Chen, C., Li, W., Qi, P., Pang, T., Du, C., Lee, W. S., &amp; Lin, M. (2025). <em>Understanding R1-Zero-like training: A critical perspective</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2503.20783">https://doi.org/10.48550/arXiv.2503.20783</a></p><p class="ref">Loshchilov, I., &amp; Hutter, F. (2019). Decoupled weight decay regularization. In <em>International Conference on Learning Representations</em>. <a href="https://doi.org/10.48550/arXiv.1711.05101">https://doi.org/10.48550/arXiv.1711.05101</a></p><p class="ref">Lozhkov, A., Ben Allal, L., von Werra, L., &amp; Wolf, T. (2024). <em>FineWeb-Edu: The finest collection of educational content</em> [Data set]. Hugging Face. <a href="https://doi.org/10.57967/hf/2497">https://doi.org/10.57967/hf/2497</a></p><p class="ref">Men, X., Xu, M., Wang, B., Zhang, Q., Lin, H., Lu, Y., Han, X., &amp; Chen, W. (2024). Base of RoPE bounds context length. In <em>Advances in Neural Information Processing Systems</em> (Vol. 37). <a href="https://doi.org/10.48550/arXiv.2405.14591">https://doi.org/10.48550/arXiv.2405.14591</a></p><p class="ref">Mohtashami, A., &amp; Jaggi, M. (2023). Landmark attention: Random-access infinite context length for transformers. In <em>Advances in Neural Information Processing Systems</em> (Vol. 36). <a href="https://doi.org/10.48550/arXiv.2305.16300">https://doi.org/10.48550/arXiv.2305.16300</a></p><p class="ref">Neftci, E. O., Mostafa, H., &amp; Zenke, F. (2019). Surrogate gradient learning in spiking neural networks: Bringing the power of gradient-based optimization to spiking neural networks. <em>IEEE Signal Processing Magazine</em>, <em>36</em>(6), 51–63. <a href="https://doi.org/10.1109/MSP.2019.2931595">https://doi.org/10.1109/MSP.2019.2931595</a></p><p class="ref">Penedo, G., Kydlíček, H., Ben Allal, L., Lozhkov, A., Mitchell, M., Raffel, C., von Werra, L., &amp; Wolf, T. (2024). The FineWeb datasets: Decanting the web for the finest text data at scale. In <em>Advances in Neural Information Processing Systems</em> (Vol. 37). <a href="https://doi.org/10.48550/arXiv.2406.17557">https://doi.org/10.48550/arXiv.2406.17557</a></p><p class="ref">Schlag, I., Irie, K., &amp; Schmidhuber, J. (2021). Linear Transformers are secretly fast weight programmers. In <em>Proceedings of the 38th International Conference on Machine Learning</em> (PMLR Vol. 139, pp. 9355–9366). <a href="https://doi.org/10.48550/arXiv.2102.11174">https://doi.org/10.48550/arXiv.2102.11174</a></p><p class="ref">Sennrich, R., Haddow, B., &amp; Birch, A. (2016). Neural machine translation of rare words with subword units. In <em>Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics</em> (Vol. 1, pp. 1715–1725). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/P16-1162">https://doi.org/10.18653/v1/P16-1162</a></p><p class="ref">Shao, Z., Wang, P., Zhu, Q., Xu, R., Song, J., Bi, X., Zhang, H., Zhang, M., Li, Y. K., Wu, Y., &amp; Guo, D. (2024). <em>DeepSeekMath: Pushing the limits of mathematical reasoning in open language models</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2402.03300">https://doi.org/10.48550/arXiv.2402.03300</a></p><p class="ref">Shazeer, N. (2020). <em>GLU variants improve Transformer</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2002.05202">https://doi.org/10.48550/arXiv.2002.05202</a></p><p class="ref">Shazeer, N., Mirhoseini, A., Maziarz, K., Davis, A., Le, Q., Hinton, G., &amp; Dean, J. (2017). Outrageously large neural networks: The sparsely-gated mixture-of-experts layer. In <em>International Conference on Learning Representations</em>. <a href="https://doi.org/10.48550/arXiv.1701.06538">https://doi.org/10.48550/arXiv.1701.06538</a></p><p class="ref">Su, J., Ahmed, M., Lu, Y., Pan, S., Bo, W., &amp; Liu, Y. (2024). RoFormer: Enhanced transformer with rotary position embedding. <em>Neurocomputing</em>, <em>568</em>, Article 127063. <a href="https://doi.org/10.1016/j.neucom.2023.127063">https://doi.org/10.1016/j.neucom.2023.127063</a></p><p class="ref">Thinking Machines Lab. (2026). <em>Inkling 2 Mini</em> [Large language model]. Hugging Face. <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini">https://huggingface.co/thinkingmachines/Inkling-2-Mini</a></p><p class="ref">Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., &amp; Polosukhin, I. (2017). Attention is all you need. In <em>Advances in Neural Information Processing Systems</em> (Vol. 30, pp. 5998–6008). <a href="https://doi.org/10.48550/arXiv.1706.03762">https://doi.org/10.48550/arXiv.1706.03762</a></p><p class="ref">Wang, L., Gao, H., Zhao, C., Sun, X., &amp; Dai, D. (2024). <em>Auxiliary-loss-free load balancing strategy for mixture-of-experts</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2408.15664">https://doi.org/10.48550/arXiv.2408.15664</a></p><p class="ref">Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. <em>Journal of the American Statistical Association</em>, <em>22</em>(158), 209–212. <a href="https://doi.org/10.1080/01621459.1927.10502953">https://doi.org/10.1080/01621459.1927.10502953</a></p><p class="ref">Wilting, J., &amp; Priesemann, V. (2018). Inferring collective dynamical states from widely unobserved systems. <em>Nature Communications</em>, <em>9</em>, Article 2325. <a href="https://doi.org/10.1038/s41467-018-04725-4">https://doi.org/10.1038/s41467-018-04725-4</a></p><p class="ref">Zhang, B., &amp; Sennrich, R. (2019). Root mean square layer normalization. In <em>Advances in Neural Information Processing Systems</em> (Vol. 32, pp. 12360–12371). <a href="https://doi.org/10.48550/arXiv.1910.07467">https://doi.org/10.48550/arXiv.1910.07467</a></p><p class="ref">Zhang, W., &amp; Ren, X. (2026). <em>WhiteMatter: All-to-all cross-layer connections via KV source mixing</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2608.18486">https://doi.org/10.48550/arXiv.2608.18486</a></p></div>
+</body>
+</html>

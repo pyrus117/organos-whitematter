@@ -1,0 +1,3761 @@
+{
+ "generated_by": "paper/evidence/evidence.py",
+ "claims": {
+  "wm85_params_ctrl": {
+   "value": "85.02M",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "params.total"
+  },
+  "wm85_262_ctrl": {
+   "value": "3.3243",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "final_val.mean_5dom at 262.1M tokens"
+  },
+  "wm85_131_ctrl": {
+   "value": "3.5794",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "equal_token_eval.mean_5dom at 131.1M tokens"
+  },
+  "wm85_speed_ctrl": {
+   "value": "85.2k",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "tok_per_sec"
+  },
+  "wm85_params_apex": {
+   "value": "85.56M",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "params.total"
+  },
+  "wm85_262_apex": {
+   "value": "3.3228",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "final_val.mean_5dom at 262.1M tokens"
+  },
+  "wm85_131_apex": {
+   "value": "3.5400",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "equal_token_eval.mean_5dom at 131.1M tokens"
+  },
+  "wm85_speed_apex": {
+   "value": "64.8k",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "tok_per_sec"
+  },
+  "wm85_params_ff": {
+   "value": "85.36M",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "params.total"
+  },
+  "wm85_262_ff": {
+   "value": "3.3341",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "final_val.mean_5dom at 262.1M tokens"
+  },
+  "wm85_131_ff": {
+   "value": "3.5568",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "equal_token_eval.mean_5dom at 131.1M tokens"
+  },
+  "wm85_speed_ff": {
+   "value": "77.7k",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "tok_per_sec"
+  },
+  "wm85_size": {
+   "value": "85M",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "nominal model size, from the control's params.total"
+  },
+  "wm85_tokens_final": {
+   "value": "262.1M",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "final_tokens"
+  },
+  "wm85_tokens_mid": {
+   "value": "131.1M",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "train_cfg.equal_token_mark"
+  },
+  "wm85_262_d_apex": {
+   "value": "-0.0015",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "arm minus control"
+  },
+  "wm85_131_d_apex": {
+   "value": "-0.0394",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "arm minus control"
+  },
+  "wm85_speed_pct_apex": {
+   "value": "-23.9%",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "tok/s vs control"
+  },
+  "wm85_wall_pct_apex": {
+   "value": "+31.5%",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "train wall time vs control"
+  },
+  "wm85_noslow_apex": {
+   "value": "+0.1630",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "loss with slow Limbic state removed at eval, minus normal loss"
+  },
+  "wm85_carry_apex_philosophy": {
+   "value": "+0.0204",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.eval_carry"
+  },
+  "wm85_swap_apex_philosophy": {
+   "value": "+0.0580",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.swap_penalty"
+  },
+  "wm85_carry_apex_books": {
+   "value": "+0.0241",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.eval_carry"
+  },
+  "wm85_swap_apex_books": {
+   "value": "+0.0287",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.swap_penalty"
+  },
+  "wm85_262_d_ff": {
+   "value": "+0.0098",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "arm minus control"
+  },
+  "wm85_131_d_ff": {
+   "value": "-0.0227",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "arm minus control"
+  },
+  "wm85_speed_pct_ff": {
+   "value": "-8.8%",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "tok/s vs control"
+  },
+  "wm85_wall_pct_ff": {
+   "value": "+9.7%",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "train wall time vs control"
+  },
+  "wm85_noslow_ff": {
+   "value": "+0.2577",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "loss with slow Limbic state removed at eval, minus normal loss"
+  },
+  "wm85_carry_ff_philosophy": {
+   "value": "+0.0234",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.eval_carry"
+  },
+  "wm85_swap_ff_philosophy": {
+   "value": "+0.0442",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.swap_penalty"
+  },
+  "wm85_carry_ff_books": {
+   "value": "+0.0274",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.eval_carry"
+  },
+  "wm85_swap_ff_books": {
+   "value": "+0.0266",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.swap_penalty"
+  },
+  "wm85_carry_ndocs": {
+   "value": "32",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "eviction_carry.n_docs"
+  },
+  "wm85_262_dom_fineweb": {
+   "value": "-0.0254",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "apex minus control, per domain"
+  },
+  "wm85_262_dom_philosophy": {
+   "value": "-0.0407",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "apex minus control, per domain"
+  },
+  "wm85_262_dom_code": {
+   "value": "+0.0234",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "apex minus control, per domain"
+  },
+  "wm85_262_dom_math": {
+   "value": "+0.0094",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "apex minus control, per domain"
+  },
+  "wm85_262_dom_books": {
+   "value": "+0.0261",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "derived",
+   "detail": "apex minus control, per domain"
+  },
+  "wm85_seed": {
+   "value": "0",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "train_cfg.seed (same in every 85M run)"
+  },
+  "wm85_evict_frac": {
+   "value": "12%",
+   "source": "notes/wm_v1_results/round4_262m",
+   "kind": "json",
+   "detail": "cfg.kv_evict_train_frac in the WhiteMatter arms; 0 in the control"
+  },
+  "wm85_tokens_r3": {
+   "value": "78.6M",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "json",
+   "detail": "final_tokens"
+  },
+  "wm85_786_ctrl": {
+   "value": "3.7926",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "json",
+   "detail": "final_val.mean_5dom"
+  },
+  "wm85_786_apex": {
+   "value": "3.7591",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "json",
+   "detail": "final_val.mean_5dom"
+  },
+  "wm85_786_d_apex": {
+   "value": "-0.0334",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "derived",
+   "detail": "cyclic + gated-LIF minus control"
+  },
+  "wm85_786_d_lincyc": {
+   "value": "-0.0400",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "derived",
+   "detail": "cyclic + linear Limbic minus control"
+  },
+  "wm85_786_d_fflif": {
+   "value": "-0.0080",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "derived",
+   "detail": "feed-forward + gated-LIF minus control"
+  },
+  "wm85_786_d_fflin": {
+   "value": "+0.0312",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "derived",
+   "detail": "feed-forward + linear Limbic minus control"
+  },
+  "wm85_lif_vs_lin_ff": {
+   "value": "-0.0391",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "derived",
+   "detail": "gated-LIF minus linear, feed-forward trunk"
+  },
+  "wm85_lif_vs_lin_cyc": {
+   "value": "+0.0065",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "derived",
+   "detail": "gated-LIF minus linear, cyclic trunk"
+  },
+  "wm85_round1_ctrl": {
+   "value": "3.7877",
+   "source": "notes/wm_v1_results/round1",
+   "kind": "json",
+   "detail": "control final_val.mean_5dom after 15 minutes"
+  },
+  "wm85_round1_best": {
+   "value": "3.8138",
+   "source": "notes/wm_v1_results/round1",
+   "kind": "json",
+   "detail": "best other arm after 15 minutes: arm_a"
+  },
+  "wm85_round1_d": {
+   "value": "+0.0261",
+   "source": "notes/wm_v1_results/round1",
+   "kind": "derived",
+   "detail": "arm_a minus control"
+  },
+  "wm85_round1_narms": {
+   "value": "3",
+   "source": "notes/wm_v1_results/round1",
+   "kind": "json",
+   "detail": "number of non-control arms in the round"
+  },
+  "wm85_round2a_ctrl": {
+   "value": "3.8060",
+   "source": "notes/wm_v1_results/round2a",
+   "kind": "json",
+   "detail": "control final_val.mean_5dom after 15 minutes"
+  },
+  "wm85_round2a_best": {
+   "value": "3.8349",
+   "source": "notes/wm_v1_results/round2a",
+   "kind": "json",
+   "detail": "best other arm after 15 minutes: r2_deep_limbic"
+  },
+  "wm85_round2a_d": {
+   "value": "+0.0289",
+   "source": "notes/wm_v1_results/round2a",
+   "kind": "derived",
+   "detail": "r2_deep_limbic minus control"
+  },
+  "wm85_round2a_narms": {
+   "value": "5",
+   "source": "notes/wm_v1_results/round2a",
+   "kind": "json",
+   "detail": "number of non-control arms in the round"
+  },
+  "wm85_round2b_ctrl": {
+   "value": "3.7893",
+   "source": "notes/wm_v1_results/round2b",
+   "kind": "json",
+   "detail": "control final_val.mean_5dom after 15 minutes"
+  },
+  "wm85_round2b_best": {
+   "value": "3.7881",
+   "source": "notes/wm_v1_results/round2b",
+   "kind": "json",
+   "detail": "best other arm after 15 minutes: r2b_uniform"
+  },
+  "wm85_round2b_d": {
+   "value": "-0.0012",
+   "source": "notes/wm_v1_results/round2b",
+   "kind": "derived",
+   "detail": "r2b_uniform minus control"
+  },
+  "wm85_round2b_narms": {
+   "value": "4",
+   "source": "notes/wm_v1_results/round2b",
+   "kind": "json",
+   "detail": "number of non-control arms in the round"
+  },
+  "wm85_wall_minutes": {
+   "value": "15",
+   "source": "notes/wm_v1_results/round3a + round3b",
+   "kind": "json",
+   "detail": "train_cfg.wall_clock_minutes"
+  },
+  "wm85_n_runs": {
+   "value": "25",
+   "source": "notes/wm_v1_results",
+   "kind": "json",
+   "detail": "count of results_*.json files, rounds 1 to 4"
+  },
+  "wm85_bar_wall": {
+   "value": "0.010",
+   "source": "PREREG_whitematter_v1.md",
+   "kind": "text",
+   "detail": "registered equal-wall-clock bar, nats"
+  },
+  "wm85_bar_token": {
+   "value": "0.020",
+   "source": "PREREG_whitematter_v1.md",
+   "kind": "text",
+   "detail": "registered equal-token bar, nats"
+  },
+  "wm85_bar_token_at": {
+   "value": "150M",
+   "source": "PREREG_whitematter_v1.md",
+   "kind": "text",
+   "detail": "token count named by the equal-token bar"
+  },
+  "wm85_bar_carry": {
+   "value": "+0.005",
+   "source": "PREREG_whitematter_v1.md",
+   "kind": "text",
+   "detail": "registered eval_carry bar"
+  },
+  "wm85_bar_swap": {
+   "value": "+0.002",
+   "source": "PREREG_whitematter_v1.md",
+   "kind": "text",
+   "detail": "registered swap_penalty bar"
+  },
+  "wm85_kv_cut": {
+   "value": "58.3%",
+   "source": "notes/wm_v1_results/FINAL_CAMPAIGN_REPORT.md",
+   "kind": "text",
+   "detail": "designed KV cache reduction, 5 shared channels"
+  },
+  "wm250_tokens": {
+   "value": "500M",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "final_tokens"
+  },
+  "wm250_size": {
+   "value": "217M",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "nominal model size, from the 64-expert WhiteMatter arm's params.total"
+  },
+  "wm250_mid_tokens": {
+   "value": "250M",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "half of final_tokens: the midpoint evaluation"
+  },
+  "wm250_gran_d": {
+   "value": "+0.0267",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "64-expert arm minus 16-expert arm"
+  },
+  "p250_gate_win": {
+   "value": "0.020",
+   "source": "notes/scale250m_finer_grained_moe_plan_2026-12-09.md",
+   "kind": "text",
+   "detail": "plan gate: WhiteMatter arm must beat the control by this margin at 500M tokens"
+  },
+  "p250_gate_carry": {
+   "value": "+0.020",
+   "source": "notes/scale250m_finer_grained_moe_plan_2026-12-09.md",
+   "kind": "text",
+   "detail": "plan gate: eval_carry after a KV wipe"
+  },
+  "p250_gate_parity2": {
+   "value": "0.5%",
+   "source": "notes/scale250m_finer_grained_moe_plan_2026-12-09.md",
+   "kind": "text",
+   "detail": "plan gate: 2-pass cyclic vs exact autoregressive perplexity gap"
+  },
+  "p250_gate_parity6": {
+   "value": "0.15%",
+   "source": "notes/scale250m_finer_grained_moe_plan_2026-12-09.md",
+   "kind": "text",
+   "detail": "plan gate: 6-pass gap"
+  },
+  "p250_gate_gran": {
+   "value": "0.015",
+   "source": "notes/scale250m_finer_grained_moe_plan_2026-12-09.md",
+   "kind": "text",
+   "detail": "plan gate: 64 experts must beat 16 experts by this margin"
+  },
+  "p250_gate_bd3": {
+   "value": "+0.25",
+   "source": "notes/scale250m_finer_grained_moe_plan_2026-12-09.md",
+   "kind": "text",
+   "detail": "plan gate: block diffusion within this margin of autoregressive"
+  },
+  "wm250_params_ctrl": {
+   "value": "214.55M",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "params.total"
+  },
+  "wm250_final_ctrl": {
+   "value": "3.1410",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "final_val.mean_5dom at 500M tokens"
+  },
+  "wm250_mid_ctrl": {
+   "value": "3.3727",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "midpoint_eval.mean_5dom at 250M tokens"
+  },
+  "wm250_speed_ctrl": {
+   "value": "8,216",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "tok_per_sec"
+  },
+  "wm250_vram_ctrl": {
+   "value": "7.2 GiB",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "peak_vram_mib during training"
+  },
+  "wm250_params_a64": {
+   "value": "216.87M",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "params.total"
+  },
+  "wm250_final_a64": {
+   "value": "3.1388",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "final_val.mean_5dom at 500M tokens"
+  },
+  "wm250_mid_a64": {
+   "value": "3.3689",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "midpoint_eval.mean_5dom at 250M tokens"
+  },
+  "wm250_speed_a64": {
+   "value": "5,729",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "tok_per_sec"
+  },
+  "wm250_vram_a64": {
+   "value": "9.8 GiB",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "peak_vram_mib during training"
+  },
+  "wm250_params_a16": {
+   "value": "216.76M",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "params.total"
+  },
+  "wm250_final_a16": {
+   "value": "3.1121",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "final_val.mean_5dom at 500M tokens"
+  },
+  "wm250_mid_a16": {
+   "value": "3.3442",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "midpoint_eval.mean_5dom at 250M tokens"
+  },
+  "wm250_speed_a16": {
+   "value": "5,963",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "tok_per_sec"
+  },
+  "wm250_vram_a16": {
+   "value": "8.9 GiB",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "peak_vram_mib during training"
+  },
+  "wm250_final_d_a64": {
+   "value": "-0.0022",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "arm minus 64-expert control"
+  },
+  "wm250_mid_d_a64": {
+   "value": "-0.0038",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "arm minus 64-expert control, 250M tokens"
+  },
+  "wm250_speed_pct_a64": {
+   "value": "-30.3%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "tok/s vs control"
+  },
+  "wm250_wall_pct_a64": {
+   "value": "+43.4%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "train wall time vs control"
+  },
+  "wm250_vram_pct_a64": {
+   "value": "+35.8%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "peak training VRAM vs control"
+  },
+  "wm250_noslow_a64": {
+   "value": "+0.2295",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "loss with slow Limbic state removed at eval, minus normal loss"
+  },
+  "wm250_parity2_a64": {
+   "value": "5.72%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "ar_parity.rel_ppl_gap_pct, 2-pass cyclic vs exact autoregressive"
+  },
+  "wm250_parity6_a64": {
+   "value": "0.05%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "ar_parity.rel_ppl_gap6_pct, 6-pass"
+  },
+  "wm250_carry_a64_philosophy": {
+   "value": "+0.0107",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.eval_carry"
+  },
+  "wm250_swap_a64_philosophy": {
+   "value": "+0.0227",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.swap_penalty"
+  },
+  "wm250_carry_a64_books": {
+   "value": "+0.0109",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.eval_carry"
+  },
+  "wm250_swap_a64_books": {
+   "value": "+0.0176",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.swap_penalty"
+  },
+  "wm250_final_d_a16": {
+   "value": "-0.0289",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "arm minus 64-expert control"
+  },
+  "wm250_mid_d_a16": {
+   "value": "-0.0285",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "arm minus 64-expert control, 250M tokens"
+  },
+  "wm250_speed_pct_a16": {
+   "value": "-27.4%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "tok/s vs control"
+  },
+  "wm250_wall_pct_a16": {
+   "value": "+37.8%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "train wall time vs control"
+  },
+  "wm250_vram_pct_a16": {
+   "value": "+23.0%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "peak training VRAM vs control"
+  },
+  "wm250_noslow_a16": {
+   "value": "+0.1944",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "loss with slow Limbic state removed at eval, minus normal loss"
+  },
+  "wm250_parity2_a16": {
+   "value": "4.64%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "ar_parity.rel_ppl_gap_pct, 2-pass cyclic vs exact autoregressive"
+  },
+  "wm250_parity6_a16": {
+   "value": "0.07%",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "ar_parity.rel_ppl_gap6_pct, 6-pass"
+  },
+  "wm250_carry_a16_philosophy": {
+   "value": "+0.0131",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.eval_carry"
+  },
+  "wm250_swap_a16_philosophy": {
+   "value": "+0.0211",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.swap_penalty"
+  },
+  "wm250_carry_a16_books": {
+   "value": "+0.0147",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.eval_carry"
+  },
+  "wm250_swap_a16_books": {
+   "value": "+0.0152",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.swap_penalty"
+  },
+  "wm250_carry_ndocs": {
+   "value": "16",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "eviction_carry_512.n_docs"
+  },
+  "wm250_dom_fineweb": {
+   "value": "+0.0105",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "64-expert WhiteMatter arm minus 64-expert control, per domain"
+  },
+  "wm250_dom_philosophy": {
+   "value": "-0.0408",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "64-expert WhiteMatter arm minus 64-expert control, per domain"
+  },
+  "wm250_dom_code": {
+   "value": "-0.0066",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "64-expert WhiteMatter arm minus 64-expert control, per domain"
+  },
+  "wm250_dom_math": {
+   "value": "+0.0181",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "64-expert WhiteMatter arm minus 64-expert control, per domain"
+  },
+  "wm250_dom_books": {
+   "value": "+0.0078",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "derived",
+   "detail": "64-expert WhiteMatter arm minus 64-expert control, per domain"
+  },
+  "wm250_seed": {
+   "value": "0",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "train_cfg.seed (same in every 250M run)"
+  },
+  "wm250_experts_ctrl": {
+   "value": "64 experts, top-8",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "cfg.wide_n_experts / wide_top_k of the control"
+  },
+  "wm250_experts_a16": {
+   "value": "16 experts, top-2",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "cfg.wide_n_experts / wide_top_k of the 16-expert arm"
+  },
+  "ff250_tokens": {
+   "value": "80M",
+   "source": "paper/evidence/sources/z440_wm_runs/phase2_wartfix_80mtok",
+   "kind": "json",
+   "detail": "final_tokens"
+  },
+  "ff250_params": {
+   "value": "215.86M",
+   "source": "paper/evidence/sources/z440_wm_runs/phase2_wartfix_80mtok",
+   "kind": "json",
+   "detail": "params.total, feed-forward WhiteMatter arm"
+  },
+  "mid2_params": {
+   "value": "307.94M",
+   "source": "paper/evidence/sources/z440_wm_runs/phase2_wartfix_80mtok",
+   "kind": "json",
+   "detail": "params.total, cyclic comparison arm"
+  },
+  "ff250_final": {
+   "value": "3.5119",
+   "source": "paper/evidence/sources/z440_wm_runs/phase2_wartfix_80mtok",
+   "kind": "json",
+   "detail": "final_val.mean_5dom"
+  },
+  "mid2_final": {
+   "value": "3.5778",
+   "source": "paper/evidence/sources/z440_wm_runs/phase2_wartfix_80mtok",
+   "kind": "json",
+   "detail": "final_val.mean_5dom"
+  },
+  "ff250_d": {
+   "value": "-0.0659",
+   "source": "paper/evidence/sources/z440_wm_runs/phase2_wartfix_80mtok",
+   "kind": "derived",
+   "detail": "feed-forward arm minus cyclic arm"
+  },
+  "ff250_param_gap": {
+   "value": "+42.7%",
+   "source": "paper/evidence/sources/z440_wm_runs/phase2_wartfix_80mtok",
+   "kind": "derived",
+   "detail": "cyclic arm parameter count vs feed-forward arm"
+  },
+  "kv_cut_1b": {
+   "value": "56.25%",
+   "source": "tests/test_wm1b_presets.py",
+   "kind": "text",
+   "detail": "designed KV cache reduction, 7 of 16 channels"
+  },
+  "kv_bytes_wm_1b": {
+   "value": "7.0 KiB",
+   "source": "tests/test_wm1b_presets.py",
+   "kind": "text",
+   "detail": "designed bf16 KV bytes per token, organos_wm_1b"
+  },
+  "kv_bytes_ctrl_1b": {
+   "value": "16.0 KiB",
+   "source": "tests/test_wm1b_presets.py",
+   "kind": "text",
+   "detail": "designed bf16 KV bytes per token, control_wm_1b"
+  },
+  "params_1b": {
+   "value": "988.7M",
+   "source": "STORIES.md",
+   "kind": "text",
+   "detail": "organos_wm_1b total parameters"
+  },
+  "lc_gain_cyc2m": {
+   "value": "+0.1752",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.per_position_16k.mean_gain_nats"
+  },
+  "lc_ci_cyc2m": {
+   "value": "[+0.1312, +0.2191]",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.per_position_16k.ci95_low / ci95_high"
+  },
+  "lc_frac_cyc2m": {
+   "value": "33/33",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "derived",
+   "detail": "docs improved / docs"
+  },
+  "lc_passkey_cyc2m": {
+   "value": "100.0% / 92.5% / 57.5%",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.passkey.depth_*.token_acc at 4K / 8K / 16K"
+  },
+  "lc_tokens_cyc2m": {
+   "value": "150M",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "derived",
+   "detail": "history last step x tokens per step, 8K + 16K fine-tune"
+  },
+  "lc_rope_cyc2m": {
+   "value": "2,000,000",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "rope_base"
+  },
+  "lc_val2k_cyc2m": {
+   "value": "3.1147",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.val_2k.mean_5dom after the fine-tune"
+  },
+  "lc_gain_cyc50k": {
+   "value": "+0.1067",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.per_position_16k.mean_gain_nats"
+  },
+  "lc_ci_cyc50k": {
+   "value": "[+0.0708, +0.1426]",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.per_position_16k.ci95_low / ci95_high"
+  },
+  "lc_frac_cyc50k": {
+   "value": "33/33",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "derived",
+   "detail": "docs improved / docs"
+  },
+  "lc_passkey_cyc50k": {
+   "value": "85.0% / 5.0% / 5.0%",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.passkey.depth_*.token_acc at 4K / 8K / 16K"
+  },
+  "lc_tokens_cyc50k": {
+   "value": "150M",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "derived",
+   "detail": "history last step x tokens per step, 8K + 16K fine-tune"
+  },
+  "lc_rope_cyc50k": {
+   "value": "50,000",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "rope_base"
+  },
+  "lc_val2k_cyc50k": {
+   "value": "3.1292",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.val_2k.mean_5dom after the fine-tune"
+  },
+  "lc_gain_ff2m": {
+   "value": "+0.2033",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.per_position_16k.mean_gain_nats"
+  },
+  "lc_ci_ff2m": {
+   "value": "[+0.1526, +0.2540]",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.per_position_16k.ci95_low / ci95_high"
+  },
+  "lc_frac_ff2m": {
+   "value": "33/33",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "derived",
+   "detail": "docs improved / docs"
+  },
+  "lc_passkey_ff2m": {
+   "value": "100.0% / 97.5% / 40.0%",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.passkey.depth_*.token_acc at 4K / 8K / 16K"
+  },
+  "lc_tokens_ff2m": {
+   "value": "45M",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "derived",
+   "detail": "history last step x tokens per step, 8K + 16K fine-tune"
+  },
+  "lc_rope_ff2m": {
+   "value": "2,000,000",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "rope_base"
+  },
+  "lc_val2k_ff2m": {
+   "value": "3.4580",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.val_2k.mean_5dom after the fine-tune"
+  },
+  "lc_ndocs": {
+   "value": "33",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.per_position_16k.n_docs"
+  },
+  "lc_passkey_trials": {
+   "value": "8",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.passkey.depth_4096.n_trials"
+  },
+  "ctx_stages": {
+   "value": "8K and 16K",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "stages.*.seq_len"
+  },
+  "ctx_passkey": {
+   "value": "4K / 8K / 16K",
+   "source": "paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "eval.passkey depth keys"
+  },
+  "ctx_train": {
+   "value": "2K",
+   "source": "paper/evidence/sources/z440_wm_runs/scale250m_500mtok",
+   "kind": "json",
+   "detail": "cfg.seq_len = 2048 in the 217M runs"
+  },
+  "crit_n": {
+   "value": "18",
+   "source": "notes/wm_v1_results + paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "number of probe measurements with lif_spike_criticality"
+  },
+  "crit_model_sigma_cond": {
+   "value": "1.0001 to 1.0023",
+   "source": "notes/wm_v1_results + paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "lif_spike_criticality.branching_sigma_cond, min to max"
+  },
+  "crit_model_sigma_mr": {
+   "value": "0.9335 to 0.9714",
+   "source": "notes/wm_v1_results + paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "lif_spike_criticality.branching_sigma_mr, min to max"
+  },
+  "crit_model_tau": {
+   "value": "1.453 to 1.653",
+   "source": "notes/wm_v1_results + paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "lif_spike_criticality.powerlaw_tau, min to max"
+  },
+  "crit_model_fire": {
+   "value": "0.80 to 0.88",
+   "source": "notes/wm_v1_results + paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "lif_fire_rate_mean, min to max"
+  },
+  "crit_model_psd_z": {
+   "value": "0.77 to 0.92",
+   "source": "notes/wm_v1_results + paper/evidence/sources/z440_wm_runs",
+   "kind": "json",
+   "detail": "psd_alpha_z, min to max"
+  },
+  "crit_null_n": {
+   "value": "10",
+   "source": "paper/evidence/criticality_null_output.json",
+   "kind": "json",
+   "detail": "surrogate runs: independent leaky units, no interaction"
+  },
+  "crit_null_sigma_cond": {
+   "value": "1.0000 to 1.0006",
+   "source": "paper/evidence/criticality_null_output.json",
+   "kind": "json",
+   "detail": "summary.leaky_sigma_cond_range"
+  },
+  "crit_null_sigma_mr": {
+   "value": "0.9220 to 0.9707",
+   "source": "paper/evidence/criticality_null_output.json",
+   "kind": "json",
+   "detail": "summary.leaky_sigma_mr_range"
+  },
+  "crit_null_tau": {
+   "value": "1.409 to 1.662",
+   "source": "paper/evidence/criticality_null_output.json",
+   "kind": "json",
+   "detail": "summary.leaky_tau_range"
+  },
+  "crit_null_psd": {
+   "value": "1.63",
+   "source": "paper/evidence/criticality_null_output.json",
+   "kind": "json",
+   "detail": "summary.leaky_psd_alpha_range"
+  },
+  "crit_null_fire": {
+   "value": "0.82",
+   "source": "paper/evidence/criticality_null_output.json",
+   "kind": "json",
+   "detail": "config.fire_fraction"
+  },
+  "crit_null_fire_pct": {
+   "value": "82%",
+   "source": "paper/evidence/criticality_null_output.json",
+   "kind": "json",
+   "detail": "config.fire_fraction as a percentage"
+  },
+  "crit_null_units": {
+   "value": "512",
+   "source": "paper/evidence/criticality_null_output.json",
+   "kind": "json",
+   "detail": "config.n_units"
+  },
+  "crit_claim_sigma": {
+   "value": "1.00",
+   "source": "notes/scale250m_finer_grained_moe_plan_2026-12-09.md",
+   "kind": "text",
+   "detail": "branching ratio the notes describe as critical"
+  },
+  "crit_claim_tau": {
+   "value": "1.5\u20131.7",
+   "source": "notes/scale250m_finer_grained_moe_plan_2026-12-09.md",
+   "kind": "text",
+   "detail": "avalanche exponent range the notes describe as critical"
+  },
+  "g2_eq_tokens": {
+   "value": "1.50B",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "json",
+   "detail": "tokens at step 5724, both arms"
+  },
+  "g2_eq_hybrid": {
+   "value": "3.1662",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "json",
+   "detail": "hybrid val_fineweb at equal tokens"
+  },
+  "g2_eq_flat": {
+   "value": "3.1735",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "json",
+   "detail": "loop_flat val_fineweb at equal tokens"
+  },
+  "g2_eq_d_fineweb": {
+   "value": "-0.0074",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "derived",
+   "detail": "hybrid minus flat, val_fineweb, equal tokens"
+  },
+  "g2_eq_d_range": {
+   "value": "-0.0074 to -0.0247",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "derived",
+   "detail": "hybrid minus flat across the 5 domains, equal tokens"
+  },
+  "g2_eq_wins": {
+   "value": "5/5",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "derived",
+   "detail": "domains where hybrid is lower at equal tokens"
+  },
+  "g2_end_hybrid": {
+   "value": "2.9723",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "json",
+   "detail": "hybrid final val_fineweb"
+  },
+  "g2_end_flat": {
+   "value": "2.9494",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "json",
+   "detail": "loop_flat final val_fineweb"
+  },
+  "g2_end_hybrid_tokens": {
+   "value": "2.00B",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "json",
+   "detail": "hybrid final tokens"
+  },
+  "g2_end_flat_tokens": {
+   "value": "2.42B",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "json",
+   "detail": "loop_flat final tokens"
+  },
+  "g2_end_d_fineweb": {
+   "value": "+0.0229",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "derived",
+   "detail": "hybrid minus flat, val_fineweb, equal wall-clock"
+  },
+  "g2_end_d_range": {
+   "value": "+0.0160 to +0.0794",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "derived",
+   "detail": "hybrid minus flat across the 5 domains, equal wall-clock"
+  },
+  "g2_end_losses": {
+   "value": "5/5",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "derived",
+   "detail": "domains where hybrid is higher at equal wall-clock"
+  },
+  "g2_token_pct": {
+   "value": "-17.4%",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "derived",
+   "detail": "hybrid tokens vs flat tokens in equal wall-clock"
+  },
+  "g2_no_theme": {
+   "value": "+1.3096",
+   "source": "paper/evidence/sources/gate2_110m_evals.json",
+   "kind": "json",
+   "detail": "hybrid delta_no_theme at the end"
+  },
+  "g2_bar": {
+   "value": "0.015",
+   "source": "paper/evidence/sources/external/PREREG_organos_350m.md",
+   "kind": "text",
+   "detail": "registered Gate 2 margin, 2-seed mean, same sign on both seeds"
+  },
+  "size_110m": {
+   "value": "110M",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "name of the 110M proxy model"
+  },
+  "m350_tokens": {
+   "value": "2.0B",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "tokens of the first 350M tranche"
+  },
+  "size_350m": {
+   "value": "350M",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "name of the 350M model"
+  },
+  "m350_plan_tokens": {
+   "value": "20B",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "planned tokens of the 350M run"
+  },
+  "m350_lead_from": {
+   "value": "0.250B",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "first equal-token checkpoint"
+  },
+  "m350_lead_to": {
+   "value": "1.501B",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "last equal-token checkpoint before the proxy's learning rate fell"
+  },
+  "m350_loss": {
+   "value": "2.998304",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "350M hybrid val_fineweb at 2.0B tokens"
+  },
+  "m350_proxy": {
+   "value": "2.972314",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "110M hybrid proxy val_fineweb at 2.0B tokens"
+  },
+  "m350_gap": {
+   "value": "+0.0260",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "350M minus 110M proxy"
+  },
+  "m350_bar": {
+   "value": "0.05",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "registered kill-check margin, nats"
+  },
+  "m350_params": {
+   "value": "342.5M",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "350M total parameters"
+  },
+  "m350_lead_min": {
+   "value": "-0.0573",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "350M minus proxy at 0.25B tokens"
+  },
+  "m350_lead_max": {
+   "value": "-0.1309",
+   "source": "paper/evidence/sources/external/organos_350m_2b_tranche.md",
+   "kind": "text",
+   "detail": "350M minus proxy at 1.5B tokens"
+  },
+  "s4_flat": {
+   "value": "3.4103",
+   "source": "notes/step4_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "flat baseline, 200M tokens"
+  },
+  "s4_flat_speed": {
+   "value": "74.0k",
+   "source": "notes/step4_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "flat baseline tok/s"
+  },
+  "s5a_hybrid": {
+   "value": "3.3884",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "Mode B hybrid at layer 0, 200M tokens"
+  },
+  "s5a_random": {
+   "value": "3.3934",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "frozen random-router control, 200M tokens"
+  },
+  "s5a_hybrid_speed": {
+   "value": "56.2k",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "tok/s"
+  },
+  "tok_200m": {
+   "value": "200M",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "training tokens of the Step 4 to 7A comparisons"
+  },
+  "s5a_random_no_theme": {
+   "value": "+1.0004",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "delta_no_theme of the frozen random router"
+  },
+  "s5a_verdict": {
+   "value": "MIXED_ATTRIBUTION",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s5a_verdict_win": {
+   "value": "SCALE_WIN",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "registered verdict of the hybrid arm"
+  },
+  "s5_unpatched": {
+   "value": "3.4241",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "first, unpatched Mode B run (SCALE_FAIL)"
+  },
+  "s5a_d_hybrid": {
+   "value": "-0.0219",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "derived",
+   "detail": "hybrid minus flat"
+  },
+  "s5a_d_random": {
+   "value": "-0.0169",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "derived",
+   "detail": "random router minus flat"
+  },
+  "s5a_d_routing": {
+   "value": "-0.0050",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "derived",
+   "detail": "hybrid minus random router"
+  },
+  "s5a_speed_pct": {
+   "value": "-24.1%",
+   "source": "notes/step5a_result_2026-11-24.md",
+   "kind": "derived",
+   "detail": "hybrid tok/s vs flat"
+  },
+  "s5b_verdict": {
+   "value": "MULTITOKEN_NULL",
+   "source": "notes/step5b_result_2026-11-24.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s6_loop_flat": {
+   "value": "3.3580",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "looped flat, 200M tokens"
+  },
+  "s6_loop_hybrid": {
+   "value": "3.3457",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "looped hybrid L0, 200M tokens"
+  },
+  "s6_loop_flat_speed": {
+   "value": "46.7k",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "tok/s"
+  },
+  "s6_loop_hybrid_speed": {
+   "value": "39.3k",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "tok/s"
+  },
+  "s6_verdict": {
+   "value": "LOOP_CORTEX_CONFIRMED",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s6_missed_by": {
+   "value": "0.0027",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "margin by which the hybrid missed LOOP_ORGANOS_WIN"
+  },
+  "s6_bar": {
+   "value": "0.015",
+   "source": "PREREG_step6.md",
+   "kind": "text",
+   "detail": "LOOP_ORGANOS_WIN margin"
+  },
+  "s6_d_loop": {
+   "value": "-0.0523",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "derived",
+   "detail": "looped flat minus flat"
+  },
+  "s6_d_hybrid": {
+   "value": "-0.0123",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "derived",
+   "detail": "looped hybrid minus looped flat"
+  },
+  "s6_loop_speed_pct": {
+   "value": "-36.9%",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "derived",
+   "detail": "looped flat tok/s vs flat"
+  },
+  "s6_hybrid_speed_pct": {
+   "value": "-15.8%",
+   "source": "notes/step6_result_2026-11-25.md",
+   "kind": "derived",
+   "detail": "looped hybrid tok/s vs looped flat"
+  },
+  "s7a_armb": {
+   "value": "3.33204",
+   "source": "notes/step7a_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "local prelude + QK gain, 200M tokens"
+  },
+  "s7a_verdict": {
+   "value": "LOCAL_PRELUDE_WIN",
+   "source": "notes/step7a_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s7a_tie": {
+   "value": "QKGAIN_TIE",
+   "source": "notes/step7a_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "registered verdict of the QK-gain-only arm"
+  },
+  "s7a_d": {
+   "value": "-0.0137",
+   "source": "notes/step7a_result_2026-11-25.md",
+   "kind": "derived",
+   "detail": "local-prelude arm minus Step 6 looped hybrid"
+  },
+  "s7a_arma": {
+   "value": "3.34248",
+   "source": "notes/step7a_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "QK gain only, all-global attention, 200M tokens"
+  },
+  "s7a_d_prelude": {
+   "value": "-0.0104",
+   "source": "notes/step7a_result_2026-11-25.md",
+   "kind": "derived",
+   "detail": "local-prelude arm minus the all-global QK-gain arm"
+  },
+  "s7_stall": {
+   "value": "3.34237",
+   "source": "PREREG_step7b.md",
+   "kind": "text",
+   "detail": "500M tokens, flat LR recipe"
+  },
+  "s7_verdict": {
+   "value": "SCALE_500M_STALL",
+   "source": "notes/step7_result_2026-11-26.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s7d_verdict": {
+   "value": "PLATEAU_COOKED",
+   "source": "notes/step7_diag_result_2026-11-26.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s7b_loss": {
+   "value": "3.16402",
+   "source": "notes/step7b_result_2026-11-26.md",
+   "kind": "text",
+   "detail": "500M tokens, linear-to-zero recipe"
+  },
+  "s7b_verdict": {
+   "value": "SCALE_500M_STRONG",
+   "source": "notes/step7b_result_2026-11-26.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s7b_d": {
+   "value": "-0.1784",
+   "source": "notes/step7b_result_2026-11-26.md",
+   "kind": "derived",
+   "detail": "linear-to-zero recipe minus flat-LR recipe, 500M tokens"
+  },
+  "s8_loss": {
+   "value": "3.09901",
+   "source": "notes/step8_result_2026-11-26.md",
+   "kind": "text",
+   "detail": "1.0B tokens, weight decay 0.10"
+  },
+  "s8_verdict": {
+   "value": "SCALE_1B_STRONG",
+   "source": "notes/step8_result_2026-11-26.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s8b_loss": {
+   "value": "3.08755",
+   "source": "notes/step8b_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "1.0B tokens, weight decay 0.035"
+  },
+  "s8b_verdict": {
+   "value": "WD035_WIN",
+   "source": "notes/step8b_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "tok_500m": {
+   "value": "500M",
+   "source": "notes/step7b_result_2026-11-26.md",
+   "kind": "text",
+   "detail": "training tokens, Step 7 and 7B"
+  },
+  "tok_1b": {
+   "value": "1.0B",
+   "source": "notes/step8_result_2026-11-26.md",
+   "kind": "text",
+   "detail": "training tokens, Step 8 and 8B"
+  },
+  "tok_4b": {
+   "value": "4.0B",
+   "source": "notes/step9_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "training tokens, Step 9"
+  },
+  "wd_step8": {
+   "value": "wd = 0.10",
+   "source": "notes/step8b_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "weight decay of Step 8"
+  },
+  "wd_step8b": {
+   "value": "wd = 0.035",
+   "source": "notes/step8b_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "weight decay of Step 8B"
+  },
+  "s9_loss": {
+   "value": "2.99218",
+   "source": "notes/step9_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "4.0B tokens"
+  },
+  "s9_verdict": {
+   "value": "SCALE_4B_STRONG",
+   "source": "notes/step9_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s9_params": {
+   "value": "16.48M",
+   "source": "notes/step9_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "non-embedding parameters"
+  },
+  "s9_tok_per_param": {
+   "value": "243",
+   "source": "notes/step9_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "tokens per parameter at 4.0B"
+  },
+  "s9_hours": {
+   "value": "10.16",
+   "source": "notes/step9_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "hours on a Colab A100"
+  },
+  "s9_no_theme": {
+   "value": "2.1173",
+   "source": "notes/step9_result_2026-11-27.md",
+   "kind": "text",
+   "detail": "delta_no_theme at 4.0B"
+  },
+  "s2_verdict": {
+   "value": "MODEB_FAIL",
+   "source": "notes/step2_result_2026-11-23.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s3_verdict": {
+   "value": "BYPASS_CONFOUND",
+   "source": "notes/step3_result_2026-11-23.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s6b_hnet": {
+   "value": "1.3041",
+   "source": "notes/step6b_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "byte-level H-Net arm, bits per byte"
+  },
+  "s6b_bpe": {
+   "value": "1.2487",
+   "source": "notes/step6b_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "BPE reference, bits per byte"
+  },
+  "s6b_verdict": {
+   "value": "HNET_PROGRESS",
+   "source": "notes/step6b_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s6b_ema": {
+   "value": "EMA_HURT",
+   "source": "notes/step6b_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "registered verdict of the chunk-level EMA arm"
+  },
+  "s6c_verdict": {
+   "value": "HOMEO_FAIL",
+   "source": "notes/step6c_result_2026-11-25.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "s6b_d": {
+   "value": "+0.0554",
+   "source": "notes/step6b_result_2026-11-25.md",
+   "kind": "derived",
+   "detail": "H-Net minus BPE, bits per byte"
+  },
+  "tie_convention": {
+   "value": "0.006",
+   "source": "PREREG_step7a.md",
+   "kind": "text",
+   "detail": "single-seed tie threshold adopted in Step 7A, nats"
+  },
+  "seed_noise_unmeasured": {
+   "value": "The seed noise floor is not measured",
+   "source": "notes/step5_peer_audit_2026-11-24.md",
+   "kind": "text",
+   "detail": "audit finding F4"
+  },
+  "s10_syl1_before": {
+   "value": "76.8%",
+   "source": "paper/evidence/sources/external/step10_stages0_to_2_results_2026-11-28.md",
+   "kind": "text",
+   "detail": "syllogism level 1, greedy, after SFT"
+  },
+  "s10_syl1_after": {
+   "value": "98.0%",
+   "source": "paper/evidence/sources/external/step10_stages0_to_2_results_2026-11-28.md",
+   "kind": "text",
+   "detail": "syllogism level 1, greedy, after GRPO"
+  },
+  "s10_syl2_before": {
+   "value": "89.8%",
+   "source": "paper/evidence/sources/external/step10_stages0_to_2_results_2026-11-28.md",
+   "kind": "text",
+   "detail": "syllogism level 2, greedy, after SFT"
+  },
+  "s10_syl2_after": {
+   "value": "98.2%",
+   "source": "paper/evidence/sources/external/step10_stages0_to_2_results_2026-11-28.md",
+   "kind": "text",
+   "detail": "syllogism level 2, greedy, after GRPO"
+  },
+  "s10_arith_before": {
+   "value": "11.8%",
+   "source": "paper/evidence/sources/external/step10_stages0_to_2_results_2026-11-28.md",
+   "kind": "text",
+   "detail": "arithmetic level 1, greedy, after SFT"
+  },
+  "s10_arith_after": {
+   "value": "15.2%",
+   "source": "paper/evidence/sources/external/step10_stages0_to_2_results_2026-11-28.md",
+   "kind": "text",
+   "detail": "arithmetic level 1, greedy, after GRPO"
+  },
+  "s10_n": {
+   "value": "N = 500",
+   "source": "paper/evidence/sources/external/step10_stages0_to_2_results_2026-11-28.md",
+   "kind": "text",
+   "detail": "held-out tasks per bucket"
+  },
+  "s10_judge_hits": {
+   "value": "22/37",
+   "source": "paper/evidence/sources/external/step10_stage3a_calibration_2026-11-28.md",
+   "kind": "text",
+   "detail": "judge agreement with the human on non-tied holdout pairs"
+  },
+  "s10_judge_pct": {
+   "value": "59.46%",
+   "source": "paper/evidence/sources/external/step10_stage3a_calibration_2026-11-28.md",
+   "kind": "text",
+   "detail": "judge agreement"
+  },
+  "s10_judge_ci_lo": {
+   "value": "43.49%",
+   "source": "paper/evidence/sources/external/step10_stage3a_calibration_2026-11-28.md",
+   "kind": "text",
+   "detail": "Wilson 95% lower bound"
+  },
+  "s10_judge_ci_hi": {
+   "value": "73.65%",
+   "source": "paper/evidence/sources/external/step10_stage3a_calibration_2026-11-28.md",
+   "kind": "text",
+   "detail": "Wilson 95% upper bound"
+  },
+  "s10_verdict": {
+   "value": "STAGE3A_GATE_FAIL",
+   "source": "paper/evidence/sources/external/step10_stage3a_calibration_2026-11-28.md",
+   "kind": "text",
+   "detail": "registered verdict"
+  },
+  "lfm_params": {
+   "value": "2,524,739",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "trainable parameters of the Limbic module"
+  },
+  "lfm_phil": {
+   "value": "+0.01371",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "Philosophy, carried minus reset, pooled over 2 seeds"
+  },
+  "lfm_phil_lo": {
+   "value": "+0.01300",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "95% interval, low"
+  },
+  "lfm_phil_hi": {
+   "value": "+0.01445",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "95% interval, high"
+  },
+  "lfm_fw": {
+   "value": "+0.01621",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "FineWeb-Edu, carried minus reset"
+  },
+  "lfm_fw_lo": {
+   "value": "+0.01530",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "95% interval, low"
+  },
+  "lfm_fw_hi": {
+   "value": "+0.01705",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "95% interval, high"
+  },
+  "lfm_arxiv": {
+   "value": "+0.02535",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "ArXiv, carried minus reset (set not used in training or tuning)"
+  },
+  "lfm_arxiv_lo": {
+   "value": "+0.02407",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "95% interval, low"
+  },
+  "lfm_arxiv_hi": {
+   "value": "+0.02658",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "95% interval, high"
+  },
+  "lfm_docs_phil": {
+   "value": "211 works",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "Philosophy evaluation documents"
+  },
+  "lfm_docs_fw": {
+   "value": "147 docs",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "FineWeb-Edu evaluation documents"
+  },
+  "lfm_docs_arxiv": {
+   "value": "128 scientific papers",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "ArXiv evaluation documents"
+  },
+  "lfm_seeds": {
+   "value": "Seed 0 + Seed 1",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "seeds of the confirmation"
+  },
+  "lfm_tokens": {
+   "value": "25M tokens",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "training tokens of the Limbic module"
+  },
+  "lfm_dense": {
+   "value": "0.00656",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "pilot: non-spiking dense leaky module, eval_carry"
+  },
+  "lfm_spiking": {
+   "value": "0.00353",
+   "source": "notes/lfm3_omni_phase1_closure_2026-12-05.md",
+   "kind": "text",
+   "detail": "pilot: spiking module, eval_carry"
+  },
+  "bd3_mid": {
+   "value": "6.7021",
+   "source": "paper/evidence/sources/z440_bd3_log_extract.txt",
+   "kind": "text",
+   "detail": "block-diffusion arm, 5-domain mean at 250M tokens"
+  },
+  "bd3_killed": {
+   "value": "11500/15258",
+   "source": "paper/evidence/sources/z440_bd3_log_extract.txt",
+   "kind": "text",
+   "detail": "last logged step / planned steps"
+  },
+  "bd3_gap": {
+   "value": "+3.33",
+   "source": "paper/evidence/sources/z440_bd3_log_extract.txt",
+   "kind": "derived",
+   "detail": "diffusion arm minus autoregressive arm at 250M tokens"
+  },
+  "size_50m": {
+   "value": "50M",
+   "source": "STORIES.md",
+   "kind": "text",
+   "detail": "name of the 50M model"
+  },
+  "size_1b": {
+   "value": "1B",
+   "source": "STORIES.md",
+   "kind": "text",
+   "detail": "name of the 1B model"
+  },
+  "wm50_params": {
+   "value": "49.19M",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "params.total"
+  },
+  "wm50_steps_total": {
+   "value": "152,588",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "total_steps"
+  },
+  "wm50_tokens_total": {
+   "value": "20B",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "total_steps x tokens per step"
+  },
+  "wm50_tok_per_param": {
+   "value": "407",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "training tokens per parameter"
+  },
+  "wm50_skips": {
+   "value": "0",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "skips: optimiser steps skipped for a non-finite loss"
+  },
+  "wm50_log_rows": {
+   "value": "1,526",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "logged steps in history"
+  },
+  "wm50_kv_layout": {
+   "value": "7 of 16",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "shared KV channels of layer passes"
+  },
+  "wm50_kv_saving": {
+   "value": "56.25%",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "KV cache smaller by design"
+  },
+  "wm50_experts": {
+   "value": "24",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "cfg.wide_n_experts"
+  },
+  "wm50_limbic_n_slow": {
+   "value": "256",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "cfg.limbic_n_slow"
+  },
+  "wm50_limbic_beta_max": {
+   "value": "0.9998",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "cfg.limbic_beta_max"
+  },
+  "wm50_s23_tokens": {
+   "value": "1.5B",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "stage 2 + stage 3 tokens with evict=0"
+  },
+  "wm50_s1_ctx": {
+   "value": "2,048",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage1_2k.seq_len"
+  },
+  "wm50_s1_tokens": {
+   "value": "18.5B",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage1_2k.tokens"
+  },
+  "wm50_s1_rope": {
+   "value": "50,000",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage1_2k.rope_base"
+  },
+  "wm50_s1_long": {
+   "value": "0%",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage1_2k.long_frac"
+  },
+  "wm50_s2_ctx": {
+   "value": "8,192",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage2_8k.seq_len"
+  },
+  "wm50_s2_tokens": {
+   "value": "1.0B",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage2_8k.tokens"
+  },
+  "wm50_s2_rope": {
+   "value": "2,000,000",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage2_8k.rope_base"
+  },
+  "wm50_s2_long": {
+   "value": "60%",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage2_8k.long_frac"
+  },
+  "wm50_s3_ctx": {
+   "value": "16,384",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage3_16k.seq_len"
+  },
+  "wm50_s3_tokens": {
+   "value": "0.5B",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage3_16k.tokens"
+  },
+  "wm50_s3_rope": {
+   "value": "2,000,000",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage3_16k.rope_base"
+  },
+  "wm50_s3_long": {
+   "value": "60%",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "stages.stage3_16k.long_frac"
+  },
+  "wm50_sessions": {
+   "value": "3",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "training sessions = restarts of elapsed_sec in history, plus one"
+  },
+  "wm50_hours": {
+   "value": "54.2",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "sum of elapsed_sec at the end of each session, hours"
+  },
+  "wm50_break1": {
+   "value": "75,000",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "last logged step of session 1"
+  },
+  "wm50_break2": {
+   "value": "145,000",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "last logged step of session 2"
+  },
+  "wm50_s1_speed": {
+   "value": "116.9k",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "tokens per second from elapsed_sec differences inside each session"
+  },
+  "wm50_s2_speed": {
+   "value": "51.6k",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "tokens per second from elapsed_sec differences inside each session"
+  },
+  "wm50_s3_speed": {
+   "value": "29.1k",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "tokens per second from elapsed_sec differences inside each session"
+  },
+  "wm50_slow_8k": {
+   "value": "2.3",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "stage 1 speed / stage 2 speed"
+  },
+  "wm50_slow_16k": {
+   "value": "4.0",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "stage 1 speed / stage 3 speed"
+  },
+  "wm50_lr_peak": {
+   "value": "0.004",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "peak learning rate, held to the end of stage 1"
+  },
+  "wm50_gnorm_max": {
+   "value": "17.62",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "largest logged gradient norm"
+  },
+  "wm50_gnorm_max_step": {
+   "value": "114,900",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "step of the largest logged gradient norm"
+  },
+  "wm50_gnorm_gt1": {
+   "value": "11",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "logged steps with gradient norm above 1"
+  },
+  "wm50_kappa_step": {
+   "value": "6,300",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "first logged step with lif_kappa >= 11.99; it stays there to the end"
+  },
+  "wm50_kappa_end": {
+   "value": "12.00",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "lif_kappa at the last step"
+  },
+  "wm50_kappa_bound": {
+   "value": "12.0",
+   "source": "src/organos_wm/limbic.py",
+   "kind": "text",
+   "detail": "upper bound of the LIF gate sharpness (smooth bound)"
+  },
+  "wm50_kappa_init": {
+   "value": "3.5",
+   "source": "src/organos_wm/limbic.py",
+   "kind": "text",
+   "detail": "initial LIF gate sharpness"
+  },
+  "wm50_moe_warm": {
+   "value": "800",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "steps left out of the expert-load summary"
+  },
+  "wm50_moe_median": {
+   "value": "0.71",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "median least-used expert load, as a share of an equal split, after the warm-up"
+  },
+  "wm50_moe_floor": {
+   "value": "0.05",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "threshold used for a starved expert"
+  },
+  "wm50_moe_low_n": {
+   "value": "1",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "logged steps after the warm-up with least-used expert load below 0.05"
+  },
+  "wm50_evict": {
+   "value": "12%",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "json",
+   "detail": "cfg.kv_evict_train_frac"
+  },
+  "wm50_evict_until": {
+   "value": "105,800",
+   "source": "paper/evidence/sources/wm50m_20b/results_staged_organos_wm_50m.json",
+   "kind": "derived",
+   "detail": "last logged step at the full eviction rate"
+  },
+  "wm50_val16_windows": {
+   "value": "128",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm.json",
+   "kind": "json",
+   "detail": "windows per domain at 16K"
+  },
+  "wm50_val8_windows": {
+   "value": "32",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t8192.json",
+   "kind": "json",
+   "detail": "windows per domain at 8K"
+  },
+  "wm50_val16_tokens": {
+   "value": "2.10M",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm.json",
+   "kind": "derived",
+   "detail": "validation tokens per domain at 16K"
+  },
+  "wm50_val16_fineweb": {
+   "value": "3.1782",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm.json",
+   "kind": "json",
+   "detail": "val.fineweb"
+  },
+  "wm50_val8_fineweb": {
+   "value": "3.1625",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t8192.json",
+   "kind": "json",
+   "detail": "val.fineweb"
+  },
+  "wm50_val16_fineweb_ci": {
+   "value": "[3.144, 3.213]",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "mean +/- 1.96 standard errors over windows; 128 of 128 window losses are in the log"
+  },
+  "wm50_val16_fineweb_nlog": {
+   "value": "128",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "window losses found in the log"
+  },
+  "wm50_val16_philosophy": {
+   "value": "2.9960",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm.json",
+   "kind": "json",
+   "detail": "val.philosophy"
+  },
+  "wm50_val8_philosophy": {
+   "value": "3.1014",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t8192.json",
+   "kind": "json",
+   "detail": "val.philosophy"
+  },
+  "wm50_val16_philosophy_ci": {
+   "value": "[2.943, 3.049]",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "mean +/- 1.96 standard errors over windows; 128 of 128 window losses are in the log"
+  },
+  "wm50_val16_philosophy_nlog": {
+   "value": "128",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "window losses found in the log"
+  },
+  "wm50_val16_code": {
+   "value": "2.4945",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm.json",
+   "kind": "json",
+   "detail": "val.code"
+  },
+  "wm50_val8_code": {
+   "value": "2.2708",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t8192.json",
+   "kind": "json",
+   "detail": "val.code"
+  },
+  "wm50_val16_code_ci": {
+   "value": "[2.420, 2.569]",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "mean +/- 1.96 standard errors over windows; 128 of 128 window losses are in the log"
+  },
+  "wm50_val16_code_nlog": {
+   "value": "128",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "window losses found in the log"
+  },
+  "wm50_val16_math": {
+   "value": "2.2664",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm.json",
+   "kind": "json",
+   "detail": "val.math"
+  },
+  "wm50_val8_math": {
+   "value": "2.4596",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t8192.json",
+   "kind": "json",
+   "detail": "val.math"
+  },
+  "wm50_val16_math_ci": {
+   "value": "[2.188, 2.345]",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "mean +/- 1.96 standard errors over windows; 128 of 128 window losses are in the log"
+  },
+  "wm50_val16_math_nlog": {
+   "value": "128",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "window losses found in the log"
+  },
+  "wm50_val16_books": {
+   "value": "2.3041",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm.json",
+   "kind": "json",
+   "detail": "val.books"
+  },
+  "wm50_val8_books": {
+   "value": "2.4689",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t8192.json",
+   "kind": "json",
+   "detail": "val.books"
+  },
+  "wm50_val16_books_ci": {
+   "value": "[2.200, 2.409]",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "mean +/- 1.96 standard errors over windows; 126 of 128 window losses are in the log"
+  },
+  "wm50_val16_books_nlog": {
+   "value": "126",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "window losses found in the log"
+  },
+  "wm50_val16_mean": {
+   "value": "2.6478",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm.json",
+   "kind": "json",
+   "detail": "val.mean_5dom"
+  },
+  "wm50_val16_mean_ci": {
+   "value": "[2.615, 2.680]",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t16384_vm_windows.log",
+   "kind": "derived",
+   "detail": "domains treated as independent"
+  },
+  "wm50_val8_mean": {
+   "value": "2.6927",
+   "source": "paper/evidence/sources/wm50m_20b/eval_t8192.json",
+   "kind": "json",
+   "detail": "val.mean_5dom"
+  },
+  "wm50_jax": {
+   "value": "JAX 0.11.2",
+   "source": "paper/evidence/sources/wm50m_20b/train_log_last_session.log",
+   "kind": "text",
+   "detail": "framework version in the last session's log"
+  },
+  "wm50_vm_limit": {
+   "value": "24-hour",
+   "source": "session records 2026-12-17 and 2026-12-18",
+   "kind": "record",
+   "detail": "Colab VM lifetime limit that ended the first two training sessions"
+  },
+  "wm50_vm_short": {
+   "value": "2",
+   "source": "session record 2026-12-17",
+   "kind": "record",
+   "detail": "VMs lost within half an hour of allocation, before they saved a checkpoint"
+  },
+  "kvb_vram_total": {
+   "value": "3,790",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "vram_total_mib of benchmark GPU (RTX 3050 Laptop)"
+  },
+  "kvb_vram_gib": {
+   "value": "3.70",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "vram_total_mib in GiB"
+  },
+  "kvb_decode_steps": {
+   "value": "32",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "decode_steps_timed"
+  },
+  "kvb_parity_max": {
+   "value": "2.98e-06",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "max fp32 prefill-vs-decode logit diff across all 4 parity modes"
+  },
+  "kvb_50m_full_kv_wm": {
+   "value": "3,584",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc ff_wm KV bytes/tok"
+  },
+  "kvb_50m_full_kv_ctrl": {
+   "value": "8,192",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc standard KV bytes/tok"
+  },
+  "kvb_50m_full_kv_pct": {
+   "value": "-56.25%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m full_alloc KV bytes/tok vs control"
+  },
+  "kvb_50m_full_maxb_wm": {
+   "value": "48",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc max 16K batch before OOM, ff_wm"
+  },
+  "kvb_50m_full_maxb_ctrl": {
+   "value": "16",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc max 16K batch before OOM, control"
+  },
+  "kvb_50m_full_maxb_mult": {
+   "value": "3.0x",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m full_alloc concurrent stream multiplier"
+  },
+  "kvb_50m_full_matchb": {
+   "value": "16",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc highest matched 16K batch"
+  },
+  "kvb_50m_full_vram_wm": {
+   "value": "1,036",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc matched-batch peak_alloc_mib, ff_wm"
+  },
+  "kvb_50m_full_vram_ctrl": {
+   "value": "2,190",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc matched-batch peak_alloc_mib, control"
+  },
+  "kvb_50m_full_vram_pct": {
+   "value": "-52.7%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m full_alloc matched-batch peak VRAM vs control"
+  },
+  "kvb_50m_full_b1_wm": {
+   "value": "69.1",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc B=1 decode tok/s, ff_wm"
+  },
+  "kvb_50m_full_b1_ctrl": {
+   "value": "82.8",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc B=1 decode tok/s, control"
+  },
+  "kvb_50m_full_b1_pct": {
+   "value": "-16.5%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m full_alloc B=1 decode tok/s vs control"
+  },
+  "kvb_50m_full_b1_ms_diff": {
+   "value": "+2.39",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m full_alloc B=1 ms/step overhead"
+  },
+  "kvb_50m_full_match_ms_pct": {
+   "value": "+3.3%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m full_alloc matched-batch ms/step vs control"
+  },
+  "kvb_50m_full_peak_wm": {
+   "value": "771.2",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc peak aggregate decode tok/s, ff_wm"
+  },
+  "kvb_50m_full_peak_ctrl": {
+   "value": "700.9",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m full_alloc peak aggregate decode tok/s, control"
+  },
+  "kvb_50m_full_peak_pct": {
+   "value": "+10.0%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m full_alloc peak aggregate decode tok/s vs control"
+  },
+  "kvb_50m_ring_kv_wm": {
+   "value": "3,080",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude ff_wm KV bytes/tok"
+  },
+  "kvb_50m_ring_kv_ctrl": {
+   "value": "7,184",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude standard KV bytes/tok"
+  },
+  "kvb_50m_ring_kv_pct": {
+   "value": "-57.13%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m ring_local_prelude KV bytes/tok vs control"
+  },
+  "kvb_50m_ring_maxb_wm": {
+   "value": "48",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude max 16K batch before OOM, ff_wm"
+  },
+  "kvb_50m_ring_maxb_ctrl": {
+   "value": "16",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude max 16K batch before OOM, control"
+  },
+  "kvb_50m_ring_maxb_mult": {
+   "value": "3.0x",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m ring_local_prelude concurrent stream multiplier"
+  },
+  "kvb_50m_ring_matchb": {
+   "value": "16",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude highest matched 16K batch"
+  },
+  "kvb_50m_ring_vram_wm": {
+   "value": "909",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude matched-batch peak_alloc_mib, ff_wm"
+  },
+  "kvb_50m_ring_vram_ctrl": {
+   "value": "1,938",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude matched-batch peak_alloc_mib, control"
+  },
+  "kvb_50m_ring_vram_pct": {
+   "value": "-53.1%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m ring_local_prelude matched-batch peak VRAM vs control"
+  },
+  "kvb_50m_ring_b1_wm": {
+   "value": "67.9",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude B=1 decode tok/s, ff_wm"
+  },
+  "kvb_50m_ring_b1_ctrl": {
+   "value": "82.6",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude B=1 decode tok/s, control"
+  },
+  "kvb_50m_ring_b1_pct": {
+   "value": "-17.8%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m ring_local_prelude B=1 decode tok/s vs control"
+  },
+  "kvb_50m_ring_b1_ms_diff": {
+   "value": "+2.62",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m ring_local_prelude B=1 ms/step overhead"
+  },
+  "kvb_50m_ring_match_ms_pct": {
+   "value": "+4.1%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m ring_local_prelude matched-batch ms/step vs control"
+  },
+  "kvb_50m_ring_peak_wm": {
+   "value": "771.4",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude peak aggregate decode tok/s, ff_wm"
+  },
+  "kvb_50m_ring_peak_ctrl": {
+   "value": "702.5",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "50m ring_local_prelude peak aggregate decode tok/s, control"
+  },
+  "kvb_50m_ring_peak_pct": {
+   "value": "+9.8%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "50m ring_local_prelude peak aggregate decode tok/s vs control"
+  },
+  "kvb_216m_full_kv_wm": {
+   "value": "7,168",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc ff_wm KV bytes/tok"
+  },
+  "kvb_216m_full_kv_ctrl": {
+   "value": "16,384",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc standard KV bytes/tok"
+  },
+  "kvb_216m_full_kv_pct": {
+   "value": "-56.25%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m full_alloc KV bytes/tok vs control"
+  },
+  "kvb_216m_full_maxb_wm": {
+   "value": "24",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc max 16K batch before OOM, ff_wm"
+  },
+  "kvb_216m_full_maxb_ctrl": {
+   "value": "8",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc max 16K batch before OOM, control"
+  },
+  "kvb_216m_full_maxb_mult": {
+   "value": "3.0x",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m full_alloc concurrent stream multiplier"
+  },
+  "kvb_216m_full_matchb": {
+   "value": "8",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc highest matched 16K batch"
+  },
+  "kvb_216m_full_vram_wm": {
+   "value": "1,417",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc matched-batch peak_alloc_mib, ff_wm"
+  },
+  "kvb_216m_full_vram_ctrl": {
+   "value": "2,570",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc matched-batch peak_alloc_mib, control"
+  },
+  "kvb_216m_full_vram_pct": {
+   "value": "-44.9%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m full_alloc matched-batch peak VRAM vs control"
+  },
+  "kvb_216m_full_b1_wm": {
+   "value": "61.3",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc B=1 decode tok/s, ff_wm"
+  },
+  "kvb_216m_full_b1_ctrl": {
+   "value": "77.7",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc B=1 decode tok/s, control"
+  },
+  "kvb_216m_full_b1_pct": {
+   "value": "-21.1%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m full_alloc B=1 decode tok/s vs control"
+  },
+  "kvb_216m_full_b1_ms_diff": {
+   "value": "+3.45",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m full_alloc B=1 ms/step overhead"
+  },
+  "kvb_216m_full_match_ms_pct": {
+   "value": "+3.0%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m full_alloc matched-batch ms/step vs control"
+  },
+  "kvb_216m_full_peak_wm": {
+   "value": "364.9",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc peak aggregate decode tok/s, ff_wm"
+  },
+  "kvb_216m_full_peak_ctrl": {
+   "value": "302.3",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m full_alloc peak aggregate decode tok/s, control"
+  },
+  "kvb_216m_full_peak_pct": {
+   "value": "+20.7%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m full_alloc peak aggregate decode tok/s vs control"
+  },
+  "kvb_216m_ring_kv_wm": {
+   "value": "6,160",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude ff_wm KV bytes/tok"
+  },
+  "kvb_216m_ring_kv_ctrl": {
+   "value": "14,368",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude standard KV bytes/tok"
+  },
+  "kvb_216m_ring_kv_pct": {
+   "value": "-57.13%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m ring_local_prelude KV bytes/tok vs control"
+  },
+  "kvb_216m_ring_maxb_wm": {
+   "value": "24",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude max 16K batch before OOM, ff_wm"
+  },
+  "kvb_216m_ring_maxb_ctrl": {
+   "value": "8",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude max 16K batch before OOM, control"
+  },
+  "kvb_216m_ring_maxb_mult": {
+   "value": "3.0x",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m ring_local_prelude concurrent stream multiplier"
+  },
+  "kvb_216m_ring_matchb": {
+   "value": "8",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude highest matched 16K batch"
+  },
+  "kvb_216m_ring_vram_wm": {
+   "value": "1,291",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude matched-batch peak_alloc_mib, ff_wm"
+  },
+  "kvb_216m_ring_vram_ctrl": {
+   "value": "2,318",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude matched-batch peak_alloc_mib, control"
+  },
+  "kvb_216m_ring_vram_pct": {
+   "value": "-44.3%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m ring_local_prelude matched-batch peak VRAM vs control"
+  },
+  "kvb_216m_ring_b1_wm": {
+   "value": "65.5",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude B=1 decode tok/s, ff_wm"
+  },
+  "kvb_216m_ring_b1_ctrl": {
+   "value": "77.5",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude B=1 decode tok/s, control"
+  },
+  "kvb_216m_ring_b1_pct": {
+   "value": "-15.5%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m ring_local_prelude B=1 decode tok/s vs control"
+  },
+  "kvb_216m_ring_b1_ms_diff": {
+   "value": "+2.36",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m ring_local_prelude B=1 ms/step overhead"
+  },
+  "kvb_216m_ring_match_ms_pct": {
+   "value": "+4.3%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m ring_local_prelude matched-batch ms/step vs control"
+  },
+  "kvb_216m_ring_peak_wm": {
+   "value": "364.9",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude peak aggregate decode tok/s, ff_wm"
+  },
+  "kvb_216m_ring_peak_ctrl": {
+   "value": "304.0",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "216m ring_local_prelude peak aggregate decode tok/s, control"
+  },
+  "kvb_216m_ring_peak_pct": {
+   "value": "+20.0%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "216m ring_local_prelude peak aggregate decode tok/s vs control"
+  },
+  "kvb_1b_full_kv_wm": {
+   "value": "7,168",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc ff_wm KV bytes/tok"
+  },
+  "kvb_1b_full_kv_ctrl": {
+   "value": "16,384",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc standard KV bytes/tok"
+  },
+  "kvb_1b_full_kv_pct": {
+   "value": "-56.25%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b full_alloc KV bytes/tok vs control"
+  },
+  "kvb_1b_full_maxb_wm": {
+   "value": "8",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc max 16K batch before OOM, ff_wm"
+  },
+  "kvb_1b_full_maxb_ctrl": {
+   "value": "4",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc max 16K batch before OOM, control"
+  },
+  "kvb_1b_full_maxb_mult": {
+   "value": "2.0x",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b full_alloc concurrent stream multiplier"
+  },
+  "kvb_1b_full_matchb": {
+   "value": "4",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc highest matched 16K batch"
+  },
+  "kvb_1b_full_vram_wm": {
+   "value": "2,559",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc matched-batch peak_alloc_mib, ff_wm"
+  },
+  "kvb_1b_full_vram_ctrl": {
+   "value": "3,129",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc matched-batch peak_alloc_mib, control"
+  },
+  "kvb_1b_full_vram_pct": {
+   "value": "-18.2%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b full_alloc matched-batch peak VRAM vs control"
+  },
+  "kvb_1b_full_b1_wm": {
+   "value": "59.2",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc B=1 decode tok/s, ff_wm"
+  },
+  "kvb_1b_full_b1_ctrl": {
+   "value": "70.4",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc B=1 decode tok/s, control"
+  },
+  "kvb_1b_full_b1_pct": {
+   "value": "-15.9%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b full_alloc B=1 decode tok/s vs control"
+  },
+  "kvb_1b_full_b1_ms_diff": {
+   "value": "+2.69",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b full_alloc B=1 ms/step overhead"
+  },
+  "kvb_1b_full_match_ms_pct": {
+   "value": "+10.2%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b full_alloc matched-batch ms/step vs control"
+  },
+  "kvb_1b_full_peak_wm": {
+   "value": "190.2",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc peak aggregate decode tok/s, ff_wm"
+  },
+  "kvb_1b_full_peak_ctrl": {
+   "value": "179.5",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b full_alloc peak aggregate decode tok/s, control"
+  },
+  "kvb_1b_full_peak_pct": {
+   "value": "+6.0%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b full_alloc peak aggregate decode tok/s vs control"
+  },
+  "kvb_1b_ring_kv_wm": {
+   "value": "6,160",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude ff_wm KV bytes/tok"
+  },
+  "kvb_1b_ring_kv_ctrl": {
+   "value": "14,368",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude standard KV bytes/tok"
+  },
+  "kvb_1b_ring_kv_pct": {
+   "value": "-57.13%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b ring_local_prelude KV bytes/tok vs control"
+  },
+  "kvb_1b_ring_maxb_wm": {
+   "value": "8",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude max 16K batch before OOM, ff_wm"
+  },
+  "kvb_1b_ring_maxb_ctrl": {
+   "value": "4",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude max 16K batch before OOM, control"
+  },
+  "kvb_1b_ring_maxb_mult": {
+   "value": "2.0x",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b ring_local_prelude concurrent stream multiplier"
+  },
+  "kvb_1b_ring_matchb": {
+   "value": "4",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude highest matched 16K batch"
+  },
+  "kvb_1b_ring_vram_wm": {
+   "value": "2,495",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude matched-batch peak_alloc_mib, ff_wm"
+  },
+  "kvb_1b_ring_vram_ctrl": {
+   "value": "3,003",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude matched-batch peak_alloc_mib, control"
+  },
+  "kvb_1b_ring_vram_pct": {
+   "value": "-16.9%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b ring_local_prelude matched-batch peak VRAM vs control"
+  },
+  "kvb_1b_ring_b1_wm": {
+   "value": "61.5",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude B=1 decode tok/s, ff_wm"
+  },
+  "kvb_1b_ring_b1_ctrl": {
+   "value": "72.0",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude B=1 decode tok/s, control"
+  },
+  "kvb_1b_ring_b1_pct": {
+   "value": "-14.5%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b ring_local_prelude B=1 decode tok/s vs control"
+  },
+  "kvb_1b_ring_b1_ms_diff": {
+   "value": "+2.36",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b ring_local_prelude B=1 ms/step overhead"
+  },
+  "kvb_1b_ring_match_ms_pct": {
+   "value": "+4.3%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b ring_local_prelude matched-batch ms/step vs control"
+  },
+  "kvb_1b_ring_peak_wm": {
+   "value": "194.7",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude peak aggregate decode tok/s, ff_wm"
+  },
+  "kvb_1b_ring_peak_ctrl": {
+   "value": "179.3",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "1b ring_local_prelude peak aggregate decode tok/s, control"
+  },
+  "kvb_1b_ring_peak_pct": {
+   "value": "+8.6%",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "derived",
+   "detail": "1b ring_local_prelude peak aggregate decode tok/s vs control"
+  },
+  "kvb_limbic_kib_min": {
+   "value": "2",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "minimum Limbic persistent state in KiB (50M B=1)"
+  },
+  "kvb_limbic_kib_max": {
+   "value": "96",
+   "source": "paper/evidence/sources/kv_inference_bench.json",
+   "kind": "json",
+   "detail": "maximum Limbic persistent state in KiB (50M B=48)"
+  },
+  "p50_g0_diff": {
+   "value": "8.94e-08",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "gate0_jax_parity.fineweb_8k_abs_diff"
+  },
+  "p50_16k_gain": {
+   "value": "+0.2409",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "probe1_long_context_16k.mean_gain_nats"
+  },
+  "p50_16k_ci": {
+   "value": "[+0.1862, +0.3003]",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "probe1_long_context_16k.bootstrap_ci95"
+  },
+  "p50_16k_docs": {
+   "value": "33/33",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "probe1_long_context_16k.docs_improved"
+  },
+  "p50_16k_full": {
+   "value": "2.7682",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "probe1_long_context_16k.full_16k_loss_8k_16k"
+  },
+  "p50_16k_short": {
+   "value": "3.0092",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "probe1_long_context_16k.short_2k_loss_8k_16k"
+  },
+  "p50_pk_trials": {
+   "value": "24",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "probe2_passkey.depth_4096.n_trials"
+  },
+  "p50_pk_tok": {
+   "value": "100.0% / 99.2% / 94.2%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "probe2_passkey token_acc at 4K / 8K / 16K"
+  },
+  "p50_pk_exact": {
+   "value": "100.0% / 95.8% / 75.0%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "probe2_passkey exact_match_5digit at 4K / 8K / 16K"
+  },
+  "p50_wipe_512_philosophy_n": {
+   "value": "32",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.philosophy.n_docs"
+  },
+  "p50_wipe_512_philosophy_dmg": {
+   "value": "0.2432",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.philosophy.wipe_damage"
+  },
+  "p50_wipe_512_philosophy_carry": {
+   "value": "+0.0063",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.philosophy.eval_carry"
+  },
+  "p50_wipe_512_philosophy_swap": {
+   "value": "+0.0125",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.philosophy.swap_penalty"
+  },
+  "p50_wipe_512_philosophy_pct": {
+   "value": "2.61%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.philosophy.wipe_recovery_pct"
+  },
+  "p50_wipe_512_books_n": {
+   "value": "32",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.books.n_docs"
+  },
+  "p50_wipe_512_books_dmg": {
+   "value": "0.3225",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.books.wipe_damage"
+  },
+  "p50_wipe_512_books_carry": {
+   "value": "+0.0073",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.books.eval_carry"
+  },
+  "p50_wipe_512_books_swap": {
+   "value": "+0.0084",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.books.swap_penalty"
+  },
+  "p50_wipe_512_books_pct": {
+   "value": "2.26%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.books.wipe_recovery_pct"
+  },
+  "p50_wipe_512_code_n": {
+   "value": "32",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.code.n_docs"
+  },
+  "p50_wipe_512_code_dmg": {
+   "value": "0.3694",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.code.wipe_damage"
+  },
+  "p50_wipe_512_code_carry": {
+   "value": "+0.0004",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.code.eval_carry"
+  },
+  "p50_wipe_512_code_swap": {
+   "value": "+0.0079",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.code.swap_penalty"
+  },
+  "p50_wipe_512_code_pct": {
+   "value": "0.10%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x512.code.wipe_recovery_pct"
+  },
+  "p50_wipe_2048_philosophy_n": {
+   "value": "24",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.philosophy.n_docs"
+  },
+  "p50_wipe_2048_philosophy_dmg": {
+   "value": "0.2198",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.philosophy.wipe_damage"
+  },
+  "p50_wipe_2048_philosophy_carry": {
+   "value": "-0.0023",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.philosophy.eval_carry"
+  },
+  "p50_wipe_2048_philosophy_swap": {
+   "value": "+0.0027",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.philosophy.swap_penalty"
+  },
+  "p50_wipe_2048_philosophy_pct": {
+   "value": "-1.04%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.philosophy.wipe_recovery_pct"
+  },
+  "p50_wipe_2048_books_n": {
+   "value": "19",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.books.n_docs"
+  },
+  "p50_wipe_2048_books_dmg": {
+   "value": "0.2538",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.books.wipe_damage"
+  },
+  "p50_wipe_2048_books_carry": {
+   "value": "-0.0010",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.books.eval_carry"
+  },
+  "p50_wipe_2048_books_swap": {
+   "value": "+0.0024",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.books.swap_penalty"
+  },
+  "p50_wipe_2048_books_pct": {
+   "value": "-0.39%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.books.wipe_recovery_pct"
+  },
+  "p50_wipe_2048_code_n": {
+   "value": "16",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.code.n_docs"
+  },
+  "p50_wipe_2048_code_dmg": {
+   "value": "0.2557",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.code.wipe_damage"
+  },
+  "p50_wipe_2048_code_carry": {
+   "value": "-0.0020",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.code.eval_carry"
+  },
+  "p50_wipe_2048_code_swap": {
+   "value": "+0.0018",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.code.swap_penalty"
+  },
+  "p50_wipe_2048_code_pct": {
+   "value": "-0.77%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "4x2048.code.wipe_recovery_pct"
+  },
+  "p50_abl_slow_2k": {
+   "value": "+0.1150",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_2k_64win.delta_no_limbic_slow"
+  },
+  "p50_abl_slow_16k": {
+   "value": "+0.1103",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_16k_8win.delta_no_limbic_slow"
+  },
+  "p50_abl_moe_2k": {
+   "value": "+0.0128",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_2k_64win.delta_no_limbic_moe_bias"
+  },
+  "p50_abl_moe_16k": {
+   "value": "+0.0127",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_16k_8win.delta_no_limbic_moe_bias"
+  },
+  "p50_fire_2k": {
+   "value": "94.7%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_2k_64win.diagnostics.fire_rate_mean"
+  },
+  "p50_fire_16k": {
+   "value": "95.3%",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_16k_8win.diagnostics.fire_rate_mean"
+  },
+  "p50_u1_rms_2k": {
+   "value": "2.14",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_2k_64win.diagnostics.u1_rms_mean"
+  },
+  "p50_u1_rms_16k": {
+   "value": "2.90",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_16k_8win.diagnostics.u1_rms_mean"
+  },
+  "p50_tvd_l0": {
+   "value": "0.321",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_2k_64win.diagnostics.tvd_domain_spec_l0"
+  },
+  "p50_tvd_l1": {
+   "value": "0.421",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "val_2k_64win.diagnostics.tvd_domain_spec_l1"
+  },
+  "p50_theta_mean": {
+   "value": "0.085",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "learned_internals.theta_mean"
+  },
+  "p50_kappa_eff": {
+   "value": "11.9999",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "learned_internals.lif_kappa_effective"
+  },
+  "p50_ksweep_lo": {
+   "value": "3.5",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "minimum swept kappa"
+  },
+  "p50_ksweep_hi": {
+   "value": "200.0",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "maximum swept kappa"
+  },
+  "p50_ksweep_ratio": {
+   "value": "57x",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "derived",
+   "detail": "kappa sweep ratio max/min"
+  },
+  "p50_ksweep_min": {
+   "value": "2.73963",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "minimum 2K val loss across kappa sweep"
+  },
+  "p50_ksweep_max": {
+   "value": "2.73966",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "json",
+   "detail": "maximum 2K val loss across kappa sweep"
+  },
+  "p50_ksweep_span": {
+   "value": "0.00003",
+   "source": "paper/evidence/sources/wm50m_20b/probes_wm50m.json",
+   "kind": "derived",
+   "detail": "total 2K val loss spread across 57x kappa sweep"
+  },
+  "g11_seed": {
+   "value": "1836311903",
+   "source": "notes/gap11_wm50m_limbic_ablation_plan_2026-12-20.md",
+   "kind": "text",
+   "detail": "base random seed F(46)"
+  },
+  "g11_tokens": {
+   "value": "500M",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "total tokens per arm (400M stable + 100M decay)"
+  },
+  "g11_tokens_stable": {
+   "value": "400M",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "stage1_2k_stable.tokens"
+  },
+  "g11_tokens_decay": {
+   "value": "100M",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "stage2_2k_decay.tokens"
+  },
+  "g11_steps": {
+   "value": "3,815",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "total_steps"
+  },
+  "g11_skips": {
+   "value": "0",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "sum of skipped steps across all 3 arms"
+  },
+  "g11_moe_freeze_step": {
+   "value": "2,442",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "step when MoE load-balancing bias freezes (80% of stage 1)"
+  },
+  "g11_moe_freeze_pct": {
+   "value": "80%",
+   "source": "notes/gap11_wm50m_limbic_ablation_plan_2026-12-20.md",
+   "kind": "text",
+   "detail": "fraction of stage 1 before MoE bias freeze"
+  },
+  "g11_moe_thresh": {
+   "value": "0.01",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "moe_min health threshold"
+  },
+  "g11_step3000": {
+   "value": "3,000",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "last logged 100-step mark before stage 2 cooldown"
+  },
+  "g11_param_match_pct": {
+   "value": "0.28%",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "maximum parameter count deviation from control"
+  },
+  "g11_total_hours": {
+   "value": "3.3",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "total TPU hours across all 3 GAP-11 Seed 0 arms"
+  },
+  "g11_params_ctrl": {
+   "value": "49.05M",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "ctrl params.total"
+  },
+  "g11_val_ctrl": {
+   "value": "3.2059",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "ctrl final_val.mean_5dom"
+  },
+  "g11_train_ctrl": {
+   "value": "3.2665",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "ctrl final logged train_loss"
+  },
+  "g11_speed_ctrl": {
+   "value": "131.6k",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "ctrl mean tok_per_sec"
+  },
+  "g11_mins_ctrl": {
+   "value": "63.3",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "ctrl wall-clock minutes"
+  },
+  "g11_moe_end_ctrl": {
+   "value": "0.572",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "ctrl final moe_min_load_rel"
+  },
+  "g11_moe_ok_ctrl": {
+   "value": "35/39",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "ctrl logged steps with moe_min_load_rel > 0.01"
+  },
+  "g11_gnorm_max_ctrl": {
+   "value": "1.10",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "ctrl max logged gnorm"
+  },
+  "g11_params_wlin": {
+   "value": "49.15M",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wlin params.total"
+  },
+  "g11_val_wlin": {
+   "value": "3.2135",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wlin final_val.mean_5dom"
+  },
+  "g11_train_wlin": {
+   "value": "3.3050",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wlin final logged train_loss"
+  },
+  "g11_speed_wlin": {
+   "value": "121.3k",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wlin mean tok_per_sec"
+  },
+  "g11_mins_wlin": {
+   "value": "68.7",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wlin wall-clock minutes"
+  },
+  "g11_moe_end_wlin": {
+   "value": "0.000",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wlin final moe_min_load_rel"
+  },
+  "g11_moe_ok_wlin": {
+   "value": "0/39",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wlin logged steps with moe_min_load_rel > 0.01"
+  },
+  "g11_gnorm_max_wlin": {
+   "value": "0.89",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wlin max logged gnorm"
+  },
+  "g11_params_wnol": {
+   "value": "48.92M",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wnol params.total"
+  },
+  "g11_val_wnol": {
+   "value": "3.1795",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wnol final_val.mean_5dom"
+  },
+  "g11_train_wnol": {
+   "value": "3.2698",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wnol final logged train_loss"
+  },
+  "g11_speed_wnol": {
+   "value": "124.6k",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wnol mean tok_per_sec"
+  },
+  "g11_mins_wnol": {
+   "value": "66.9",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wnol wall-clock minutes"
+  },
+  "g11_moe_end_wnol": {
+   "value": "0.523",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "json",
+   "detail": "wnol final moe_min_load_rel"
+  },
+  "g11_moe_ok_wnol": {
+   "value": "27/39",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wnol logged steps with moe_min_load_rel > 0.01"
+  },
+  "g11_gnorm_max_wnol": {
+   "value": "0.60",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wnol max logged gnorm"
+  },
+  "g11_d_wlin": {
+   "value": "+0.0076",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wlin minus ctrl, mean_5dom"
+  },
+  "g11_speed_pct_wlin": {
+   "value": "-7.8%",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wlin tok/s vs ctrl"
+  },
+  "g11_train_d_wlin": {
+   "value": "+0.0384",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wlin minus ctrl, final train_loss"
+  },
+  "g11_d_wnol": {
+   "value": "-0.0264",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wnol minus ctrl, mean_5dom"
+  },
+  "g11_speed_pct_wnol": {
+   "value": "-5.3%",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wnol tok/s vs ctrl"
+  },
+  "g11_train_d_wnol": {
+   "value": "+0.0032",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wnol minus ctrl, final train_loss"
+  },
+  "g11_d_wnol_vs_wlin": {
+   "value": "-0.0340",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus wm_linear_limbic, mean_5dom"
+  },
+  "g11_d_wlin_vs_wnol": {
+   "value": "+0.0340",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_linear_limbic minus wm_no_limbic, mean_5dom"
+  },
+  "g11_train_d_wlin_vs_wnol": {
+   "value": "+0.0352",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_linear minus wm_no_limbic, final train_loss"
+  },
+  "g11_train_d3000_wlin_vs_wnol": {
+   "value": "+0.0085",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_linear minus wm_no_limbic, step 3000 train_loss"
+  },
+  "g11_wlin_dead_from": {
+   "value": "400",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "first logged step where wm_linear_limbic moe_min_load_rel == 0.0"
+  },
+  "g11_dom_wnol_fineweb": {
+   "value": "+0.0118",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus ctrl on fineweb"
+  },
+  "g11_dom_wlin_fineweb": {
+   "value": "+0.0490",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_linear_limbic minus ctrl on fineweb"
+  },
+  "g11_dom_diff_fineweb": {
+   "value": "-0.0372",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus wm_linear_limbic on fineweb"
+  },
+  "g11_dom_wnol_philosophy": {
+   "value": "-0.0864",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus ctrl on philosophy"
+  },
+  "g11_dom_wlin_philosophy": {
+   "value": "-0.0587",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_linear_limbic minus ctrl on philosophy"
+  },
+  "g11_dom_diff_philosophy": {
+   "value": "-0.0278",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus wm_linear_limbic on philosophy"
+  },
+  "g11_dom_wnol_code": {
+   "value": "-0.0568",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus ctrl on code"
+  },
+  "g11_dom_wlin_code": {
+   "value": "-0.0135",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_linear_limbic minus ctrl on code"
+  },
+  "g11_dom_diff_code": {
+   "value": "-0.0432",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus wm_linear_limbic on code"
+  },
+  "g11_dom_wnol_math": {
+   "value": "+0.0094",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus ctrl on math"
+  },
+  "g11_dom_wlin_math": {
+   "value": "+0.0358",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_linear_limbic minus ctrl on math"
+  },
+  "g11_dom_diff_math": {
+   "value": "-0.0263",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus wm_linear_limbic on math"
+  },
+  "g11_dom_wnol_books": {
+   "value": "-0.0102",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus ctrl on books"
+  },
+  "g11_dom_wlin_books": {
+   "value": "+0.0254",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_linear_limbic minus ctrl on books"
+  },
+  "g11_dom_diff_books": {
+   "value": "-0.0356",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "wm_no_limbic minus wm_linear_limbic on books"
+  },
+  "g11_wnol_wins_vs_wlin": {
+   "value": "5/5",
+   "source": "paper/evidence/sources/gap11_50m_ablation",
+   "kind": "derived",
+   "detail": "domains where wm_no_limbic beat wm_linear_limbic"
+  },
+  "g11_bar_parity": {
+   "value": "+0.010",
+   "source": "notes/gap11_wm50m_limbic_ablation_plan_2026-12-20.md",
+   "kind": "text",
+   "detail": "pre-registered parity bar: best_wm - ctrl <= +0.010 nats"
+  },
+  "g11_bar_limbic": {
+   "value": "-0.010",
+   "source": "notes/gap11_wm50m_limbic_ablation_plan_2026-12-20.md",
+   "kind": "text",
+   "detail": "pre-registered keep-Limbic bar: wm_linear - wm_no_limbic <= -0.010 nats"
+  },
+  "tern_seeds": {
+   "value": "3",
+   "source": "paper/evidence/sources/external/ternlimbic1_analysis.json",
+   "kind": "json",
+   "detail": "number of paired confirmatory seeds in sibling ternlimbic1"
+  },
+  "tern_mean_d": {
+   "value": "-0.0059",
+   "source": "paper/evidence/sources/external/ternlimbic1_analysis.json",
+   "kind": "json",
+   "detail": "mean paired difference T - G"
+  },
+  "tern_sd": {
+   "value": "0.0167",
+   "source": "paper/evidence/sources/external/ternlimbic1_analysis.json",
+   "kind": "json",
+   "detail": "paired-seed SD at 50M scale (111.4M tokens)"
+  },
+  "tern_2sd": {
+   "value": "0.033",
+   "source": "paper/evidence/sources/external/ternlimbic1_analysis.json",
+   "kind": "derived",
+   "detail": "2 x paired-seed SD at 50M scale"
+  },
+  "tern_ci90": {
+   "value": "[-0.0340, +0.0222]",
+   "source": "paper/evidence/sources/external/ternlimbic1_analysis.json",
+   "kind": "json",
+   "detail": "90% t-interval of T - G"
+  },
+  "tern_verdict": {
+   "value": "TERNLIMBIC1_INCONCLUSIVE",
+   "source": "paper/evidence/sources/external/ternlimbic1_analysis.json",
+   "kind": "json",
+   "detail": "registered verdict"
+  },
+  "g11_sd_ratio": {
+   "value": "1.6",
+   "source": "paper/evidence/sources/external/ternlimbic1_analysis.json",
+   "kind": "derived",
+   "detail": "|GAP-11 Seed 0 diff| / sibling 50M paired-seed SD"
+  }
+ }
+}

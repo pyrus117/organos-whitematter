@@ -1,0 +1,170 @@
+{
+  "experiment": "ternlimbic1",
+  "statistic": "d_s = final_val.mean_5dom(T) - final_val.mean_5dom(G); positive = ternary is worse",
+  "registered": {
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "delta": 0.02,
+    "t_crit_90_df2": 2.92,
+    "slow_use_min": 0.01,
+    "t_variant": "raw",
+    "tspike_rate_range": [
+      0.35,
+      0.97
+    ],
+    "g_val_max": 3.65
+  },
+  "health_failures": [],
+  "paired_differences": {
+    "1": -0.017360000000000042,
+    "2": -0.013589999999999769,
+    "3": 0.013209999999999944
+  },
+  "mean_difference": -0.005913333333333289,
+  "sd_difference": 0.016668222260737074,
+  "interval_90": [
+    -0.034013668952048555,
+    0.022187002285381976
+  ],
+  "g_slow_delta_mean": 0.12476666666666668,
+  "runs": {
+    "G:1": {
+      "final_val_mean_5dom": 3.53944,
+      "final_val": {
+        "fineweb": 3.9278,
+        "philosophy": 4.11054,
+        "code": 3.09332,
+        "math": 3.14442,
+        "books": 3.42113
+      },
+      "disable_limbic_slow_delta": 0.14174,
+      "eviction_carry_512_mean": 0.007123333333333333,
+      "lif_fire_rate_mean": 0.8341,
+      "spike_sigma_cond": 1.001,
+      "spike_sigma_mr": 0.9566,
+      "spike_powerlaw_tau": 1.697,
+      "tok_per_sec": 15093.2,
+      "limbic_kappa": 5.72789,
+      "limbic_tspike_rate": null,
+      "limbic_alpha_mean": null,
+      "limbic_tspike_mad_mean": null
+    },
+    "T:1": {
+      "final_val_mean_5dom": 3.52208,
+      "final_val": {
+        "fineweb": 3.92125,
+        "philosophy": 4.09796,
+        "code": 3.07351,
+        "math": 3.1216,
+        "books": 3.39609
+      },
+      "disable_limbic_slow_delta": 0.09369,
+      "eviction_carry_512_mean": 0.0066166666666666665,
+      "lif_fire_rate_mean": 0.8396,
+      "spike_sigma_cond": 1.001,
+      "spike_sigma_mr": 0.9604,
+      "spike_powerlaw_tau": 1.594,
+      "tok_per_sec": 15061.9,
+      "limbic_kappa": 1.85947,
+      "limbic_tspike_rate": 0.83445,
+      "limbic_alpha_mean": 1.38381,
+      "limbic_tspike_mad_mean": null
+    },
+    "G:2": {
+      "final_val_mean_5dom": 3.5458,
+      "final_val": {
+        "fineweb": 3.93839,
+        "philosophy": 4.13408,
+        "code": 3.09128,
+        "math": 3.15049,
+        "books": 3.41477
+      },
+      "disable_limbic_slow_delta": 0.13954,
+      "eviction_carry_512_mean": 0.006123333333333334,
+      "lif_fire_rate_mean": 0.8351,
+      "spike_sigma_cond": 1.0009,
+      "spike_sigma_mr": 0.9524,
+      "spike_powerlaw_tau": 1.713,
+      "tok_per_sec": 15084.0,
+      "limbic_kappa": 5.45482,
+      "limbic_tspike_rate": null,
+      "limbic_alpha_mean": null,
+      "limbic_tspike_mad_mean": null
+    },
+    "T:2": {
+      "final_val_mean_5dom": 3.53221,
+      "final_val": {
+        "fineweb": 3.92247,
+        "philosophy": 4.12351,
+        "code": 3.08399,
+        "math": 3.13259,
+        "books": 3.39846
+      },
+      "disable_limbic_slow_delta": 0.08116,
+      "eviction_carry_512_mean": 0.006686666666666667,
+      "lif_fire_rate_mean": 0.8285,
+      "spike_sigma_cond": 1.0012,
+      "spike_sigma_mr": 0.9518,
+      "spike_powerlaw_tau": 1.676,
+      "tok_per_sec": 15104.9,
+      "limbic_kappa": 1.92776,
+      "limbic_tspike_rate": 0.83196,
+      "limbic_alpha_mean": 1.37831,
+      "limbic_tspike_mad_mean": null
+    },
+    "G:3": {
+      "final_val_mean_5dom": 3.51846,
+      "final_val": {
+        "fineweb": 3.91453,
+        "philosophy": 4.10638,
+        "code": 3.05351,
+        "math": 3.10858,
+        "books": 3.40931
+      },
+      "disable_limbic_slow_delta": 0.09302,
+      "eviction_carry_512_mean": 0.00559,
+      "lif_fire_rate_mean": 0.8242,
+      "spike_sigma_cond": 1.0009,
+      "spike_sigma_mr": 0.9538,
+      "spike_powerlaw_tau": 1.57,
+      "tok_per_sec": 15058.6,
+      "limbic_kappa": 5.59895,
+      "limbic_tspike_rate": null,
+      "limbic_alpha_mean": null,
+      "limbic_tspike_mad_mean": null
+    },
+    "T:3": {
+      "final_val_mean_5dom": 3.53167,
+      "final_val": {
+        "fineweb": 3.92082,
+        "philosophy": 4.12898,
+        "code": 3.06233,
+        "math": 3.11975,
+        "books": 3.42649
+      },
+      "disable_limbic_slow_delta": 0.06945,
+      "eviction_carry_512_mean": 0.007183333333333333,
+      "lif_fire_rate_mean": 0.8347,
+      "spike_sigma_cond": 1.0011,
+      "spike_sigma_mr": 0.9525,
+      "spike_powerlaw_tau": 1.617,
+      "tok_per_sec": 15053.3,
+      "limbic_kappa": 1.93744,
+      "limbic_tspike_rate": 0.82437,
+      "limbic_alpha_mean": 1.39102,
+      "limbic_tspike_mad_mean": null
+    }
+  },
+  "verdict": "TERNLIMBIC1_INCONCLUSIVE",
+  "run_files": {
+    "G:1": "runs/z440/stage_c/G_s1/results_v1_ff_limbic_50m.json",
+    "T:1": "runs/z440/stage_c/T_s1/results_v1_ff_limbic_tspike_raw_50m.json",
+    "G:2": "runs/z440/stage_c/G_s2/results_v1_ff_limbic_50m.json",
+    "T:2": "runs/z440/stage_c/T_s2/results_v1_ff_limbic_tspike_raw_50m.json",
+    "G:3": "runs/z440/stage_c/G_s3/results_v1_ff_limbic_50m.json",
+    "T:3": "runs/z440/stage_c/T_s3/results_v1_ff_limbic_tspike_raw_50m.json"
+  }
+}

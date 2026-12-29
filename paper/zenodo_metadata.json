@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "title": "Organos and WhiteMatter: An Audited Empirical Study of Shared-KV Transformers and Persistent Limbic State",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-20",
+    "doi": "10.5281/zenodo.25768043",
+    "creators": [
+      {
+        "name": "Farrow, Nate",
+        "affiliation": "Independent Researcher, New Zealand",
+        "orcid": "0009-0002-2139-9148"
+      }
+    ],
+    "description": "An audited, end-to-end empirical study of Organos and Organos-WM (16.48M to 342.5M parameter language models trained on consumer and single-accelerator hardware, plus 50M to 1B real GPU KV-cache inference benchmarks). Every number in the report is verified against raw result files by an accompanying claim-verification script (626 verified claims across 13 tables). Key findings: (1) One-pass feed-forward WhiteMatter (7 of 16 shared KV channels) cuts real BF16 GPU KV cache memory by 56.25% (57.13% with a ring-buffer local prelude), unlocks 2.0x to 3.0x more concurrent 16K-context streams before OOM, raises peak aggregate decode throughput by +6.0% to +20.7% on a 3,790 MiB GPU (with an honest -15.9% to -21.1% B=1 latency cost narrowing to +3.0% to +3.3% at matched large batches), supports strong 16K retrieval (33/33 held-out docs improved; 100.0% / 99.2% / 94.2% passkey accuracy), and trains only 5.3% slower than a full-KV control once Limbic is removed. (2) Mechanistic probing and ablations show that the scalar Limbic side-network and LIF spiking gate do not earn their keep in pretraining (LIF gate bypassed at 94.7%-95.3% fire rate; scalar carry recovers only 2.26%-2.61% of hard 4x512 wipe damage and turns negative at 4x2048; linear Limbic caused dead MoE experts and lost 5/5 domains to Limbic-free WhiteMatter). (3) Self-organized criticality claims from earlier probes are formally retracted after an independent-noise null test reproduced identical branching ratios and avalanche exponents. The programme concludes here without a 1B pretraining run and releases the full positive, negative, and mechanistic record for the community.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "language": "eng",
+    "version": "1.0.0",
+    "keywords": [
+      "large language models",
+      "KV cache compression",
+      "shared KV attention",
+      "WhiteMatter",
+      "Organos",
+      "Mixture of Experts",
+      "long context",
+      "mechanistic interpretability",
+      "negative results",
+      "reproducible machine learning"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/pyrus117/organos-whitematter",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      },
+      {
+        "identifier": "https://pyrus117.github.io/organos-whitematter/",
+        "relation": "isAlternateIdentifier",
+        "resource_type": "publication-preprint"
+      },
+      {
+        "identifier": "10.5281/zenodo.24296168",
+        "relation": "continues",
+        "resource_type": "publication-preprint"
+      }
+    ],
+    "notes": "All 626 numeric claims in Organos_WhiteMatter_Technical_Report_2026.pdf are verified from bundled primary JSON and log files via `python3 paper/evidence/evidence.py --check-draft paper/FINDINGS_DRAFT.md`."
+  },
+  "recommended_upload_files": [
+    "paper/Organos_WhiteMatter_Technical_Report_2026.pdf",
+    "paper/FINDINGS_DRAFT.md",
+    "paper/evidence/evidence.py",
+    "paper/evidence/findings_verified.json",
+    "paper/evidence/tables.md",
+    "paper/evidence/criticality_null.py",
+    "paper/evidence/criticality_null_output.json"
+  ]
+}

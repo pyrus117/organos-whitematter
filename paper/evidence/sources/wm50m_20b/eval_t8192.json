@@ -1,0 +1,22 @@
+{
+  "step": 152588,
+  "seq_len": 8192,
+  "batch_size": 1,
+  "batches_per_domain": 32,
+  "windows_per_domain": [
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "weights": "final bf16-rounded, evaluated in float32",
+  "val": {
+    "fineweb": 3.162519223988056,
+    "philosophy": 3.101425625383854,
+    "code": 2.27084606513381,
+    "math": 2.459582917392254,
+    "books": 2.4688856042921543,
+    "mean_5dom": 2.692651887238026
+  }
+}

@@ -1,0 +1,2 @@
+86:[apex_250m_64exp_bd3] MIDPOINT EVAL (250.0M tok): {'fineweb': 6.89281752705574, 'philosophy': 6.720485579222441, 'code': 6.9292139783501625, 'math': 6.079351458698511, 'books': 6.888690687716007, 'mean_5dom': 6.702111846208572}
+[apex_250m_64exp_bd3] step 11500/15258 ( 376.8M tok) loss=6.3280 lr=0.00075 gnorm=0.67 ev=0.12 moe_min=0.00x tok/s=3.3k t=115313s lim_f=1.42 lim_s=0.00

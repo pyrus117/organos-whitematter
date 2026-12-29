@@ -1,0 +1,20 @@
+[project]
+name = "organos"
+version = "0.1.0"
+description = "Organos: threshold-activated associative limbic theme network feeding a GPU Transformer cortex, with optional H-Net dynamic chunking."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "tokenizers",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "scripts"]
+testpaths = ["tests"]

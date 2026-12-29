@@ -1,0 +1,2222 @@
+{
+  "device": "AMD Radeon RX 9060 XT",
+  "n_passages": 32,
+  "seq_len": 128,
+  "probe_1a": {
+    "step9_16m_fineweb": {
+      "name": "step9_16m_fw",
+      "d_model": 384,
+      "vocab": 8192,
+      "sanity_ce_nats": 3.13112,
+      "n_batches": 8,
+      "theme_jlens": {
+        "spectrum": {
+          "shape": [
+            384,
+            128
+          ],
+          "frobenius_norm": 35.96736196305803,
+          "spectral_norm": 6.430438309079426,
+          "effective_rank": 87.25,
+          "top_10_sv": [
+            6.4304,
+            6.0146,
+            5.9569,
+            5.6976,
+            5.5105,
+            5.3965,
+            5.3304,
+            5.2464,
+            5.1969,
+            5.1247
+          ],
+          "energy_top_16": 0.3537,
+          "energy_top_32": 0.5796,
+          "energy_top_64": 0.8473,
+          "energy_top_128": 1.0,
+          "rank_for_50pct": 26,
+          "rank_for_80pct": 57,
+          "rank_for_90pct": 75,
+          "rank_for_95pct": 90
+        },
+        "causal_steering_spearman_mean": 0.934,
+        "causal_steering_spearman_min": 0.7988,
+        "causal_steering_spearman_max": 0.9774,
+        "lateral_top50_j_cos_mean": 0.2727,
+        "all_node_pairs_j_cos_mean": 0.2007,
+        "all_node_pairs_j_abs_cos_mean": 0.205,
+        "top_nodes": [
+          {
+            "node": 53,
+            "fire_rate": 0.103,
+            "mean_dir_norm": 3.2717,
+            "j_gain_norm": 2.2153,
+            "top_triggers": [
+              "s",
+              "your",
+              "'s",
+              "the",
+              "is",
+              "\u2019"
+            ],
+            "j_promoted": [
+              "amm",
+              "ensity",
+              "aim",
+              "joy",
+              "isdom",
+              "riend",
+              "oun",
+              "ences"
+            ],
+            "j_suppressed": [
+              "transportation",
+              "implement",
+              "storage",
+              "percent",
+              "analy",
+              "prior"
+            ]
+          },
+          {
+            "node": 50,
+            "fire_rate": 0.0989,
+            "mean_dir_norm": 1.2958,
+            "j_gain_norm": 1.9039,
+            "top_triggers": [
+              "of",
+              "that",
+              "as",
+              "ly",
+              "and",
+              "theory"
+            ],
+            "j_promoted": [
+              "ranean",
+              "ause",
+              "ields",
+              "conom",
+              "dden",
+              "aning",
+              "ixture",
+              "ample"
+            ],
+            "j_suppressed": [
+              "kids",
+              "digital",
+              "News",
+              "tiny",
+              "smart",
+              "dri"
+            ]
+          },
+          {
+            "node": 63,
+            "fire_rate": 0.0969,
+            "mean_dir_norm": 1.0586,
+            "j_gain_norm": 2.3387,
+            "top_triggers": [
+              "the",
+              "all",
+              "of",
+              "her",
+              "made",
+              "he"
+            ],
+            "j_promoted": [
+              "lder",
+              "ished",
+              "isdom",
+              "icago",
+              "ixture",
+              "mentation",
+              "ices",
+              "ted"
+            ],
+            "j_suppressed": [
+              "kids",
+              "cart",
+              "mom",
+              "pop",
+              "player",
+              "les"
+            ]
+          },
+          {
+            "node": 8,
+            "fire_rate": 0.0967,
+            "mean_dir_norm": 2.809,
+            "j_gain_norm": 2.122,
+            "top_triggers": [
+              "he",
+              "d",
+              "all",
+              "at",
+              "bit",
+              "so"
+            ],
+            "j_promoted": [
+              "itch",
+              "urt",
+              "oman",
+              "amed",
+              "orage",
+              "ush",
+              "aring",
+              "ith"
+            ],
+            "j_suppressed": [
+              "produ",
+              "bott",
+              "compet",
+              "prob",
+              "exped",
+              "against"
+            ]
+          },
+          {
+            "node": 49,
+            "fire_rate": 0.0945,
+            "mean_dir_norm": 5.2541,
+            "j_gain_norm": 2.1585,
+            "top_triggers": [
+              "that",
+              "your",
+              "you",
+              "is",
+              "it",
+              "which"
+            ],
+            "j_promoted": [
+              "aning",
+              "ething",
+              "uts",
+              "asty",
+              "toget",
+              "experien",
+              "ael",
+              "ave"
+            ],
+            "j_suppressed": [
+              "female",
+              "instruction",
+              "pref",
+              "circuit",
+              "nucle",
+              "males"
+            ]
+          },
+          {
+            "node": 55,
+            "fire_rate": 0.0933,
+            "mean_dir_norm": 0.9745,
+            "j_gain_norm": 2.2027,
+            "top_triggers": [
+              "your",
+              "you",
+              ".",
+              "",
+              "bit",
+              "water"
+            ],
+            "j_promoted": [
+              "lder",
+              "elfare",
+              "ald",
+              "asons",
+              "leep",
+              "cies",
+              "ild",
+              "olic"
+            ],
+            "j_suppressed": [
+              "lesson",
+              "ing",
+              "blog",
+              "ending",
+              "html",
+              "Creat"
+            ]
+          },
+          {
+            "node": 17,
+            "fire_rate": 0.0925,
+            "mean_dir_norm": 13.9902,
+            "j_gain_norm": 1.7067,
+            "top_triggers": [
+              "of",
+              "in",
+              "for",
+              "with",
+              "on",
+              "the"
+            ],
+            "j_promoted": [
+              "igation",
+              "encing",
+              "amin",
+              "ready",
+              "arrow",
+              "und",
+              "ields",
+              "ence"
+            ],
+            "j_suppressed": [
+              "won",
+              "based",
+              "while",
+              "instead",
+              "isn",
+              "never"
+            ]
+          },
+          {
+            "node": 36,
+            "fire_rate": 0.0916,
+            "mean_dir_norm": 5.379,
+            "j_gain_norm": 1.6871,
+            "top_triggers": [
+              "the",
+              "to",
+              ",",
+              "",
+              "a",
+              "and"
+            ],
+            "j_promoted": [
+              "pped",
+              "rors",
+              "ready",
+              "ken",
+              "ixture",
+              "ile",
+              "pping",
+              "ror"
+            ],
+            "j_suppressed": [
+              "according",
+              "respectively",
+              "athe",
+              "vel",
+              "towards",
+              "oven"
+            ]
+          },
+          {
+            "node": 19,
+            "fire_rate": 0.0903,
+            "mean_dir_norm": 3.1463,
+            "j_gain_norm": 1.987,
+            "top_triggers": [
+              "is",
+              "s",
+              "was",
+              "'s",
+              "S",
+              "be"
+            ],
+            "j_promoted": [
+              "acks",
+              "oss",
+              "ascular",
+              "ome",
+              "hens",
+              "ons",
+              "akes",
+              "ush"
+            ],
+            "j_suppressed": [
+              "ger",
+              "ocy",
+              "uter",
+              "rant",
+              "nce",
+              "Palest"
+            ]
+          },
+          {
+            "node": 26,
+            "fire_rate": 0.0894,
+            "mean_dir_norm": 0.4276,
+            "j_gain_norm": 2.336,
+            "top_triggers": [
+              "the",
+              "",
+              ".",
+              "to",
+              "in",
+              "a"
+            ],
+            "j_promoted": [
+              "ers",
+              "urs",
+              "arily",
+              "ier",
+              "aries",
+              "ros",
+              "eration",
+              "orted"
+            ],
+            "j_suppressed": [
+              "effect",
+              "istance",
+              "ditionally",
+              "uary",
+              "angle",
+              "ights"
+            ]
+          }
+        ],
+        "top_lateral_chains": [
+          {
+            "src": 33,
+            "dst": 37,
+            "w_lat": 8.875,
+            "j_output_cos": 0.1502,
+            "src_promoted": [
+              "conom",
+              "abul",
+              "orks",
+              "utch"
+            ],
+            "dst_promoted": [
+              "rous",
+              "rag",
+              "ether",
+              "unt"
+            ]
+          },
+          {
+            "src": 31,
+            "dst": 33,
+            "w_lat": 8.125,
+            "j_output_cos": 0.3205,
+            "src_promoted": [
+              "gans",
+              "hens",
+              "real",
+              "eless"
+            ],
+            "dst_promoted": [
+              "conom",
+              "abul",
+              "orks",
+              "utch"
+            ]
+          },
+          {
+            "src": 33,
+            "dst": 31,
+            "w_lat": 6.875,
+            "j_output_cos": 0.3205,
+            "src_promoted": [
+              "conom",
+              "abul",
+              "orks",
+              "utch"
+            ],
+            "dst_promoted": [
+              "gans",
+              "hens",
+              "real",
+              "eless"
+            ]
+          },
+          {
+            "src": 17,
+            "dst": 35,
+            "w_lat": 6.406,
+            "j_output_cos": 0.2368,
+            "src_promoted": [
+              "igation",
+              "encing",
+              "amin",
+              "ready"
+            ],
+            "dst_promoted": [
+              "ated",
+              "ring",
+              "ried",
+              "anger"
+            ]
+          },
+          {
+            "src": 17,
+            "dst": 2,
+            "w_lat": 6.375,
+            "j_output_cos": 0.2707,
+            "src_promoted": [
+              "igation",
+              "encing",
+              "amin",
+              "ready"
+            ],
+            "dst_promoted": [
+              "bing",
+              "ridge",
+              "inson",
+              "orks"
+            ]
+          },
+          {
+            "src": 5,
+            "dst": 37,
+            "w_lat": 5.562,
+            "j_output_cos": 0.5255,
+            "src_promoted": [
+              "ram",
+              "ction",
+              "gal",
+              "tion"
+            ],
+            "dst_promoted": [
+              "rous",
+              "rag",
+              "ether",
+              "unt"
+            ]
+          }
+        ]
+      },
+      "stages": {
+        "x_prelude": {
+          "spectrum": {
+            "shape": [
+              384,
+              384
+            ],
+            "frobenius_norm": 49.402129870489055,
+            "spectral_norm": 9.527655439233829,
+            "effective_rank": 119.86,
+            "top_10_sv": [
+              9.5277,
+              8.8482,
+              8.3505,
+              8.2252,
+              7.5749,
+              7.4922,
+              7.3383,
+              7.1295,
+              7.0604,
+              6.9191
+            ],
+            "energy_top_16": 0.3575,
+            "energy_top_32": 0.5565,
+            "energy_top_64": 0.7687,
+            "energy_top_128": 0.9196,
+            "energy_top_256": 0.992,
+            "rank_for_50pct": 27,
+            "rank_for_80pct": 73,
+            "rank_for_90pct": 115,
+            "rank_for_95pct": 158
+          },
+          "elapsed_s": 11.6
+        },
+        "after_pass_1": {
+          "spectrum": {
+            "shape": [
+              384,
+              384
+            ],
+            "frobenius_norm": 5.232615214371538,
+            "spectral_norm": 1.42064066711984,
+            "effective_rank": 66.42,
+            "top_10_sv": [
+              1.4206,
+              1.2642,
+              1.1959,
+              1.1129,
+              1.0634,
+              1.0202,
+              0.9397,
+              0.8831,
+              0.8513,
+              0.8355
+            ],
+            "energy_top_16": 0.548,
+            "energy_top_32": 0.7396,
+            "energy_top_64": 0.8937,
+            "energy_top_128": 0.9764,
+            "energy_top_256": 0.9989,
+            "rank_for_50pct": 14,
+            "rank_for_80pct": 41,
+            "rank_for_90pct": 67,
+            "rank_for_95pct": 95
+          },
+          "elapsed_s": 8.5
+        },
+        "after_pass_2": {
+          "spectrum": {
+            "shape": [
+              384,
+              384
+            ],
+            "frobenius_norm": 6.926584695236209,
+            "spectral_norm": 1.6869319127215967,
+            "effective_rank": 91.75,
+            "top_10_sv": [
+              1.6869,
+              1.5182,
+              1.4615,
+              1.3637,
+              1.3273,
+              1.2063,
+              1.1659,
+              1.1449,
+              1.0609,
+              1.0399
+            ],
+            "energy_top_16": 0.4682,
+            "energy_top_32": 0.6444,
+            "energy_top_64": 0.8209,
+            "energy_top_128": 0.9439,
+            "energy_top_256": 0.995,
+            "rank_for_50pct": 19,
+            "rank_for_80pct": 59,
+            "rank_for_90pct": 95,
+            "rank_for_95pct": 135
+          },
+          "elapsed_s": 5.7
+        },
+        "after_pass_3": {
+          "spectrum": {
+            "shape": [
+              384,
+              384
+            ],
+            "frobenius_norm": 41.079853810155875,
+            "spectral_norm": 5.642497593808305,
+            "effective_rank": 164.48,
+            "top_10_sv": [
+              5.6425,
+              5.5137,
+              5.4475,
+              5.4009,
+              5.3156,
+              5.1976,
+              5.1663,
+              5.0901,
+              5.0383,
+              5.0305
+            ],
+            "energy_top_16": 0.2489,
+            "energy_top_32": 0.4308,
+            "energy_top_64": 0.6617,
+            "energy_top_128": 0.8646,
+            "energy_top_256": 0.9832,
+            "rank_for_50pct": 40,
+            "rank_for_80pct": 101,
+            "rank_for_90pct": 150,
+            "rank_for_95pct": 197
+          },
+          "elapsed_s": 2.9
+        }
+      }
+    },
+    "g2_110m_hybrid_fw": {
+      "name": "g2_110m_hybrid_fw",
+      "d_model": 768,
+      "vocab": 32768,
+      "sanity_ce_nats": 3.25334,
+      "n_batches": 8,
+      "theme_jlens": {
+        "spectrum": {
+          "shape": [
+            768,
+            192
+          ],
+          "frobenius_norm": 67.87774252892967,
+          "spectral_norm": 10.18539489416465,
+          "effective_rank": 139.88,
+          "top_10_sv": [
+            10.1854,
+            9.3183,
+            9.1421,
+            8.8389,
+            8.5916,
+            8.4879,
+            8.2131,
+            8.0879,
+            7.933,
+            7.8645
+          ],
+          "energy_top_16": 0.2406,
+          "energy_top_32": 0.4132,
+          "energy_top_64": 0.6584,
+          "energy_top_128": 0.9148,
+          "rank_for_50pct": 42,
+          "rank_for_80pct": 93,
+          "rank_for_90pct": 123,
+          "rank_for_95pct": 145
+        },
+        "causal_steering_spearman_mean": 0.9575,
+        "causal_steering_spearman_min": 0.9011,
+        "causal_steering_spearman_max": 0.9771,
+        "lateral_top50_j_cos_mean": 0.2679,
+        "all_node_pairs_j_cos_mean": 0.0756,
+        "all_node_pairs_j_abs_cos_mean": 0.1249,
+        "top_nodes": [
+          {
+            "node": 52,
+            "fire_rate": 0.1514,
+            "mean_dir_norm": 5.1351,
+            "j_gain_norm": 3.4317,
+            "top_triggers": [
+              ",",
+              ".",
+              ".",
+              "with",
+              "your",
+              "is"
+            ],
+            "j_promoted": [
+              "kids",
+              "love",
+              "loving",
+              "joy",
+              "loves",
+              "Love",
+              "loved",
+              "mom"
+            ],
+            "j_suppressed": [
+              "specification",
+              "criterion",
+              "operational",
+              "analyses",
+              "deposition",
+              "quantitative"
+            ]
+          },
+          {
+            "node": 86,
+            "fire_rate": 0.1411,
+            "mean_dir_norm": 6.0866,
+            "j_gain_norm": 3.3752,
+            "top_triggers": [
+              "your",
+              "and",
+              "the",
+              "'s",
+              ".\u201d",
+              "his"
+            ],
+            "j_promoted": [
+              "kids",
+              "story",
+              "teacher",
+              "stories",
+              "classroom",
+              "educator",
+              "skills",
+              "role"
+            ],
+            "j_suppressed": [
+              "thereof",
+              "withstanding",
+              "tumour",
+              "unal",
+              "tumours",
+              "jurisdictions"
+            ]
+          },
+          {
+            "node": 54,
+            "fire_rate": 0.1401,
+            "mean_dir_norm": 5.0762,
+            "j_gain_norm": 4.1493,
+            "top_triggers": [
+              "the",
+              "of",
+              "were",
+              "was",
+              "",
+              "he"
+            ],
+            "j_promoted": [
+              "erect",
+              "excav",
+              "railway",
+              "burial",
+              "dug",
+              "ships",
+              "quar",
+              "travelled"
+            ],
+            "j_suppressed": [
+              "transparency",
+              "FDA",
+              "COVID",
+              "labeling",
+              "NASA",
+              "instein"
+            ]
+          },
+          {
+            "node": 46,
+            "fire_rate": 0.1345,
+            "mean_dir_norm": 5.7482,
+            "j_gain_norm": 3.4257,
+            "top_triggers": [
+              "the",
+              "a",
+              "your",
+              "an",
+              "his",
+              "The"
+            ],
+            "j_promoted": [
+              "love",
+              "fortune",
+              "loves",
+              "hearts",
+              "brothers",
+              "laugh",
+              "sweet",
+              "happ"
+            ],
+            "j_suppressed": [
+              "stakeholders",
+              "ISO",
+              "operational",
+              "summar",
+              "Documentation",
+              "documentation"
+            ]
+          },
+          {
+            "node": 61,
+            "fire_rate": 0.1323,
+            "mean_dir_norm": 3.8362,
+            "j_gain_norm": 3.0537,
+            "top_triggers": [
+              ",",
+              "is",
+              "to",
+              "that",
+              "you",
+              "but"
+            ],
+            "j_promoted": [
+              "miles",
+              "back",
+              "sharks",
+              "shuff",
+              "waiting",
+              "wait",
+              "passengers",
+              "sailing"
+            ],
+            "j_suppressed": [
+              "tical",
+              "chemical",
+              "the",
+              "sis",
+              "theless",
+              "onomy"
+            ]
+          },
+          {
+            "node": 45,
+            "fire_rate": 0.1306,
+            "mean_dir_norm": 16.8477,
+            "j_gain_norm": 2.7243,
+            "top_triggers": [
+              ".",
+              "have",
+              "you",
+              ".",
+              "has",
+              "we"
+            ],
+            "j_promoted": [
+              "been",
+              "yours",
+              "gone",
+              "gotten",
+              "loved",
+              "got",
+              "bought",
+              "guys"
+            ],
+            "j_suppressed": [
+              "circ",
+              "waters",
+              "ester",
+              "esters",
+              "species",
+              "nonlinear"
+            ]
+          },
+          {
+            "node": 81,
+            "fire_rate": 0.1282,
+            "mean_dir_norm": 3.7039,
+            "j_gain_norm": 4.0673,
+            "top_triggers": [
+              "the",
+              "a",
+              "he",
+              "his",
+              ".",
+              "of"
+            ],
+            "j_promoted": [
+              "incess",
+              "portraits",
+              "sung",
+              "royal",
+              "decorated",
+              "engra",
+              "artists",
+              "poems"
+            ],
+            "j_suppressed": [
+              "groups",
+              "tox",
+              "CNS",
+              "EPA",
+              "operational",
+              "policy"
+            ]
+          },
+          {
+            "node": 125,
+            "fire_rate": 0.123,
+            "mean_dir_norm": 3.4023,
+            "j_gain_norm": 5.036,
+            "top_triggers": [
+              ".",
+              "ess",
+              "and",
+              "of",
+              "you",
+              "he"
+            ],
+            "j_promoted": [
+              "hither",
+              "chiefly",
+              "peculiar",
+              "occasion",
+              "furnished",
+              "whence",
+              "scarcely",
+              "thence"
+            ],
+            "j_suppressed": [
+              "COVID",
+              "kids",
+              "videos",
+              "video",
+              "LGBT",
+              "prisingly"
+            ]
+          },
+          {
+            "node": 76,
+            "fire_rate": 0.1211,
+            "mean_dir_norm": 3.6817,
+            "j_gain_norm": 4.7503,
+            "top_triggers": [
+              ",",
+              ".",
+              "and",
+              "ess",
+              "water",
+              "on"
+            ],
+            "j_promoted": [
+              "kids",
+              "Kids",
+              "teens",
+              "Florida",
+              "baseball",
+              "teen",
+              "Utah",
+              "mom"
+            ],
+            "j_suppressed": [
+              "heterogeneous",
+              "constituted",
+              "characterised",
+              "owards",
+              "iour",
+              "fulfil"
+            ]
+          },
+          {
+            "node": 112,
+            "fire_rate": 0.1211,
+            "mean_dir_norm": 4.4257,
+            "j_gain_norm": 3.9866,
+            "top_triggers": [
+              "the",
+              "and",
+              ",",
+              "of",
+              "for",
+              "he"
+            ],
+            "j_promoted": [
+              "sang",
+              "whis",
+              "songs",
+              "singing",
+              "patron",
+              "sung",
+              "bells",
+              "poet"
+            ],
+            "j_suppressed": [
+              "impact",
+              "NASA",
+              "bio",
+              "quantified",
+              "simulation",
+              "Bio"
+            ]
+          }
+        ],
+        "top_lateral_chains": [
+          {
+            "src": 77,
+            "dst": 109,
+            "w_lat": 2.016,
+            "j_output_cos": 0.5433,
+            "src_promoted": [
+              "Legal",
+              "legal",
+              "oath",
+              "Constitutional"
+            ],
+            "dst_promoted": [
+              "plaintiff",
+              "defendant",
+              "Plaintiff",
+              "pursuant"
+            ]
+          },
+          {
+            "src": 89,
+            "dst": 70,
+            "w_lat": 1.789,
+            "j_output_cos": 0.2456,
+            "src_promoted": [
+              "iour",
+              "forge",
+              "ragon",
+              "erge"
+            ],
+            "dst_promoted": [
+              "PHP",
+              "developers",
+              "SQL",
+              "startup"
+            ]
+          },
+          {
+            "src": 103,
+            "dst": 109,
+            "w_lat": 1.75,
+            "j_output_cos": 0.3537,
+            "src_promoted": [
+              "imony",
+              "CONTRACT",
+              "prud",
+              "defense"
+            ],
+            "dst_promoted": [
+              "plaintiff",
+              "defendant",
+              "Plaintiff",
+              "pursuant"
+            ]
+          },
+          {
+            "src": 70,
+            "dst": 89,
+            "w_lat": 1.703,
+            "j_output_cos": 0.2456,
+            "src_promoted": [
+              "PHP",
+              "developers",
+              "SQL",
+              "startup"
+            ],
+            "dst_promoted": [
+              "iour",
+              "forge",
+              "ragon",
+              "erge"
+            ]
+          },
+          {
+            "src": 78,
+            "dst": 75,
+            "w_lat": 1.68,
+            "j_output_cos": 0.3111,
+            "src_promoted": [
+              "algorithm",
+              "Algorithm",
+              "opponent",
+              "algor"
+            ],
+            "dst_promoted": [
+              "math",
+              "latex",
+              "undle",
+              "Algebra"
+            ]
+          },
+          {
+            "src": 109,
+            "dst": 77,
+            "w_lat": 1.664,
+            "j_output_cos": 0.5433,
+            "src_promoted": [
+              "plaintiff",
+              "defendant",
+              "Plaintiff",
+              "pursuant"
+            ],
+            "dst_promoted": [
+              "Legal",
+              "legal",
+              "oath",
+              "Constitutional"
+            ]
+          }
+        ]
+      },
+      "stages": {
+        "x_prelude": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 58.011470708624735,
+            "spectral_norm": 8.910240464019443,
+            "effective_rank": 258.73,
+            "top_10_sv": [
+              8.9102,
+              7.5367,
+              7.5137,
+              7.2149,
+              6.8871,
+              6.5847,
+              6.4979,
+              6.4181,
+              6.0796,
+              6.0565
+            ],
+            "energy_top_16": 0.2063,
+            "energy_top_32": 0.3353,
+            "energy_top_64": 0.5219,
+            "energy_top_128": 0.7396,
+            "energy_top_256": 0.9096,
+            "energy_top_512": 0.9898,
+            "rank_for_50pct": 60,
+            "rank_for_80pct": 159,
+            "rank_for_90pct": 244,
+            "rank_for_95pct": 332
+          },
+          "elapsed_s": 91.2
+        },
+        "after_pass_1": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 14.280213999914508,
+            "spectral_norm": 3.240658824878735,
+            "effective_rank": 198.08,
+            "top_10_sv": [
+              3.2407,
+              2.2171,
+              2.1306,
+              2.0004,
+              1.8998,
+              1.8458,
+              1.7775,
+              1.7599,
+              1.7299,
+              1.6916
+            ],
+            "energy_top_16": 0.2817,
+            "energy_top_32": 0.4192,
+            "energy_top_64": 0.5987,
+            "energy_top_128": 0.7942,
+            "energy_top_256": 0.9425,
+            "energy_top_512": 0.9974,
+            "rank_for_50pct": 45,
+            "rank_for_80pct": 131,
+            "rank_for_90pct": 201,
+            "rank_for_95pct": 270
+          },
+          "elapsed_s": 68.9
+        },
+        "after_pass_2": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 18.331250745756453,
+            "spectral_norm": 3.5181544819822363,
+            "effective_rank": 271.35,
+            "top_10_sv": [
+              3.5182,
+              2.4736,
+              2.3463,
+              2.1699,
+              2.0514,
+              1.9803,
+              1.9462,
+              1.9121,
+              1.8707,
+              1.8544
+            ],
+            "energy_top_16": 0.2089,
+            "energy_top_32": 0.3282,
+            "energy_top_64": 0.4997,
+            "energy_top_128": 0.7085,
+            "energy_top_256": 0.8952,
+            "energy_top_512": 0.9894,
+            "rank_for_50pct": 65,
+            "rank_for_80pct": 175,
+            "rank_for_90pct": 262,
+            "rank_for_95pct": 347
+          },
+          "elapsed_s": 46.7
+        },
+        "after_pass_3": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 43.83858713208551,
+            "spectral_norm": 5.512598091143989,
+            "effective_rank": 425.68,
+            "top_10_sv": [
+              5.5126,
+              4.8429,
+              4.6888,
+              3.8676,
+              3.8001,
+              3.7726,
+              3.7468,
+              3.7248,
+              3.684,
+              3.6482
+            ],
+            "energy_top_16": 0.1299,
+            "energy_top_32": 0.2219,
+            "energy_top_64": 0.3684,
+            "energy_top_128": 0.5661,
+            "energy_top_256": 0.7753,
+            "energy_top_512": 0.9452,
+            "rank_for_50pct": 103,
+            "rank_for_80pct": 280,
+            "rank_for_90pct": 415,
+            "rank_for_95pct": 525
+          },
+          "elapsed_s": 23.6
+        }
+      }
+    },
+    "g2_110m_hybrid_phil": {
+      "name": "g2_110m_hybrid_phil",
+      "d_model": 768,
+      "vocab": 32768,
+      "sanity_ce_nats": 3.50596,
+      "n_batches": 8,
+      "theme_jlens": {
+        "spectrum": {
+          "shape": [
+            768,
+            192
+          ],
+          "frobenius_norm": 72.70723577253695,
+          "spectral_norm": 16.474589499567262,
+          "effective_rank": 129.36,
+          "top_10_sv": [
+            16.4746,
+            11.0779,
+            10.2952,
+            10.1059,
+            9.6873,
+            8.9547,
+            8.8661,
+            8.7724,
+            8.7258,
+            8.4746
+          ],
+          "energy_top_16": 0.2798,
+          "energy_top_32": 0.4477,
+          "energy_top_64": 0.6824,
+          "energy_top_128": 0.9231,
+          "rank_for_50pct": 38,
+          "rank_for_80pct": 88,
+          "rank_for_90pct": 119,
+          "rank_for_95pct": 142
+        },
+        "causal_steering_spearman_mean": 0.9547,
+        "causal_steering_spearman_min": 0.9204,
+        "causal_steering_spearman_max": 0.9798,
+        "lateral_top50_j_cos_mean": 0.268,
+        "all_node_pairs_j_cos_mean": 0.0627,
+        "all_node_pairs_j_abs_cos_mean": 0.139,
+        "top_nodes": [
+          {
+            "node": 104,
+            "fire_rate": 0.3745,
+            "mean_dir_norm": 3.5813,
+            "j_gain_norm": 5.2193,
+            "top_triggers": [
+              "of",
+              "",
+              "1",
+              ",",
+              "(",
+              ")"
+            ],
+            "j_promoted": [
+              "Kant",
+              "metaphysical",
+              "truths",
+              "Nietzsche",
+              "Metaph",
+              "metaph",
+              "Christianity",
+              "the"
+            ],
+            "j_suppressed": [
+              "interview",
+              "CDC",
+              "Bureau",
+              "professionals",
+              "loan",
+              "housing"
+            ]
+          },
+          {
+            "node": 103,
+            "fire_rate": 0.2988,
+            "mean_dir_norm": 4.6088,
+            "j_gain_norm": 5.6442,
+            "top_triggers": [
+              "",
+              "of",
+              "",
+              "9",
+              ")",
+              "."
+            ],
+            "j_promoted": [
+              "imony",
+              "DAMAGES",
+              "Frankfurt",
+              "prima",
+              "ausal",
+              "plaus",
+              "ategy",
+              "epistemic"
+            ],
+            "j_suppressed": [
+              "Bible",
+              "colon",
+              "medicine",
+              "spiritual",
+              "Egyptian",
+              "healing"
+            ]
+          },
+          {
+            "node": 66,
+            "fire_rate": 0.2585,
+            "mean_dir_norm": 5.8301,
+            "j_gain_norm": 4.5642,
+            "top_triggers": [
+              "of",
+              "that",
+              ".",
+              "for",
+              ")",
+              "if"
+            ],
+            "j_promoted": [
+              "judgment",
+              "judgments",
+              "jur",
+              "moral",
+              "permissible",
+              "juris",
+              "adjud",
+              "obligation"
+            ],
+            "j_suppressed": [
+              "zoom",
+              "maths",
+              "ppy",
+              "STEM",
+              "kids",
+              "MRI"
+            ]
+          },
+          {
+            "node": 63,
+            "fire_rate": 0.2292,
+            "mean_dir_norm": 6.0951,
+            "j_gain_norm": 4.9523,
+            "top_triggers": [
+              "the",
+              "of",
+              "that",
+              "as",
+              "and",
+              "1"
+            ],
+            "j_promoted": [
+              "Hegel",
+              "transcend",
+              "spiritual",
+              "Marx",
+              "existential",
+              "transcendental",
+              "Nietzsche",
+              "embodied"
+            ],
+            "j_suppressed": [
+              "FDA",
+              "gallon",
+              "spam",
+              "phone",
+              "riber",
+              "scoring"
+            ]
+          },
+          {
+            "node": 99,
+            "fire_rate": 0.219,
+            "mean_dir_norm": 3.6788,
+            "j_gain_norm": 4.6031,
+            "top_triggers": [
+              "",
+              "of",
+              "the",
+              "",
+              "is",
+              "a"
+            ],
+            "j_promoted": [
+              "predicate",
+              "teness",
+              "genstein",
+              "ategory",
+              "satisfaction",
+              "thood",
+              "criptions",
+              "languages"
+            ],
+            "j_suppressed": [
+              "EPA",
+              "Panel",
+              "EPA",
+              "panel",
+              "electrode",
+              "risk"
+            ]
+          },
+          {
+            "node": 88,
+            "fire_rate": 0.1865,
+            "mean_dir_norm": 1.8464,
+            "j_gain_norm": 5.5168,
+            "top_triggers": [
+              ".",
+              "1",
+              ",",
+              "0",
+              "",
+              "9"
+            ],
+            "j_promoted": [
+              "motivate",
+              "modal",
+              "uptake",
+              "wellbeing",
+              "epistemic",
+              "Oxford",
+              "plaus",
+              "arten"
+            ],
+            "j_suppressed": [
+              "isis",
+              "Mexico",
+              "Mex",
+              "rapy",
+              "uebl",
+              "agogue"
+            ]
+          },
+          {
+            "node": 127,
+            "fire_rate": 0.1748,
+            "mean_dir_norm": 5.6128,
+            "j_gain_norm": 3.7831,
+            "top_triggers": [
+              "the",
+              ",",
+              "(",
+              "6",
+              "which",
+              "individual"
+            ],
+            "j_promoted": [
+              "juris",
+              "ctrine",
+              "doctrine",
+              "inus",
+              "Scripture",
+              "doctrines",
+              "Creator",
+              "jur"
+            ],
+            "j_suppressed": [
+              "track",
+              "odor",
+              "ependence",
+              "aired",
+              "robot",
+              "sensor"
+            ]
+          },
+          {
+            "node": 115,
+            "fire_rate": 0.1499,
+            "mean_dir_norm": 4.0382,
+            "j_gain_norm": 5.6404,
+            "top_triggers": [
+              "1",
+              "is",
+              ")",
+              "a",
+              "'s",
+              "("
+            ],
+            "j_promoted": [
+              "modulo",
+              "theorem",
+              "Theorem",
+              "ishops",
+              "bounds",
+              "epistemic",
+              "iff",
+              "ugging"
+            ],
+            "j_suppressed": [
+              "company",
+              "mascul",
+              "companies",
+              "corporation",
+              "Hear",
+              "amen"
+            ]
+          },
+          {
+            "node": 58,
+            "fire_rate": 0.1494,
+            "mean_dir_norm": 6.9791,
+            "j_gain_norm": 3.2346,
+            "top_triggers": [
+              "that",
+              "and",
+              "world",
+              "such",
+              "reasons",
+              "idea"
+            ],
+            "j_promoted": [
+              "debates",
+              "defended",
+              "commitments",
+              "theorists",
+              "endors",
+              "defend",
+              "deliber",
+              "andum"
+            ],
+            "j_suppressed": [
+              "Jesus",
+              "milk",
+              "flower",
+              "sect",
+              "Son",
+              "thy"
+            ]
+          },
+          {
+            "node": 56,
+            "fire_rate": 0.1475,
+            "mean_dir_norm": 4.4178,
+            "j_gain_norm": 3.4291,
+            "top_triggers": [
+              "of",
+              ",",
+              "as",
+              "that",
+              "and",
+              "to"
+            ],
+            "j_promoted": [
+              "Marx",
+              "sociology",
+              "society",
+              "polit",
+              "throp",
+              "ideology",
+              "anthropology",
+              "societies"
+            ],
+            "j_suppressed": [
+              "Cell",
+              "electrical",
+              "ratch",
+              "coating",
+              "lining",
+              "FDA"
+            ]
+          }
+        ],
+        "top_lateral_chains": [
+          {
+            "src": 77,
+            "dst": 109,
+            "w_lat": 2.016,
+            "j_output_cos": 0.6225,
+            "src_promoted": [
+              "legal",
+              "rights",
+              "judicial",
+              "legislative"
+            ],
+            "dst_promoted": [
+              "plaintiff",
+              "plaintiffs",
+              "defendant",
+              "Contract"
+            ]
+          },
+          {
+            "src": 89,
+            "dst": 70,
+            "w_lat": 1.789,
+            "j_output_cos": 0.2656,
+            "src_promoted": [
+              "resent",
+              "iew",
+              "emos",
+              "avigation"
+            ],
+            "dst_promoted": [
+              "developers",
+              "deployment",
+              "runtime",
+              "solver"
+            ]
+          },
+          {
+            "src": 103,
+            "dst": 109,
+            "w_lat": 1.75,
+            "j_output_cos": -0.1989,
+            "src_promoted": [
+              "imony",
+              "DAMAGES",
+              "Frankfurt",
+              "prima"
+            ],
+            "dst_promoted": [
+              "plaintiff",
+              "plaintiffs",
+              "defendant",
+              "Contract"
+            ]
+          },
+          {
+            "src": 70,
+            "dst": 89,
+            "w_lat": 1.703,
+            "j_output_cos": 0.2656,
+            "src_promoted": [
+              "developers",
+              "deployment",
+              "runtime",
+              "solver"
+            ],
+            "dst_promoted": [
+              "resent",
+              "iew",
+              "emos",
+              "avigation"
+            ]
+          },
+          {
+            "src": 78,
+            "dst": 75,
+            "w_lat": 1.68,
+            "j_output_cos": 0.4694,
+            "src_promoted": [
+              "Theorem",
+              "theorem",
+              "teness",
+              "ervation"
+            ],
+            "dst_promoted": [
+              "math",
+              "mathematicians",
+              "theorem",
+              "mathematician"
+            ]
+          },
+          {
+            "src": 109,
+            "dst": 77,
+            "w_lat": 1.664,
+            "j_output_cos": 0.6225,
+            "src_promoted": [
+              "plaintiff",
+              "plaintiffs",
+              "defendant",
+              "Contract"
+            ],
+            "dst_promoted": [
+              "legal",
+              "rights",
+              "judicial",
+              "legislative"
+            ]
+          }
+        ]
+      },
+      "stages": {
+        "after_pass_3": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 46.007221363850185,
+            "spectral_norm": 6.389015190410502,
+            "effective_rank": 397.27,
+            "top_10_sv": [
+              6.389,
+              5.1062,
+              4.9034,
+              4.7778,
+              4.282,
+              4.2161,
+              4.1142,
+              4.0715,
+              4.0194,
+              3.9852
+            ],
+            "energy_top_16": 0.1435,
+            "energy_top_32": 0.2397,
+            "energy_top_64": 0.3905,
+            "energy_top_128": 0.5916,
+            "energy_top_256": 0.7976,
+            "energy_top_512": 0.9542,
+            "rank_for_50pct": 95,
+            "rank_for_80pct": 259,
+            "rank_for_90pct": 388,
+            "rank_for_95pct": 500
+          },
+          "elapsed_s": 22.7
+        }
+      }
+    },
+    "g2_110m_flat_fw": {
+      "name": "g2_110m_flat_fw",
+      "d_model": 768,
+      "vocab": 32768,
+      "sanity_ce_nats": 3.20807,
+      "n_batches": 8,
+      "stages": {
+        "x_prelude": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 59.371914496296924,
+            "spectral_norm": 8.59117341291169,
+            "effective_rank": 258.95,
+            "top_10_sv": [
+              8.5912,
+              8.0544,
+              7.4487,
+              7.2037,
+              6.9658,
+              6.835,
+              6.7336,
+              6.4929,
+              6.2342,
+              6.1615
+            ],
+            "energy_top_16": 0.2019,
+            "energy_top_32": 0.3317,
+            "energy_top_64": 0.5216,
+            "energy_top_128": 0.7431,
+            "energy_top_256": 0.9101,
+            "energy_top_512": 0.9895,
+            "rank_for_50pct": 60,
+            "rank_for_80pct": 157,
+            "rank_for_90pct": 243,
+            "rank_for_95pct": 333
+          },
+          "elapsed_s": 92.5
+        },
+        "after_pass_1": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 11.168646634521195,
+            "spectral_norm": 2.7018743304213677,
+            "effective_rank": 193.95,
+            "top_10_sv": [
+              2.7019,
+              1.8277,
+              1.7227,
+              1.5731,
+              1.5029,
+              1.4629,
+              1.434,
+              1.3653,
+              1.3319,
+              1.2914
+            ],
+            "energy_top_16": 0.294,
+            "energy_top_32": 0.431,
+            "energy_top_64": 0.6064,
+            "energy_top_128": 0.794,
+            "energy_top_256": 0.9403,
+            "energy_top_512": 0.9966,
+            "rank_for_50pct": 43,
+            "rank_for_80pct": 132,
+            "rank_for_90pct": 203,
+            "rank_for_95pct": 275
+          },
+          "elapsed_s": 69.1
+        },
+        "after_pass_2": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 12.566059991380492,
+            "spectral_norm": 2.6008415860922667,
+            "effective_rank": 264.03,
+            "top_10_sv": [
+              2.6008,
+              1.7862,
+              1.7592,
+              1.4908,
+              1.4221,
+              1.363,
+              1.3496,
+              1.3215,
+              1.2972,
+              1.293
+            ],
+            "energy_top_16": 0.2209,
+            "energy_top_32": 0.3388,
+            "energy_top_64": 0.5076,
+            "energy_top_128": 0.7126,
+            "energy_top_256": 0.8964,
+            "energy_top_512": 0.9895,
+            "rank_for_50pct": 63,
+            "rank_for_80pct": 174,
+            "rank_for_90pct": 261,
+            "rank_for_95pct": 346
+          },
+          "elapsed_s": 45.9
+        },
+        "after_pass_3": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 43.903724358064785,
+            "spectral_norm": 5.5813646828273615,
+            "effective_rank": 423.7,
+            "top_10_sv": [
+              5.5814,
+              5.2751,
+              5.0553,
+              3.9884,
+              3.8108,
+              3.7817,
+              3.7325,
+              3.7,
+              3.6635,
+              3.6358
+            ],
+            "energy_top_16": 0.1345,
+            "energy_top_32": 0.2245,
+            "energy_top_64": 0.3674,
+            "energy_top_128": 0.5632,
+            "energy_top_256": 0.7758,
+            "energy_top_512": 0.9468,
+            "rank_for_50pct": 104,
+            "rank_for_80pct": 279,
+            "rank_for_90pct": 411,
+            "rank_for_95pct": 521
+          },
+          "elapsed_s": 23.6
+        }
+      }
+    },
+    "g2_110m_flat_phil": {
+      "name": "g2_110m_flat_phil",
+      "d_model": 768,
+      "vocab": 32768,
+      "sanity_ce_nats": 3.49037,
+      "n_batches": 8,
+      "stages": {
+        "after_pass_3": {
+          "spectrum": {
+            "shape": [
+              768,
+              768
+            ],
+            "frobenius_norm": 45.85474382662537,
+            "spectral_norm": 6.248230694509243,
+            "effective_rank": 398.16,
+            "top_10_sv": [
+              6.2482,
+              5.4887,
+              5.3457,
+              5.0919,
+              4.293,
+              4.1867,
+              4.1277,
+              4.0773,
+              3.9956,
+              3.8652
+            ],
+            "energy_top_16": 0.1471,
+            "energy_top_32": 0.2406,
+            "energy_top_64": 0.3873,
+            "energy_top_128": 0.5861,
+            "energy_top_256": 0.7957,
+            "energy_top_512": 0.9548,
+            "rank_for_50pct": 97,
+            "rank_for_80pct": 261,
+            "rank_for_90pct": 388,
+            "rank_for_95pct": 498
+          },
+          "elapsed_s": 23.4
+        }
+      }
+    },
+    "hybrid_vs_flat_110m_cka": {
+      "n_words": 1500,
+      "static_unembed_cka": 0.8794,
+      "x_prelude": {
+        "K_J_cka": 0.8655,
+        "K_S_cka": 0.81
+      },
+      "after_pass_1": {
+        "K_J_cka": 0.8195,
+        "K_S_cka": 0.5444
+      },
+      "after_pass_2": {
+        "K_J_cka": 0.825,
+        "K_S_cka": 0.2585
+      },
+      "after_pass_3": {
+        "K_J_cka": 0.8527,
+        "K_S_cka": 0.5564
+      },
+      "philosophy_after_pass_3_K_J_cka": 0.8331
+    }
+  },
+  "probe_1b": {
+    "teacher_model": "Qwen/Qwen3-4B",
+    "n_shared_words": 3468,
+    "n_fit_words": 3348,
+    "n_test_words": 120,
+    "ouro_pass_spectra": {
+      "u_svd_var_captured": 0.6629,
+      "tap_0_to_3": {
+        "shape": [
+          512,
+          2048
+        ],
+        "frobenius_norm": 4.859493721384397,
+        "spectral_norm": 1.764065495680927,
+        "effective_rank": 31.16,
+        "top_10_sv": [
+          1.7641,
+          1.6176,
+          1.3326,
+          1.1638,
+          1.1027,
+          0.9781,
+          0.9489,
+          0.9137,
+          0.8715,
+          0.8501
+        ],
+        "energy_top_16": 0.7443,
+        "energy_top_32": 0.9188,
+        "energy_top_64": 0.9872,
+        "energy_top_128": 0.9971,
+        "energy_top_256": 0.9994,
+        "energy_top_512": 1.0,
+        "rank_for_50pct": 7,
+        "rank_for_80pct": 20,
+        "rank_for_90pct": 29,
+        "rank_for_95pct": 40
+      },
+      "tap_1_to_3": {
+        "shape": [
+          512,
+          2048
+        ],
+        "frobenius_norm": 5.106837371946211,
+        "spectral_norm": 1.6935261454408839,
+        "effective_rank": 39.45,
+        "top_10_sv": [
+          1.6935,
+          1.4708,
+          1.2633,
+          1.2505,
+          1.1185,
+          1.0689,
+          1.0071,
+          0.9657,
+          0.9329,
+          0.8767
+        ],
+        "energy_top_16": 0.679,
+        "energy_top_32": 0.8711,
+        "energy_top_64": 0.9755,
+        "energy_top_128": 0.9954,
+        "energy_top_256": 0.9992,
+        "energy_top_512": 1.0,
+        "rank_for_50pct": 9,
+        "rank_for_80pct": 25,
+        "rank_for_90pct": 37,
+        "rank_for_95pct": 49
+      },
+      "tap_2_to_3": {
+        "shape": [
+          512,
+          2048
+        ],
+        "frobenius_norm": 8.311056754230227,
+        "spectral_norm": 2.3459397837718505,
+        "effective_rank": 73.22,
+        "top_10_sv": [
+          2.3459,
+          2.0127,
+          1.7941,
+          1.6656,
+          1.6275,
+          1.5984,
+          1.4893,
+          1.4511,
+          1.3723,
+          1.3331
+        ],
+        "energy_top_16": 0.5372,
+        "energy_top_32": 0.7287,
+        "energy_top_64": 0.8813,
+        "energy_top_128": 0.9566,
+        "energy_top_256": 0.9885,
+        "energy_top_512": 1.0,
+        "rank_for_50pct": 14,
+        "rank_for_80pct": 43,
+        "rank_for_90pct": 73,
+        "rank_for_95pct": 117
+      }
+    },
+    "organos_110m_vs_ouro_1_4b": {
+      "n_common_words": 2455,
+      "static_unembed_hybrid_vs_ouro": 0.6438,
+      "static_unembed_flat_vs_ouro": 0.637,
+      "shuffled_null": {
+        "mean": 0.00012684974726394384,
+        "p95": 0.0008845462959949993,
+        "max": 0.0015385393238113952
+      },
+      "x_prelude": {
+        "hybrid_K_J_vs_ouro": 0.4924,
+        "flat_K_J_vs_ouro": 0.4742,
+        "hybrid_K_S_vs_ouro": 0.5435,
+        "flat_K_S_vs_ouro": 0.5635,
+        "hybrid_K_J_vs_qwen3_4b": 0.5284,
+        "flat_K_J_vs_qwen3_4b": 0.5225
+      },
+      "after_pass_1": {
+        "hybrid_K_J_vs_ouro": 0.5241,
+        "flat_K_J_vs_ouro": 0.5204,
+        "hybrid_K_S_vs_ouro": 0.3741,
+        "flat_K_S_vs_ouro": 0.4923,
+        "hybrid_K_J_vs_qwen3_4b": 0.5265,
+        "flat_K_J_vs_qwen3_4b": 0.5302
+      },
+      "after_pass_2": {
+        "hybrid_K_J_vs_ouro": 0.5126,
+        "flat_K_J_vs_ouro": 0.5072,
+        "hybrid_K_S_vs_ouro": 0.2233,
+        "flat_K_S_vs_ouro": 0.3372,
+        "hybrid_K_J_vs_qwen3_4b": 0.5675,
+        "flat_K_J_vs_qwen3_4b": 0.5686
+      },
+      "after_pass_3": {
+        "hybrid_K_J_vs_ouro": 0.4396,
+        "flat_K_J_vs_ouro": 0.4404,
+        "hybrid_K_S_vs_ouro": 0.3632,
+        "flat_K_S_vs_ouro": 0.3618,
+        "hybrid_K_J_vs_qwen3_4b": 0.5752,
+        "flat_K_J_vs_qwen3_4b": 0.5841
+      },
+      "phil_after_pass_3_hybrid_vs_ouro": 0.414,
+      "phil_after_pass_3_flat_vs_ouro": 0.4161
+    },
+    "teacher_vs_ouro_cka": {
+      "teacher_layer": 29,
+      "teacher_u_svd_var_captured": 0.5844,
+      "static_unembed_cka": 0.7287,
+      "shuffled_null": {
+        "mean": 0.00010273996548336403,
+        "p95": 0.0007743237161715805,
+        "max": 0.000972959462164993
+      },
+      "tap_0": {
+        "K_J_cka": 0.4952,
+        "K_S_cka": 0.3985
+      },
+      "tap_1": {
+        "K_J_cka": 0.5455,
+        "K_S_cka": 0.4337
+      },
+      "tap_2": {
+        "K_J_cka": 0.6069,
+        "K_S_cka": 0.4864
+      }
+    },
+    "cross_model_transfer": {
+      "tap_0": {
+        "ridge_best_lambda": 10.0,
+        "within_model_jlens_spearman": 0.592,
+        "heldout_vec_cos": {
+          "procrustes": 0.4332,
+          "whiten_rotate_recolor": 0.8606,
+          "ridge": 0.8865,
+          "shuffled": 0.0041
+        },
+        "delta_rel_nats": {
+          "own": 7.0415,
+          "procrustes": 7.2697,
+          "whiten_rotate_recolor": 5.9553,
+          "ridge": 6.0177,
+          "shuffled": 0.0851
+        },
+        "delta_rel_pos_rate": {
+          "own": 1.0,
+          "procrustes": 1.0,
+          "whiten_rotate_recolor": 1.0,
+          "ridge": 1.0,
+          "shuffled": 0.525
+        },
+        "side_effect_spearman_vs_own": {
+          "procrustes": 0.6412,
+          "whiten_rotate_recolor": 0.7802,
+          "ridge": 0.8163,
+          "shuffled": 0.0157
+        },
+        "trait_thought_swaps": {
+          "philosophical_vs_casual": {
+            "cos_proc_vs_own": 0.0618,
+            "cos_wrr_vs_own": 0.0493,
+            "cos_shuf_vs_own": 0.0093,
+            "steer_margin_own_nats": 0.591,
+            "steer_margin_proc_nats": 4.0027,
+            "steer_margin_wrr_nats": 3.6075,
+            "steer_margin_shuf_nats": 1.1554
+          },
+          "deductive_logic_vs_opinion": {
+            "cos_proc_vs_own": 0.0514,
+            "cos_wrr_vs_own": 0.015,
+            "cos_shuf_vs_own": 0.0014,
+            "steer_margin_own_nats": 0.0682,
+            "steer_margin_proc_nats": 3.0752,
+            "steer_margin_wrr_nats": 1.3472,
+            "steer_margin_shuf_nats": 1.1825
+          }
+        }
+      },
+      "tap_2": {
+        "ridge_best_lambda": 10.0,
+        "within_model_jlens_spearman": 0.6741,
+        "heldout_vec_cos": {
+          "procrustes": 0.5433,
+          "whiten_rotate_recolor": 0.849,
+          "ridge": 0.8786,
+          "shuffled": 0.0014
+        },
+        "delta_rel_nats": {
+          "own": 7.1479,
+          "procrustes": 7.649,
+          "whiten_rotate_recolor": 6.0583,
+          "ridge": 6.1771,
+          "shuffled": 0.1291
+        },
+        "delta_rel_pos_rate": {
+          "own": 1.0,
+          "procrustes": 1.0,
+          "whiten_rotate_recolor": 1.0,
+          "ridge": 1.0,
+          "shuffled": 0.6
+        },
+        "side_effect_spearman_vs_own": {
+          "procrustes": 0.6503,
+          "whiten_rotate_recolor": 0.8389,
+          "ridge": 0.8594,
+          "shuffled": -0.0147
+        },
+        "trait_thought_swaps": {
+          "philosophical_vs_casual": {
+            "cos_proc_vs_own": 0.0425,
+            "cos_wrr_vs_own": 0.083,
+            "cos_shuf_vs_own": 0.0228,
+            "steer_margin_own_nats": 0.7024,
+            "steer_margin_proc_nats": 4.2272,
+            "steer_margin_wrr_nats": 3.9202,
+            "steer_margin_shuf_nats": 0.4752
+          },
+          "deductive_logic_vs_opinion": {
+            "cos_proc_vs_own": 0.0268,
+            "cos_wrr_vs_own": 0.0509,
+            "cos_shuf_vs_own": 0.025,
+            "steer_margin_own_nats": 0.3524,
+            "steer_margin_proc_nats": 1.7336,
+            "steer_margin_wrr_nats": 2.5529,
+            "steer_margin_shuf_nats": 0.6636
+          }
+        }
+      }
+    }
+  }
+}

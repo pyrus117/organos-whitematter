@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this report, evidence archive, or code, please cite it as below."
+type: report
+title: "Organos and WhiteMatter: An Audited Empirical Study of Shared-KV Transformers and Persistent Limbic State"
+version: "1.0.0"
+date-released: 2026-12-20
+doi: "10.5281/zenodo.25768043"
+url: "https://github.com/pyrus117/organos-whitematter"
+repository-code: "https://github.com/pyrus117/organos-whitematter"
+license: "MIT"
+authors:
+  - family-names: "Farrow"
+    given-names: "Nate"
+    orcid: "https://orcid.org/0009-0002-2139-9148"
+    affiliation: "Independent Researcher, New Zealand"
+keywords:
+  - large language models
+  - KV cache compression
+  - shared KV attention
+  - WhiteMatter
+  - Organos
+  - Mixture of Experts
+  - long context
+  - mechanistic interpretability
+  - negative results
+  - reproducible machine learning

@@ -1,0 +1,977 @@
+{
+ "_source": "Google Drive personal:organos/scale_350m/runs/<run>/metrics.jsonl, eval events, copied 2026-12-17",
+ "gate2_110m_flat_s0": [
+  {
+   "event": "eval",
+   "step": 954,
+   "tokens": 250085376,
+   "val_loss": 3.591742,
+   "val_bpb": 1.174681,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.591742,
+     "bpb": 1.174681,
+     "softcap_sat_frac": 0.322382,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.980161,
+     "bpb": 1.748936,
+     "softcap_sat_frac": 0.255024,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.816341,
+     "bpb": 1.13876,
+     "softcap_sat_frac": 0.462928,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.595876,
+     "bpb": 1.118131,
+     "softcap_sat_frac": 0.515108,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.973295,
+     "bpb": 1.033708,
+     "softcap_sat_frac": 0.453038,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 1908,
+   "tokens": 500170752,
+   "val_loss": 3.371284,
+   "val_bpb": 1.10258,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.371284,
+     "bpb": 1.10258,
+     "softcap_sat_frac": 0.62223,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.595348,
+     "bpb": 1.579844,
+     "softcap_sat_frac": 0.506174,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.602496,
+     "bpb": 1.052294,
+     "softcap_sat_frac": 0.720616,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.404455,
+     "bpb": 1.035679,
+     "softcap_sat_frac": 0.768873,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.798297,
+     "bpb": 0.972867,
+     "softcap_sat_frac": 0.706806,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 2862,
+   "tokens": 750256128,
+   "val_loss": 3.279636,
+   "val_bpb": 1.072607,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.279636,
+     "bpb": 1.072607,
+     "softcap_sat_frac": 0.78007,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.522105,
+     "bpb": 1.54766,
+     "softcap_sat_frac": 0.651088,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.491481,
+     "bpb": 1.007406,
+     "softcap_sat_frac": 0.835491,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.338885,
+     "bpb": 1.007436,
+     "softcap_sat_frac": 0.878621,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.846798,
+     "bpb": 0.989729,
+     "softcap_sat_frac": 0.80606,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 3816,
+   "tokens": 1000341504,
+   "val_loss": 3.230495,
+   "val_bpb": 1.056535,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.230495,
+     "bpb": 1.056535,
+     "softcap_sat_frac": 0.82218,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.456393,
+     "bpb": 1.518786,
+     "softcap_sat_frac": 0.745031,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.439877,
+     "bpb": 0.986541,
+     "softcap_sat_frac": 0.861904,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.295657,
+     "bpb": 0.988816,
+     "softcap_sat_frac": 0.905489,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.813838,
+     "bpb": 0.97827,
+     "softcap_sat_frac": 0.839812,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 4770,
+   "tokens": 1250426880,
+   "val_loss": 3.198059,
+   "val_bpb": 1.045927,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.198059,
+     "bpb": 1.045927,
+     "softcap_sat_frac": 0.89464,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.450131,
+     "bpb": 1.516034,
+     "softcap_sat_frac": 0.792878,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.408923,
+     "bpb": 0.974025,
+     "softcap_sat_frac": 0.919704,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.257736,
+     "bpb": 0.972482,
+     "softcap_sat_frac": 0.945454,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.675197,
+     "bpb": 0.93007,
+     "softcap_sat_frac": 0.903115,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 5724,
+   "tokens": 1500512256,
+   "val_loss": 3.173523,
+   "val_bpb": 1.037902,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.173523,
+     "bpb": 1.037902,
+     "softcap_sat_frac": 0.924557,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.407034,
+     "bpb": 1.497096,
+     "softcap_sat_frac": 0.842895,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.390511,
+     "bpb": 0.96658,
+     "softcap_sat_frac": 0.93602,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.242537,
+     "bpb": 0.965936,
+     "softcap_sat_frac": 0.957367,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.647843,
+     "bpb": 0.920559,
+     "softcap_sat_frac": 0.924572,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 6678,
+   "tokens": 1750597632,
+   "val_loss": 3.153422,
+   "val_bpb": 1.031329,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.153422,
+     "bpb": 1.031329,
+     "softcap_sat_frac": 0.941164,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.363539,
+     "bpb": 1.477984,
+     "softcap_sat_frac": 0.872219,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.367994,
+     "bpb": 0.957475,
+     "softcap_sat_frac": 0.947866,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.223154,
+     "bpb": 0.957587,
+     "softcap_sat_frac": 0.966552,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.628082,
+     "bpb": 0.913689,
+     "softcap_sat_frac": 0.940336,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 7632,
+   "tokens": 2000683008,
+   "val_loss": 3.089723,
+   "val_bpb": 1.010496,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.089723,
+     "bpb": 1.010496,
+     "softcap_sat_frac": 0.942179,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.25602,
+     "bpb": 1.430739,
+     "softcap_sat_frac": 0.872656,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.309498,
+     "bpb": 0.933823,
+     "softcap_sat_frac": 0.9463,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.168094,
+     "bpb": 0.933871,
+     "softcap_sat_frac": 0.962687,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.567305,
+     "bpb": 0.892559,
+     "softcap_sat_frac": 0.939716,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 8586,
+   "tokens": 2250768384,
+   "val_loss": 2.997424,
+   "val_bpb": 0.980309,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 2.997424,
+     "bpb": 0.980309,
+     "softcap_sat_frac": 0.954877,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.088965,
+     "bpb": 1.357333,
+     "softcap_sat_frac": 0.853576,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.225557,
+     "bpb": 0.899882,
+     "softcap_sat_frac": 0.952868,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.089393,
+     "bpb": 0.899972,
+     "softcap_sat_frac": 0.966607,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.492215,
+     "bpb": 0.866453,
+     "softcap_sat_frac": 0.947943,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  },
+  {
+   "event": "eval",
+   "step": 9239,
+   "tokens": 2421948416,
+   "val_loss": 2.949412,
+   "val_bpb": 0.964607,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 2.949412,
+     "bpb": 0.964607,
+     "softcap_sat_frac": 0.959142,
+     "scored_tokens": 2108454,
+     "n_docs": 1873
+    },
+    "val_philosophy": {
+     "loss": 3.025856,
+     "bpb": 1.329602,
+     "softcap_sat_frac": 0.880783,
+     "scored_tokens": 2099337,
+     "n_docs": 79
+    },
+    "val_code": {
+     "loss": 2.183853,
+     "bpb": 0.88302,
+     "softcap_sat_frac": 0.95744,
+     "scored_tokens": 2100904,
+     "n_docs": 2165
+    },
+    "val_math": {
+     "loss": 2.047818,
+     "bpb": 0.882064,
+     "softcap_sat_frac": 0.968771,
+     "scored_tokens": 2102586,
+     "n_docs": 1359
+    },
+    "val_books": {
+     "loss": 2.453907,
+     "bpb": 0.853135,
+     "softcap_sat_frac": 0.950973,
+     "scored_tokens": 2099451,
+     "n_docs": 138
+    }
+   }
+  }
+ ],
+ "gate2_110m_hybrid_s0": [
+  {
+   "event": "eval",
+   "step": 954,
+   "tokens": 250085376,
+   "val_loss": 3.585026,
+   "val_bpb": 1.172485,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.585026,
+     "bpb": 1.172485,
+     "softcap_sat_frac": 0.329642,
+     "scored_tokens": 2108454,
+     "n_docs": 1873,
+     "fire_rate_mean": 0.06758,
+     "live_in_band_frac": 0.8203,
+     "no_theme_loss": 3.65015,
+     "delta_no_theme": 0.065124
+    },
+    "val_philosophy": {
+     "loss": 3.935219,
+     "bpb": 1.729188,
+     "softcap_sat_frac": 0.275274,
+     "scored_tokens": 2099337,
+     "n_docs": 79,
+     "fire_rate_mean": 0.19149,
+     "live_in_band_frac": 0.3828
+    },
+    "val_code": {
+     "loss": 2.805908,
+     "bpb": 1.134542,
+     "softcap_sat_frac": 0.467208,
+     "scored_tokens": 2100904,
+     "n_docs": 2165,
+     "fire_rate_mean": 0.1044,
+     "live_in_band_frac": 0.4453
+    },
+    "val_math": {
+     "loss": 2.587897,
+     "bpb": 1.114694,
+     "softcap_sat_frac": 0.514846,
+     "scored_tokens": 2102586,
+     "n_docs": 1359,
+     "fire_rate_mean": 0.0944,
+     "live_in_band_frac": 0.6328
+    },
+    "val_books": {
+     "loss": 2.971237,
+     "bpb": 1.032992,
+     "softcap_sat_frac": 0.471888,
+     "scored_tokens": 2099451,
+     "n_docs": 138,
+     "fire_rate_mean": 0.07442,
+     "live_in_band_frac": 0.625
+    }
+   },
+   "limbic_health": {
+    "theta_min": 1.2974,
+    "theta_mean": 2.2381,
+    "theta_max": 4.1452,
+    "beta_min": 0.5652,
+    "beta_median": 0.952,
+    "beta_max": 0.9947
+   }
+  },
+  {
+   "event": "eval",
+   "step": 1908,
+   "tokens": 500170752,
+   "val_loss": 3.36562,
+   "val_bpb": 1.100728,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.36562,
+     "bpb": 1.100728,
+     "softcap_sat_frac": 0.633093,
+     "scored_tokens": 2108454,
+     "n_docs": 1873,
+     "fire_rate_mean": 0.06785,
+     "live_in_band_frac": 0.7969,
+     "no_theme_loss": 3.571415,
+     "delta_no_theme": 0.205795
+    },
+    "val_philosophy": {
+     "loss": 3.577727,
+     "bpb": 1.572101,
+     "softcap_sat_frac": 0.519984,
+     "scored_tokens": 2099337,
+     "n_docs": 79,
+     "fire_rate_mean": 0.18859,
+     "live_in_band_frac": 0.3906
+    },
+    "val_code": {
+     "loss": 2.594382,
+     "bpb": 1.049013,
+     "softcap_sat_frac": 0.726624,
+     "scored_tokens": 2100904,
+     "n_docs": 2165,
+     "fire_rate_mean": 0.10111,
+     "live_in_band_frac": 0.4531
+    },
+    "val_math": {
+     "loss": 2.398342,
+     "bpb": 1.033046,
+     "softcap_sat_frac": 0.764616,
+     "scored_tokens": 2102586,
+     "n_docs": 1359,
+     "fire_rate_mean": 0.09268,
+     "live_in_band_frac": 0.6016
+    },
+    "val_books": {
+     "loss": 2.793207,
+     "bpb": 0.971097,
+     "softcap_sat_frac": 0.718884,
+     "scored_tokens": 2099451,
+     "n_docs": 138,
+     "fire_rate_mean": 0.07725,
+     "live_in_band_frac": 0.6094
+    }
+   },
+   "limbic_health": {
+    "theta_min": 1.2937,
+    "theta_mean": 2.3356,
+    "theta_max": 4.6786,
+    "beta_min": 0.5219,
+    "beta_median": 0.9507,
+    "beta_max": 0.9942
+   }
+  },
+  {
+   "event": "eval",
+   "step": 2862,
+   "tokens": 750256128,
+   "val_loss": 3.270737,
+   "val_bpb": 1.069696,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.270737,
+     "bpb": 1.069696,
+     "softcap_sat_frac": 0.761166,
+     "scored_tokens": 2108454,
+     "n_docs": 1873,
+     "fire_rate_mean": 0.0679,
+     "live_in_band_frac": 0.8281,
+     "no_theme_loss": 3.586471,
+     "delta_no_theme": 0.315733
+    },
+    "val_philosophy": {
+     "loss": 3.502199,
+     "bpb": 1.538913,
+     "softcap_sat_frac": 0.620949,
+     "scored_tokens": 2099337,
+     "n_docs": 79,
+     "fire_rate_mean": 0.19091,
+     "live_in_band_frac": 0.3672
+    },
+    "val_code": {
+     "loss": 2.48113,
+     "bpb": 1.003221,
+     "softcap_sat_frac": 0.831845,
+     "scored_tokens": 2100904,
+     "n_docs": 2165,
+     "fire_rate_mean": 0.10026,
+     "live_in_band_frac": 0.4219
+    },
+    "val_math": {
+     "loss": 2.328941,
+     "bpb": 1.003153,
+     "softcap_sat_frac": 0.863872,
+     "scored_tokens": 2102586,
+     "n_docs": 1359,
+     "fire_rate_mean": 0.09567,
+     "live_in_band_frac": 0.6406
+    },
+    "val_books": {
+     "loss": 2.835749,
+     "bpb": 0.985888,
+     "softcap_sat_frac": 0.7907,
+     "scored_tokens": 2099451,
+     "n_docs": 138,
+     "fire_rate_mean": 0.08494,
+     "live_in_band_frac": 0.5625
+    }
+   },
+   "limbic_health": {
+    "theta_min": 0.9961,
+    "theta_mean": 2.357,
+    "theta_max": 5.3607,
+    "beta_min": 0.4798,
+    "beta_median": 0.9491,
+    "beta_max": 0.9938
+   }
+  },
+  {
+   "event": "eval",
+   "step": 3816,
+   "tokens": 1000341504,
+   "val_loss": 3.222008,
+   "val_bpb": 1.053759,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.222008,
+     "bpb": 1.053759,
+     "softcap_sat_frac": 0.831121,
+     "scored_tokens": 2108454,
+     "n_docs": 1873,
+     "fire_rate_mean": 0.06837,
+     "live_in_band_frac": 0.7969,
+     "no_theme_loss": 3.7602,
+     "delta_no_theme": 0.538192
+    },
+    "val_philosophy": {
+     "loss": 3.427457,
+     "bpb": 1.506071,
+     "softcap_sat_frac": 0.764722,
+     "scored_tokens": 2099337,
+     "n_docs": 79,
+     "fire_rate_mean": 0.18347,
+     "live_in_band_frac": 0.3359
+    },
+    "val_code": {
+     "loss": 2.429975,
+     "bpb": 0.982537,
+     "softcap_sat_frac": 0.882608,
+     "scored_tokens": 2100904,
+     "n_docs": 2165,
+     "fire_rate_mean": 0.09788,
+     "live_in_band_frac": 0.3906
+    },
+    "val_math": {
+     "loss": 2.287099,
+     "bpb": 0.98513,
+     "softcap_sat_frac": 0.905936,
+     "scored_tokens": 2102586,
+     "n_docs": 1359,
+     "fire_rate_mean": 0.09287,
+     "live_in_band_frac": 0.625
+    },
+    "val_books": {
+     "loss": 2.801855,
+     "bpb": 0.974104,
+     "softcap_sat_frac": 0.839802,
+     "scored_tokens": 2099451,
+     "n_docs": 138,
+     "fire_rate_mean": 0.08457,
+     "live_in_band_frac": 0.5859
+    }
+   },
+   "limbic_health": {
+    "theta_min": 1.0587,
+    "theta_mean": 2.4274,
+    "theta_max": 5.8486,
+    "beta_min": 0.4291,
+    "beta_median": 0.9477,
+    "beta_max": 0.9935
+   }
+  },
+  {
+   "event": "eval",
+   "step": 4770,
+   "tokens": 1250426880,
+   "val_loss": 3.188084,
+   "val_bpb": 1.042665,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.188084,
+     "bpb": 1.042665,
+     "softcap_sat_frac": 0.889946,
+     "scored_tokens": 2108454,
+     "n_docs": 1873,
+     "fire_rate_mean": 0.06942,
+     "live_in_band_frac": 0.8125,
+     "no_theme_loss": 3.81738,
+     "delta_no_theme": 0.629296
+    },
+    "val_philosophy": {
+     "loss": 3.430719,
+     "bpb": 1.507504,
+     "softcap_sat_frac": 0.795276,
+     "scored_tokens": 2099337,
+     "n_docs": 79,
+     "fire_rate_mean": 0.17746,
+     "live_in_band_frac": 0.3828
+    },
+    "val_code": {
+     "loss": 2.39769,
+     "bpb": 0.969483,
+     "softcap_sat_frac": 0.917619,
+     "scored_tokens": 2100904,
+     "n_docs": 2165,
+     "fire_rate_mean": 0.09604,
+     "live_in_band_frac": 0.4062
+    },
+    "val_math": {
+     "loss": 2.248023,
+     "bpb": 0.968299,
+     "softcap_sat_frac": 0.9392,
+     "scored_tokens": 2102586,
+     "n_docs": 1359,
+     "fire_rate_mean": 0.09133,
+     "live_in_band_frac": 0.625
+    },
+    "val_books": {
+     "loss": 2.665644,
+     "bpb": 0.926748,
+     "softcap_sat_frac": 0.895363,
+     "scored_tokens": 2099451,
+     "n_docs": 138,
+     "fire_rate_mean": 0.07926,
+     "live_in_band_frac": 0.5703
+    }
+   },
+   "limbic_health": {
+    "theta_min": 0.8048,
+    "theta_mean": 2.5336,
+    "theta_max": 5.7538,
+    "beta_min": 0.3049,
+    "beta_median": 0.9469,
+    "beta_max": 0.9933
+   }
+  },
+  {
+   "event": "eval",
+   "step": 5724,
+   "tokens": 1500512256,
+   "val_loss": 3.166166,
+   "val_bpb": 1.035496,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.166166,
+     "bpb": 1.035496,
+     "softcap_sat_frac": 0.89637,
+     "scored_tokens": 2108454,
+     "n_docs": 1873,
+     "fire_rate_mean": 0.07054,
+     "live_in_band_frac": 0.7969,
+     "no_theme_loss": 3.984433,
+     "delta_no_theme": 0.818268
+    },
+    "val_philosophy": {
+     "loss": 3.382294,
+     "bpb": 1.486226,
+     "softcap_sat_frac": 0.817923,
+     "scored_tokens": 2099337,
+     "n_docs": 79,
+     "fire_rate_mean": 0.17463,
+     "live_in_band_frac": 0.3828
+    },
+    "val_code": {
+     "loss": 2.377255,
+     "bpb": 0.96122,
+     "softcap_sat_frac": 0.928111,
+     "scored_tokens": 2100904,
+     "n_docs": 2165,
+     "fire_rate_mean": 0.09668,
+     "live_in_band_frac": 0.4062
+    },
+    "val_math": {
+     "loss": 2.233435,
+     "bpb": 0.962015,
+     "softcap_sat_frac": 0.94083,
+     "scored_tokens": 2102586,
+     "n_docs": 1359,
+     "fire_rate_mean": 0.09131,
+     "live_in_band_frac": 0.6328
+    },
+    "val_books": {
+     "loss": 2.640341,
+     "bpb": 0.917951,
+     "softcap_sat_frac": 0.908193,
+     "scored_tokens": 2099451,
+     "n_docs": 138,
+     "fire_rate_mean": 0.07914,
+     "live_in_band_frac": 0.5859
+    }
+   },
+   "limbic_health": {
+    "theta_min": 0.3292,
+    "theta_mean": 2.6006,
+    "theta_max": 7.2315,
+    "beta_min": 0.1497,
+    "beta_median": 0.9457,
+    "beta_max": 0.993
+   }
+  },
+  {
+   "event": "eval",
+   "step": 6678,
+   "tokens": 1750597632,
+   "val_loss": 3.061791,
+   "val_bpb": 1.001361,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 3.061791,
+     "bpb": 1.001361,
+     "softcap_sat_frac": 0.933947,
+     "scored_tokens": 2108454,
+     "n_docs": 1873,
+     "fire_rate_mean": 0.06884,
+     "live_in_band_frac": 0.7734,
+     "no_theme_loss": 4.200465,
+     "delta_no_theme": 1.138674
+    },
+    "val_philosophy": {
+     "loss": 3.233242,
+     "bpb": 1.42073,
+     "softcap_sat_frac": 0.82821,
+     "scored_tokens": 2099337,
+     "n_docs": 79,
+     "fire_rate_mean": 0.17272,
+     "live_in_band_frac": 0.3906
+    },
+    "val_code": {
+     "loss": 2.282938,
+     "bpb": 0.923084,
+     "softcap_sat_frac": 0.943326,
+     "scored_tokens": 2100904,
+     "n_docs": 2165,
+     "fire_rate_mean": 0.09692,
+     "live_in_band_frac": 0.3984
+    },
+    "val_math": {
+     "loss": 2.141934,
+     "bpb": 0.922603,
+     "softcap_sat_frac": 0.957717,
+     "scored_tokens": 2102586,
+     "n_docs": 1359,
+     "fire_rate_mean": 0.09048,
+     "live_in_band_frac": 0.5859
+    },
+    "val_books": {
+     "loss": 2.550699,
+     "bpb": 0.886786,
+     "softcap_sat_frac": 0.927594,
+     "scored_tokens": 2099451,
+     "n_docs": 138,
+     "fire_rate_mean": 0.07827,
+     "live_in_band_frac": 0.5781
+    }
+   },
+   "limbic_health": {
+    "theta_min": 0.05,
+    "theta_mean": 2.5857,
+    "theta_max": 8.4922,
+    "beta_min": 0.0567,
+    "beta_median": 0.9445,
+    "beta_max": 0.9929
+   }
+  },
+  {
+   "event": "eval",
+   "step": 7629,
+   "tokens": 1999896576,
+   "val_loss": 2.972314,
+   "val_bpb": 0.972097,
+   "qk_gain_cap_frac": 0.0,
+   "domains": {
+    "val_fineweb": {
+     "loss": 2.972314,
+     "bpb": 0.972097,
+     "softcap_sat_frac": 0.934554,
+     "scored_tokens": 2108454,
+     "n_docs": 1873,
+     "fire_rate_mean": 0.06857,
+     "live_in_band_frac": 0.7656,
+     "no_theme_loss": 4.281908,
+     "delta_no_theme": 1.309594
+    },
+    "val_philosophy": {
+     "loss": 3.105232,
+     "bpb": 1.36448,
+     "softcap_sat_frac": 0.833718,
+     "scored_tokens": 2099337,
+     "n_docs": 79,
+     "fire_rate_mean": 0.17225,
+     "live_in_band_frac": 0.3984
+    },
+    "val_code": {
+     "loss": 2.202604,
+     "bpb": 0.890602,
+     "softcap_sat_frac": 0.944838,
+     "scored_tokens": 2100904,
+     "n_docs": 2165,
+     "fire_rate_mean": 0.09599,
+     "live_in_band_frac": 0.3906
+    },
+    "val_math": {
+     "loss": 2.063856,
+     "bpb": 0.888972,
+     "softcap_sat_frac": 0.953069,
+     "scored_tokens": 2102586,
+     "n_docs": 1359,
+     "fire_rate_mean": 0.09068,
+     "live_in_band_frac": 0.5859
+    },
+    "val_books": {
+     "loss": 2.473814,
+     "bpb": 0.860056,
+     "softcap_sat_frac": 0.923733,
+     "scored_tokens": 2099451,
+     "n_docs": 138,
+     "fire_rate_mean": 0.07802,
+     "live_in_band_frac": 0.5703
+    }
+   },
+   "limbic_health": {
+    "theta_min": 0.05,
+    "theta_mean": 2.5683,
+    "theta_max": 8.5446,
+    "beta_min": 0.05,
+    "beta_median": 0.944,
+    "beta_max": 0.9929
+   }
+  }
+ ]
+}
